@@ -8,6 +8,14 @@ interface ExpertiseSectionProps {
 }
 
 export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPilar }) => {
+  // Portadas editoriales 3D compartidas con las páginas de cada servicio.
+  const serviceArtwork: Record<string, { src: string; alt: string }> = {
+    'pilar-1': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp', alt: 'Reina roja de cristal y piezas transparentes sobre un tablero de ajedrez: estrategia y dirección de negocio.' },
+    'pilar-2': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png', alt: 'Estrella roja de cristal facetado sobre un pedestal transparente: autoridad y reconocimiento profesional.' },
+    'pilar-3': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png', alt: 'Paneles transparentes de cristal y un prisma rojo: estrategia y sistema de contenidos con inteligencia artificial.' },
+    'pilar-4': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png', alt: 'Brújula transparente con aguja roja y una ruta luminosa: dirección y planificación del negocio digital.' },
+    'pilar-5': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/ecosistema-digital-embudo-crm.png', alt: 'Embudo de ventas transparente conectado con las etapas de un CRM: captación y gestión de oportunidades.' }
+  };
 
   return (
     <section id="cuatro-servicios" className="py-24 bg-[#0A0A0A] text-white border-b border-neutral-900">
@@ -55,6 +63,12 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
                       LO HACEMOS JUNTOS
                     </span>
                   </div>
+
+                  {serviceArtwork[srv.id] && (
+                    <a href={targetUrl} className="block mb-5 overflow-hidden border border-neutral-800 bg-black">
+                      <img src={serviceArtwork[srv.id].src} alt={serviceArtwork[srv.id].alt} loading="lazy" decoding="async" className="block w-full aspect-[16/9] object-cover transition-transform duration-500 group-hover:scale-[1.025]" />
+                    </a>
+                  )}
 
                   <h3 className="text-lg sm:text-xl font-bold text-white mb-1.5 leading-snug">
                     <a href={targetUrl} className="hover:text-[#E30613] transition-colors">
@@ -164,6 +178,12 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
                 </strong>
                 Es una implementación técnica prediseñada que se adapta a tu marca y oferta. No es un desarrollo de software desde cero ni incluye diseño a medida ilimitado.
               </div>
+            </div>
+
+            <div className="shrink-0 w-full lg:w-[280px]">
+              <a href="./pages/ecosistema-digital.html" className="block overflow-hidden border border-neutral-700 bg-black">
+                <img src={serviceArtwork['pilar-5'].src} alt={serviceArtwork['pilar-5'].alt} loading="lazy" decoding="async" className="block w-full aspect-[16/9] object-cover" />
+              </a>
             </div>
 
             <div className="shrink-0 flex flex-col items-end gap-3 w-full lg:w-auto">
