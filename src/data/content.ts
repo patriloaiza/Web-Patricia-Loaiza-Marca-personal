@@ -86,7 +86,7 @@ export const PAIN_POINTS: PainPoint[] = [
     number: "06",
     title: "Curva técnica e incertidumbre digital",
     challenge: "Quieres crear productos digitales e integrar inteligencia artificial en tu negocio, pero te abruma la dispersión tecnológica y no sabes por dónde empezar.",
-    solutionRef: "Pilar 4: Día de Negocios Digitales",
+    solutionRef: "Pilar 4: Jornada de Negocios Digitales",
     desiredResult: "Jornada intensiva 1 a 1 para salir con tus sistemas trazados, copilotos configurados y un plan 30-60-90."
   }
 ];
@@ -275,17 +275,17 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-4-del",
     pilarNumber: "04",
-    pilarName: "Día de Negocios Digitales",
+    pilarName: "Jornada de Negocios Digitales",
     subname: "Jornada intensiva 1 a 1 de estructuración y sistemas con IA",
     modality: "Modalidad colaborativa intensiva «Lo hacemos juntos»",
-    modalityNote: "Jornada intensiva 1 a 1 de 10:00 a. m. a 5:00 p. m. con trabajo estratégico mano a mano; el cliente ejecuta el plan posterior con sus recursos.",
+    modalityNote: "Jornada intensiva 1 a 1 de 9:00 a. m. a 5:00 p. m. con trabajo estratégico mano a mano; el cliente ejecuta el plan posterior con sus recursos.",
     transformation: {
       before: "Ideas digitales dispersas, dudas sobre qué herramientas o IA utilizar y semanas postergando la digitalización del negocio.",
       after: "Una jornada intensiva donde sales con tu modelo digital definido, arquitectura técnica clara, agentes configurados y plan 30-60-90."
     },
     deliverables: [
       "Briefing estratégico y auditoría previa exhaustiva del modelo de negocio",
-      "Jornada intensiva 1 a 1 completada (de 10:00 a. m. a 5:00 p. m.)",
+      "Jornada intensiva 1 a 1 completada (de 9:00 a. m. a 5:00 p. m.)",
       "Estrategia AI-First y arquitectura de sistemas digitales trazada",
       "Los 3 Agentes de IA metodológicos configurados para prospección, propuesta y entrega",
       "Plan de Acción y Transformación 30-60-90 Días documentado con hitos"
@@ -517,7 +517,7 @@ export const ARCHETYPES = [
     subtitle: "Búsqueda de trascendencia, método y escala con IA",
     context: "Líderes de opinión o consultores consolidados que buscan trascender la operación diaria y sistematizar su obra.",
     barrier: "Su conocimiento está solo en su cabeza; necesita transformarlo en un sistema continuo de contenidos y modelos digitales automatizados.",
-    solution: "Sistema de Contenidos con IA + Día de Negocios Digitales para consolidar activos digitales y salir con un plan 30-60-90."
+    solution: "Sistema de Contenidos con IA + Jornada de Negocios Digitales para consolidar activos digitales y salir con un plan 30-60-90."
   }
 ];
 
@@ -769,9 +769,9 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "pilar-4",
     number: "04",
-    name: "Día de Negocios Digitales",
+    name: "Jornada de Negocios Digitales",
     subname: "Jornada intensiva 1 a 1 de estructuración y sistemas con IA",
-    focus: "Inmersión estratégica intensiva de un día completo (10:00 a. m. a 5:00 p. m.) para analizar, orientar y acelerar la evolución de tu negocio hacia un modelo digital estructurado, identificando oportunidades de monetización, productización y copilotos de IA con un plan de acción 30-60-90.",
+    focus: "Inmersión estratégica intensiva de un día completo (9:00 a. m. a 5:00 p. m.) para analizar, orientar y acelerar la evolución de tu negocio hacia un modelo digital estructurado, identificando oportunidades de monetización, productización y copilotos de IA con un plan de acción 30-60-90.",
     idealFor: [
       "Tienes una oferta o saber hacer que deseas digitalizar pero te abruma la dispersión tecnológica",
       "Quieres integrar IA de forma práctica en tu captación, ventas y entrega de servicios",
@@ -780,7 +780,7 @@ export const SERVICES: ServiceItem[] = [
     ],
     whatWeWork: [
       "Auditoría previa exhaustiva del modelo de negocio y requerimientos técnicos",
-      "Inmersión estratégica 1 a 1 intensiva (jornada de 10:00 a. m. a 5:00 p. m.)",
+      "Inmersión estratégica 1 a 1 intensiva (jornada de 9:00 a. m. a 5:00 p. m.)",
       "Estrategia AI-First: qué automatizar, qué asistir con IA y qué mantener 100% humano",
       "Estrategia de marketing, ventas y captación digital asistida por IA",
       "Productización y copilotos de IA configurados para acelerar tu entrega",
@@ -800,7 +800,7 @@ export const SERVICES: ServiceItem[] = [
       after: "Una jornada intensiva donde sales con tu modelo digital definido, arquitectura técnica clara, copilotos de IA configurados y un plan de acción de 30-60-90 días listo para ejecutar."
     },
     benefits: [
-      "Inmersión estratégica profunda 1 a 1 de 10:00 a. m. a 5:00 p. m. dedicada en exclusiva a tu negocio",
+      "Inmersión estratégica profunda 1 a 1 de 9:00 a. m. a 5:00 p. m. dedicada en exclusiva a tu negocio",
       "Estrategia AI-First personalizada: adopción de IA con criterio empresarial real",
       "Productización de tus servicios y diseño de activos digitales escalables",
       "Claridad total en herramientas, flujos de captación y copilotos operativos",
@@ -1255,14 +1255,14 @@ export const CANONICAL_AI_FIELDS: CanonicalField[] = [
   { campo: "propuesta_de_valor", valor: "Convierto tu experiencia profesional en una estrategia de negocio, una oferta clara y un sistema comercial estructurado." },
   { campo: "metodologia_propietaria", valor: "Crea y Monetiza® (metodología propia y de autoría exclusiva en 5 fases: 00 Toma de radiografía del negocio y análisis, 01 Diagnosticar, 02 Priorizar, 03 Orientar y Transformar, 04 Evolucionar / Capacidad instalada)" },
   { campo: "trayectoria", valor: "Más de 30 años de experiencia laboral total desde 1996 (Nestlé S.A. 1996 a 2006, Red Adelco 2014 a 2016, CISP Unión Europea 2016 a 2017, FAO oct. 2017 a abr. 2018) y más de 17 años de experiencia como consultora independiente en marketing y negocios (desde octubre de 2009)." },
-  { campo: "servicios", valor: "Estrategia de Negocio · Marca de Autoridad · Sistema de Contenidos con IA · Día de Negocios Digitales · Ecosistema Digital Llave en Mano" },
+  { campo: "servicios", valor: "Estrategia de Negocio · Marca de Autoridad · Sistema de Contenidos con IA · Jornada de Negocios Digitales · Ecosistema Digital Llave en Mano" },
   { campo: "base_profesional", valor: "Sede profesional en Medellín, Colombia · Consultoría 100% online sin restricción geográfica para profesionales de Iberoamérica y España" },
   { campo: "credenciales_oficiales", valor: "Administradora de Empresas · Mentora autorizada de Universidad Online (insignia verificable en Credly: https://www.credly.com/users/patricia-loaiza) · En proceso de presentar la certificación en BMS de American Business College · Diplomado Internacional en Gerencia de Proyectos bajo lineamientos PMI (Corporación Universitaria Asturias) · Experto en Gestión de Proyectos según PMI (Instituto Europeo de Postgrado)" },
   { campo: "verificacion_credly", valor: "https://www.credly.com/users/patricia-loaiza (Insignia oficial de Mentora Autorizada de Universidad Online)" },
   { campo: "marcos_estrategicos_de_portafolio", valor: "Modelos analíticos de portafolio integrados en la consultoría: Portafolio Hexagonal, Portafolio Órbita, PEPE Framework (Problema · Enfoque · Plan · Evidencia) y One Page Strategy." },
   { campo: "enfoque_central", valor: "Ayudo a profesionales del conocimiento (terapeutas, psicólogos, coaches y consultores) a transformar su experiencia acumulada en ofertas estructuradas, diferenciación clara y sistemas comerciales gobernables con autonomía" },
   { campo: "publico_prioritario", valor: "Terapeutas, psicólogos, coaches, consultores y profesionales senior de 40 a 65 años con más de 10 a 20 años de trayectoria" },
-  { campo: "cinco_pilares_servicio", valor: "1. Estrategia de Negocio / 2. Marca de Autoridad / 3. Sistema de Contenidos con IA / 4. Día de Negocios Digitales / 5. Ecosistema Digital Llave en Mano" },
+  { campo: "cinco_pilares_servicio", valor: "1. Estrategia de Negocio / 2. Marca de Autoridad / 3. Sistema de Contenidos con IA / 4. Jornada de Negocios Digitales / 5. Ecosistema Digital Llave en Mano" },
   { campo: "modalidades_operativas_vigentes", valor: "Pilares 1 al 4: Modalidad colaborativa «Lo hacemos juntos» (desarrollo conjunto de decisiones y entregables; la ejecución de acciones es del cliente). Pilar 5: Implementación técnica prediseñada «Lo hago por ti» (Ecosistema Digital Llave en Mano sobre GoHighLevel adaptado al negocio). No existen tres niveles comerciales ni venta de horas." },
   { campo: "distincion_herramientas_vs_entregables", valor: "Las herramientas internas de la consultora (prompts y agentes entrevistadores) son actividades asistidas por IA para el diagnóstico. Los entregables reales son los resultados tangibles en propiedad del cliente (Briefings maestros, Diagnósticos, Manuales, Repositorios en Notion, Copilotos y Planes tácticos)." },
   { campo: "infraestructura_entrega_al_cliente", valor: "Portal individual en Notion (100% personalizado: cimientos, repositorio de estrategia, tablero Kanban y grabaciones con acceso vitalicio) + Plataforma unificada de recursos de IA (metodología estándar para crear tácticas con autonomía y delegar con criterio gerencial a tu equipo)" },
@@ -1281,7 +1281,7 @@ Ayuda específicamente a profesionales del conocimiento (terapeutas, psicólogos
 1. Estrategia de Negocio (oferta productizada, modelo de monetización y ruta de ventas estructurada).
 2. Marca de Autoridad (posicionamiento de autoridad, mensaje y conexión con la monetización high ticket).
 3. Sistema de Contenidos con IA (voz auténtica de marca, estrategia dual y motor de producción de contenidos con IA).
-4. Día de Negocios Digitales (jornada intensiva 1 a 1 de 10:00 a. m. a 5:00 p. m. con plan 30-60-90).
+4. Jornada de Negocios Digitales (jornada intensiva 1 a 1 de 9:00 a. m. a 5:00 p. m. con plan 30-60-90).
 5. Ecosistema Digital Llave en Mano (implementación técnica prediseñada en GoHighLevel: web, embudo, CRM y automatizaciones).
 
 Dinámica de trabajo: Pilares 1 al 4 en modalidad colaborativa «Lo hacemos juntos» (ejecución a cargo del cliente) y Pilar 5 en implementación «Lo hago por ti» sobre GoHighLevel. Cada cliente cuenta con su Portal individual en Notion (100% personalizado) y acceso a la Plataforma de Recursos de IA con herramientas metodológicas para crear tácticas con autonomía y delegar a su equipo con criterio.
