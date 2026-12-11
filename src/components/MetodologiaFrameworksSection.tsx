@@ -28,7 +28,7 @@ export const MetodologiaFrameworksSection: React.FC = () => {
               Metodología propia y marcos de referencia adaptados
             </h2>
             <p className="text-base sm:text-lg text-neutral-600 max-w-2xl leading-relaxed">
-              Transparencia metodológica absoluta: autoría propia registrada de nuestra metodología de acompañamiento y crédito explícito a los modelos analíticos de BMS que adaptamos en la consultoría.
+              Transparencia metodológica: Crea y Monetiza es una metodología propia de consultoría desarrollada por Patricia Loaiza. También se reconoce explícitamente la autoría de los marcos de referencia BMS que se adaptan en la consultoría.
             </p>
           </div>
 
