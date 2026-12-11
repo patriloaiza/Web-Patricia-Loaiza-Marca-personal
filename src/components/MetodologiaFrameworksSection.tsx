@@ -66,7 +66,7 @@ export const MetodologiaFrameworksSection: React.FC = () => {
                 <div>
                   <div className="flex items-center justify-between pb-4 mb-4 border-b border-neutral-200">
                     <span className="px-2.5 py-1 bg-[#E30613] text-white text-[11px] font-black uppercase tracking-wider font-mono">
-                      AUTORÍA PROPIA REGISTRADA
+                      METODOLOGÍA PROPIA
                     </span>
                     <span className="text-xs font-mono font-bold text-neutral-700">
                       POR PATRICIA LOAIZA
