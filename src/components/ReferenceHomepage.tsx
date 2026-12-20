@@ -75,7 +75,7 @@ const PILLAR_ART: Record<string, string> = {
 const METHOD_STAGES = [
   { number: '00', title: 'Comprender', short: 'Contexto y antecedentes', image: ART.strategy },
   { number: '01', title: 'Diagnosticar', short: 'Brechas y prioridades', image: ART.diagnosis },
-  { number: '02', title: 'Decidir', short: 'Estrategia y oferta', image: ART.chess },
+  { number: '02', title: 'Decidir', short: 'Estrategia y oferta', image: ART.diagnosis },
   { number: '03', title: 'Construir', short: 'Activos y sistemas con IA', image: ART.contentSystem },
   { number: '04', title: 'Transferir', short: 'Autonomía para continuar', image: ART.system }
 ];
@@ -122,44 +122,45 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
-      <section className="rh-connect" id="conectar-piezas">
-        <div className="rh-wrap rh-connect-grid">
-          <div className="rh-connect-art"><img src={ART.chess} alt="Reina roja de cristal y piezas transparentes sobre tablero: estrategia y dirección" loading="lazy" /></div>
-          <div className="rh-connect-copy">
-            <span className="rh-kicker">Conecta las piezas · El desafío</span>
-            <h2>Una estrategia de marketing y negocios que transforma tu experiencia en <em>resultados reales.</em></h2>
-            <p>El reto es dejar de improvisar y construir una estructura que puedas dirigir con criterio.</p>
-          </div>
-        </div>
-      </section>
-
       <section className="rh-avatar-evolution" id="problemas">
         <div className="rh-wrap">
-          <figure className="rh-avatar-infographic">
-            <img
-              src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/a_clean_modern_infographic_landing_page_section_i.png"
-              alt="Tres perfiles de profesionales con trayectoria: Experto Invisible, que necesita hacer visible el valor de su oferta; Profesional Saturado, que necesita organizar su experiencia y dejar de depender de cada tarea; y Visionario del Legado, que busca un negocio sostenible y con autonomía. Tres puntos de partida para una misma transformación."
-              loading="lazy"
-              width="1954"
-              height="805"
-            />
-          </figure>
-          <div className="rh-avatar-mobile-copy" aria-label="Los tres perfiles de cliente">
-            <article>
-              <span>NIVEL 01</span>
-              <h3>Experto Invisible</h3>
-              <p>Sabes mucho, pero tu oferta no refleja todo tu valor. Define tus servicios y muestra qué los hace diferentes.</p>
+          <div className="rh-avatar-heading">
+            <span className="rh-kicker">El desafío de los profesionales con trayectoria</span>
+            <h2>Consultoría de marketing y negocios: identifica qué está frenando tu negocio</h2>
+            <p>Tu experiencia merece una oferta que se entienda, una autoridad visible y procesos que puedas sostener.</p>
+          </div>
+          <div className="rh-avatar-cards">
+            <article className="rh-avatar-card">
+              <div className="rh-avatar-art rh-avatar-expert" role="img" aria-label="Figura profesional de cristal con signo de interrogación rojo, símbolo de una experiencia valiosa que todavía no se hace visible"></div>
+              <div className="rh-avatar-copy">
+                <span className="rh-avatar-level">Nivel 1</span>
+                <h3>El Experto Invisible</h3>
+                <b>Sabes mucho, pero tu oferta no lo refleja.</b>
+                <p>Define tus servicios y muestra qué los hace diferentes.</p>
+              </div>
             </article>
-            <article>
-              <span>NIVEL 02</span>
-              <h3>Profesional Saturado</h3>
-              <p>Tienes trayectoria, pero aún no te ven como referente. Haz visible tu criterio y el valor de lo que sabes.</p>
+            <article className="rh-avatar-card">
+              <div className="rh-avatar-art rh-avatar-saturated" role="img" aria-label="Figura profesional de cristal con gafas y estrella roja, símbolo de trayectoria que necesita visibilidad y reconocimiento"></div>
+              <div className="rh-avatar-copy">
+                <span className="rh-avatar-level">Nivel 2</span>
+                <h3>El Profesional Saturado</h3>
+                <b>Tienes trayectoria, pero aún no te ven como referente.</b>
+                <p>Haz visible tu criterio y el valor de lo que sabes.</p>
+              </div>
             </article>
-            <article>
-              <span>NIVEL 03</span>
-              <h3>Visionario del Legado</h3>
-              <p>El negocio depende demasiado de ti. Ordena y documenta los procesos para que sea sostenible, escalable y con impacto.</p>
+            <article className="rh-avatar-card">
+              <div className="rh-avatar-art rh-avatar-visionary" role="img" aria-label="Figura profesional de cristal observando el horizonte con binoculares rojos, símbolo de visión, proyección y legado"></div>
+              <div className="rh-avatar-copy">
+                <span className="rh-avatar-level">Nivel 3</span>
+                <h3>El Visionario del Legado</h3>
+                <b>El negocio depende demasiado de ti.</b>
+                <p>Ordena y documenta los procesos para ganar autonomía y proyectar a largo plazo.</p>
+              </div>
             </article>
+          </div>
+          <div className="rh-avatar-challenge">
+            <span className="rh-challenge-target" aria-hidden="true">◎</span>
+            <p><b>El reto:</b> dejar de improvisar y construir una estructura que puedas dirigir con criterio.</p>
           </div>
         </div>
       </section>
