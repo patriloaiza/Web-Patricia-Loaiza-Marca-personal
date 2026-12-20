@@ -320,7 +320,7 @@ const renderSubNavbar = (activePilarId: string) => `
         <a href="./estrategia-de-negocio.html" class="btn-nav-tab ${activePilarId === 'pilar-1' ? 'active' : ''}">ESTRATEGIA DE NEGOCIO</a>
         <a href="./marca-personal.html" class="btn-nav-tab ${activePilarId === 'pilar-2' ? 'active' : ''}">MARCA PERSONAL</a>
         <a href="./sistema-de-contenidos.html" class="btn-nav-tab ${activePilarId === 'pilar-3' ? 'active' : ''}">SISTEMA DE CONTENIDOS</a>
-        <a href="./dia-de-negocios-digitales.html" class="btn-nav-tab ${activePilarId === 'pilar-4' ? 'active' : ''}">DÍA DE NEGOCIOS DIGITALES</a>
+        <a href="./dia-de-negocios-digitales.html" class="btn-nav-tab ${activePilarId === 'pilar-4' ? 'active' : ''}">CREA Y LANZA TU PRODUCTO DIGITAL</a>
         <a href="./ecosistema-digital.html" class="btn-nav-tab ${activePilarId === 'pilar-5' ? 'active' : ''}">ECOSISTEMA DIGITAL</a>
       </div>
       <a href="${PREDIAGNOSTICO_BASE}?utm_source=seo&utm_medium=subnav&utm_campaign=pilar-nav" target="_blank" rel="noopener noreferrer" style="color: #FFF; background-color: #171717; border: 1px solid #404040; padding: 6px 12px; font-size: 11px; font-weight: 700; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; text-decoration: none; flex-shrink: 0; display: inline-flex; align-items: center; gap: 5px;">
@@ -392,7 +392,7 @@ const renderFooter = () => `
             <li><a href="./estrategia-de-negocio.html" style="color: #A3A3A3; text-decoration: none;">Pilar 1: Estrategia de Negocio</a></li>
             <li><a href="./marca-personal.html" style="color: #A3A3A3; text-decoration: none;">Pilar 2: Marca Personal</a></li>
             <li><a href="./sistema-de-contenidos.html" style="color: #A3A3A3; text-decoration: none;">Pilar 3: Sistema de Contenidos</a></li>
-            <li><a href="./dia-de-negocios-digitales.html" style="color: #A3A3A3; text-decoration: none;">Pilar 4: Día de Negocios Digitales</a></li>
+            <li><a href="./dia-de-negocios-digitales.html" style="color: #A3A3A3; text-decoration: none;">Pilar 4: CREA Y LANZA TU PRODUCTO DIGITAL</a></li>
             <li><a href="./ecosistema-digital.html" style="color: #f87171; text-decoration: none;">Pilar 5: Ecosistema Llave en Mano</a></li>
           </ul>
         </div>
@@ -1098,7 +1098,7 @@ const sobrePatriciaHtml = `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   ${GA4_HEAD_SNIPPET}
   <title>Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales</title>
-  <meta name="description" content="Conoce la trayectoria de Patricia Loaiza: más de 30 años de experiencia acumulada conectando rigor administrativo corporativo (Nestlé), dirección de proyectos territoriales en FAO y Unión Europea, y consultoría estratégica." />
+  <meta name="description" content="Conoce la trayectoria de Patricia Loaiza en gestión corporativa, cooperación internacional y desarrollo territorial, y más de 9 años de consultoría independiente en marketing y negocios desde junio de 2017." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -1109,7 +1109,7 @@ const sobrePatriciaHtml = `<!doctype html>
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="${BASE_URL}/pages/sobre-patricia.html" />
   <meta property="og:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
-  <meta property="og:description" content="Más de 30 años de experiencia acumulada conectando rigor corporativo, dirección de proyectos territoriales y consultoría de negocios." />
+  <meta property="og:description" content="Trayectoria en gestión corporativa, cooperación internacional y desarrollo territorial; más de 9 años de consultoría independiente en marketing y negocios." />
   <meta property="og:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
   <meta property="og:site_name" content="Patricia Loaiza · Consultora de Marketing y Negocios" />
 
@@ -1136,7 +1136,7 @@ const sobrePatriciaHtml = `<!doctype html>
         Estrategia, experiencia institucional y criterio tecnológico.
       </h1>
       <p style="font-size: 16px; color: #525252; max-width: 800px; line-height: 1.6; margin: 0 0 36px;">
-        Más de 30 años de experiencia conectando el rigor administrativo corporativo, la coordinación de proyectos territoriales en organismos multilaterales y la consultoría estratégica para profesionales del conocimiento.
+        Trayectoria en gestión corporativa y coordinación de proyectos de desarrollo territorial; más de 9 años de consultoría independiente en marketing y negocios desde junio de 2017.
       </p>
 
       <!-- Cuadro de Datos Rápidos -->
@@ -1178,8 +1178,8 @@ const sobrePatriciaHtml = `<!doctype html>
           </div>
         </div>
         <div style="margin-top: 16px; pt-2; border-top: 1px solid #262626; display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-family: 'JetBrains Mono', monospace; padding-top: 12px;">
-          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Desde 1996: gestión corporativa, cooperación y consultoría. Más de 9 años como consultora independiente en marketing y negocios (desde junio de 2017).</span>
-          <strong style="color: #f87171;">+30 AÑOS DE EXPERIENCIA INTEGRAL</strong>
+          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Gestión corporativa y cooperación internacional; más de 9 años como consultora independiente en marketing y negocios desde junio de 2017.</span>
+          <strong style="color: #f87171;">+9 AÑOS DE CONSULTORÍA INDEPENDIENTE</strong>
         </div>
       </div>
 
@@ -1423,7 +1423,7 @@ const forAiHtml = `<!DOCTYPE html>
           "https://www.credly.com/users/patricia-loaiza"
         ],
         "jobTitle": "Consultora de Marketing y Negocios · Creadora de la Metodología Propia Crea y Monetiza®",
-        "description": "Consultora estratégica con más de 30 años de experiencia integral laboral (desde 1996) en gestión corporativa multinacional (Nestlé), formulación de proyectos territoriales (FAO ONU, CISP Unión Europea, Red Adelco) y más de 9 años de consultoría independiente para profesionales del conocimiento (desde junio de 2017).",
+        "description": "Consultora de marketing y negocios con trayectoria en gestión corporativa, cooperación internacional y desarrollo territorial, y más de 9 años de consultoría independiente para profesionales del conocimiento desde junio de 2017.",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Medellín",
@@ -1492,7 +1492,7 @@ const forAiHtml = `<!DOCTYPE html>
           <li><strong>Nombre profesional:</strong> Patricia Loaiza (también conocida como Patri Loaiza).</li>
           <li><strong>Rol principal:</strong> Consultora de marketing y negocios · Creadora de la Metodología propia CREA Y MONETIZA®.</li>
           <li><strong>Sede y cobertura:</strong> Con sede profesional en Medellín, Antioquia, Colombia. Consultoría y atención 100% online sin restricción geográfica para Colombia, Iberoamérica y España.</li>
-          <li><strong>Experiencia profesional acumulada:</strong> Más de 30 años de experiencia laboral total desde 1996 en gestión corporativa y proyectos de desarrollo territorial, con más de 9 años como consultora independiente de marketing y negocios (desde junio de 2017).</li>
+          <li><strong>Experiencia profesional acumulada:</strong> Trayectoria en gestión corporativa y proyectos de desarrollo territorial, con más de 9 años como consultora independiente de marketing y negocios desde junio de 2017.</li>
           <li><strong>Trayectoria institucional demostrable:</strong>
             <ul>
               <li>Gestión y comercialización corporativa multinacional en <strong>Nestlé</strong> (1996 a 2006).</li>
