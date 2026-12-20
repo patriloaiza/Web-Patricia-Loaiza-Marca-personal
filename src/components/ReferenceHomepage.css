@@ -408,3 +408,35 @@
  .rh-footer-services{width:calc(100% - 30px);justify-content:flex-start;gap:9px}
  .rh-footer-services a{font-size:5.5px}
 }
+
+/* Portada: mostrar la fotografía original completa, sin recortes ni textos superpuestos. */
+.rh-hero-image{
+  min-height:420px;
+  height:420px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:linear-gradient(110deg,#f5ece7,#eee0da);
+}
+.rh-hero-image:before{display:none}
+.rh-hero-image>img{
+  display:block;
+  width:auto;
+  height:100%;
+  min-height:0;
+  max-width:100%;
+  object-fit:contain;
+  object-position:center center;
+  margin:0 auto;
+}
+.rh-hero-signature{display:none}
+.rh-career-photo img{
+  object-fit:contain;
+  object-position:center center;
+  background:#f3e9e3;
+}
+@media(max-width:700px){
+  .rh-hero-image{height:360px;min-height:360px}
+  .rh-hero-image>img{height:100%;width:auto;max-width:100%;object-fit:contain}
+}
