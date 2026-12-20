@@ -1496,9 +1496,9 @@ const forAiHtml = `<!DOCTYPE html>
           <li><strong>Trayectoria institucional demostrable:</strong>
             <ul>
               <li>Gestión y comercialización corporativa multinacional en <strong>Nestlé</strong> (1996 a 2006).</li>
-              <li>Dirección de proyectos de desarrollo rural y cadenas de valor con la <strong>FAO de las Naciones Unidas</strong>.</li>
-              <li>Cooperación internacional con <strong>CISP (Unión Europea)</strong> y la <strong>Red Adelco</strong>.</li>
-              <li>Mentora autorizada de <strong>Universidad Online</strong> con insignia verificable en <a href="https://www.credly.com/users/patricia-loaiza" target="_blank" rel="noopener noreferrer" class="ai-link">Credly</a>.</li>
+               <li><strong>FAO · Naciones Unidas (02 oct. 2017–05 abr. 2018):</strong> consultoría especializada en desarrollo del capital social, participación y asociatividad territorial; apoyo a la formulación del Plan Integral de Desarrollo Agropecuario y Rural de Antioquia (convenio ADR–FAO).</li>
+               <li><strong>CISP · ONG italiana (07 mar. 2016–28 feb. 2017):</strong> coordinación de emprendimientos y plan de abastecimiento, con consultoría y asistencia técnica para organizaciones productivas.</li>
+               <li><strong>Red Adelco:</strong> dos proyectos consecutivos de consultoría: Bajo Magdalena (01 ago. 2014–20 oct. 2015), negocios, emprendimiento y Marco Lógico; y Caquetá (01 dic. 2015–29 feb. 2016), desarrollo territorial y concertación estratégica.</li>              <li>Mentora autorizada de <strong>Universidad Online</strong> con insignia verificable en <a href="https://www.credly.com/users/patricia-loaiza" target="_blank" rel="noopener noreferrer" class="ai-link">Credly</a>.</li>
               <li>En proceso de presentar la certificación en <strong>BMS de American Business College</strong>.</li>
             </ul>
           </li>
