@@ -93,39 +93,39 @@ export const PAIN_POINTS: PainPoint[] = [
 
 export const PROCESS_5_STEPS = [
   {
+    step: "00",
+    title: "Onboarding",
+    subtitle: "Recopilación de antecedentes y contexto",
+    action: "Recopilación de antecedentes, expectativas, contexto, materiales y acuerdos necesarios para iniciar el proceso.",
+    output: "Briefing inicial, repositorio de antecedentes y acuerdos de trabajo."
+  },
+  {
     step: "01",
-    title: "Entender",
-    subtitle: "Onboarding y recopilación de antecedentes",
-    action: "Levantamiento de tu base de conocimiento, clientes atendidos, modelo actual y expectativas prioritarias.",
-    output: "Dossier inicial de antecedentes y acuerdos de trabajo."
+    title: "Diagnóstico inicial",
+    subtitle: "Evaluación del negocio y sus prioridades",
+    action: "Evaluación del negocio, la oferta, el posicionamiento, la comunicación y los activos existentes para identificar brechas y prioridades.",
+    output: "Informe de diagnóstico, matriz de brechas y focos de intervención."
   },
   {
     step: "02",
-    title: "Diagnosticar",
-    subtitle: "Auditoría integral multidimensional",
-    action: "Evaluación clínica de tu oferta, precios, comunicación, activos digitales y cuellos de botella reales.",
-    output: "Informe de diagnóstico y mapa de brechas críticas."
+    title: "Investigación, estrategia y consultoría",
+    subtitle: "Análisis y desarrollo de la intervención",
+    action: "Investigación, definición de decisiones y desarrollo de entregables estratégicos según el área de intervención acordada.",
+    output: "Entregables estratégicos y hoja de ruta correspondiente al proyecto."
   },
   {
     step: "03",
-    title: "Priorizar",
-    subtitle: "Definición del área de intervención",
-    action: "Selección de la prioridad estratégica inmediata para evitar la dispersión de tiempo, dinero y energía.",
-    output: "Hoja de ruta priorizada con cronograma y objetivos."
+    title: "Activos de IA",
+    subtitle: "Desarrollo y transferencia de herramientas",
+    action: "Desarrollo de herramientas, prompts y activos de inteligencia artificial vinculados al trabajo realizado y a las necesidades del cliente.",
+    output: "Activos de IA documentados y pautas para utilizarlos con criterio."
   },
   {
     step: "04",
-    title: "Orientar y Transformar",
-    subtitle: "Estructuración de ofertas y sistemas con IA",
-    action: "Diseño de la oferta productizada, narrativa de autoridad, configuración de plataformas y copilotos de IA.",
-    output: "Activos listos: ofertas, mensajes y sistemas comerciales."
-  },
-  {
-    step: "05",
-    title: "Evolucionar",
-    subtitle: "Transferencia de capacidad instalada",
-    action: "Entrega de manuales, protocolos operativos y capacitación directa para garantizar tu autonomía total.",
-    output: "Operación gobernada con total soberanía y cero dependencia."
+    title: "Offboarding",
+    subtitle: "Cierre y transferencia de capacidad instalada",
+    action: "Consolidación de entregables, revisión de acuerdos, transferencia de capacidades y cierre formal del proceso.",
+    output: "Dossier final, acuerdos de continuidad y transferencia de capacidad instalada."
   }
 ];
 
