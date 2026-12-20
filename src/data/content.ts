@@ -305,7 +305,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-5-del",
     pilarNumber: "05",
-    pilarName: "Ecosistema Digital Llave en Mano",
+    pilarName: "CREA Y MONETIZA CON GOHIGHLEVEL",
     subname: "Implementación llave en mano de tu ecosistema digital en GoHighLevel.",
     modality: "Modalidad de implementación «Lo hago por ti»",
     modalityNote: "Implementación técnica prediseñada llave en mano que se adapta a la marca, oferta y necesidades del cliente sobre GoHighLevel (GHL). Salvedad: no es un desarrollo desde cero ni diseño a medida sin límites.",
