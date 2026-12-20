@@ -84,59 +84,7 @@ const METHOD_STAGES = [
 ];
 
 const PhaseCrystalIcon: React.FC<{ index: number }> = ({ index }) => (
-  <svg className="rh-phase-crystal-svg" viewBox="0 0 240 170" role="img" aria-hidden="true">
-    <defs>
-      <linearGradient id="phaseGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".96"/><stop offset=".48" stopColor="#f7e4df" stopOpacity=".48"/><stop offset="1" stopColor="#fff" stopOpacity=".9"/></linearGradient>
-      <linearGradient id="phaseRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ff888b"/><stop offset=".48" stopColor="#E40714"/><stop offset="1" stopColor="#99000a"/></linearGradient>
-      <linearGradient id="phaseEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#fff"/><stop offset=".5" stopColor="#d9aaa3"/><stop offset="1" stopColor="#fff"/></linearGradient>
-      <filter id="phaseShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
-    </defs>
-    <ellipse cx="120" cy="153" rx="75" ry="8" fill="#7d2925" opacity=".13" filter="url(#phaseShadow)"/>
-    {index === 0 && <g>
-      <circle cx="83" cy="47" r="23" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="3"/>
-      <path d="M43 128q0-45 40-45t40 45z" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="3"/>
-      <circle cx="151" cy="51" r="22" fill="url(#phaseRed)" stroke="#a70b13" strokeWidth="3"/>
-      <path d="M117 128q0-43 35-43t36 43z" fill="url(#phaseRed)" stroke="#a70b13" strokeWidth="3"/>
-      <circle cx="126" cy="118" r="26" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="3"/>
-      <path d="M114 118l9 9 17-20" fill="none" stroke="#B2030A" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
-      <path d="M69 29l9-7m-18 18l5-4m87 0l8-8" stroke="#fff" strokeWidth="4" strokeLinecap="round"/>
-    </g>}
-    {index === 1 && <g>
-      <circle cx="104" cy="74" r="54" fill="url(#phaseGlass)" stroke="#d6aaa1" strokeWidth="5"/>
-      <circle cx="104" cy="74" r="45" fill="none" stroke="#fff" strokeWidth="3" opacity=".9"/>
-      <path d="M142 113l50 39q9 5 15-5l-6-9-47-40" fill="url(#phaseRed)" stroke="#a70b13" strokeWidth="3"/>
-      <path d="M76 96V79h13v17m8 0V61h14v35m8 0V46h14v50" fill="url(#phaseRed)" stroke="#B2030A" strokeWidth="2"/>
-      <path d="M73 42l11-9m-1 19l7-6" stroke="#fff" strokeWidth="4" strokeLinecap="round"/>
-    </g>}
-    {index === 2 && <g>
-      <path d="M120 10q-8 0-8 9v9q-48 7-53 53-5 54 61 62 66-8 61-62-5-46-53-53v-9q0-9-8-9z" fill="url(#phaseGlass)" stroke="#d5aaa0" strokeWidth="4"/>
-      <circle cx="120" cy="82" r="48" fill="none" stroke="#fff" strokeWidth="3"/>
-      <path d="M120 35l12 42-12 51-12-51z" fill="url(#phaseRed)" stroke="#9e0710" strokeWidth="2"/>
-      <path d="M73 82l42-10 10 10-10 10z" fill="#fff" fillOpacity=".78" stroke="#cda49b" strokeWidth="2"/>
-      <path d="M120 43v-8m0 94v-8m-39-39h-8m102 0h-8" stroke="#b98e86" strokeWidth="2"/>
-      <circle cx="120" cy="82" r="7" fill="#fff" stroke="#B2030A" strokeWidth="3"/>
-    </g>}
-    {index === 3 && <g>
-      <path d="M38 70l34-19 35 19v45l-35 20-34-20z" fill="url(#phaseGlass)" stroke="#d5aaa0" strokeWidth="3"/>
-      <path d="M132 70l34-19 35 19v45l-35 20-34-20z" fill="url(#phaseGlass)" stroke="#d5aaa0" strokeWidth="3"/>
-      <path d="M85 36l35-20 35 20v48l-35 20-35-20z" fill="url(#phaseGlass)" stroke="#d5aaa0" strokeWidth="3"/>
-      <path d="M85 36l35 20 35-20-35-20z" fill="#fff" fillOpacity=".85" stroke="#d5aaa0" strokeWidth="2"/>
-      <path d="M120 56v48l35-20V36z" fill="url(#phaseRed)" stroke="#a70b13" strokeWidth="2"/>
-      <path d="M85 36l35 20v48L85 84z" fill="#fff" fillOpacity=".5" stroke="#d5aaa0" strokeWidth="2"/>
-      <text x="120" y="84" textAnchor="middle" fontSize="23" fontWeight="900" fill="#fff">IA</text>
-      <path d="M54 77l17 10m115-10l-17 10" stroke="#fff" strokeWidth="3" opacity=".9"/>
-    </g>}
-    {index === 4 && <g>
-      <path d="M40 35q0-7 8-7h125q8 0 8 7v83H40z" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="4"/>
-      <path d="M52 42h117v64H52z" fill="#fff" fillOpacity=".7" stroke="#e3c9c2" strokeWidth="2"/>
-      <path d="M26 124h170l-17 16H43z" fill="url(#phaseGlass)" stroke="#cfa69e" strokeWidth="3"/>
-      <path d="M72 96V83h15v13m12 0V69h15v27m12 0V54h15v42" fill="url(#phaseRed)" stroke="#B2030A" strokeWidth="2"/>
-      <path d="M68 86l38-18 32-25" fill="none" stroke="#B2030A" strokeWidth="4" strokeLinecap="round"/>
-      <path d="M128 44l13-5-3 14" fill="none" stroke="#B2030A" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/>
-      <path d="M181 22v-9q0-8 8-8t8 8v40l-16-8z" fill="url(#phaseRed)" stroke="#a70b13" strokeWidth="2"/>
-      <path d="M181 22h16" stroke="#fff" strokeWidth="2"/>
-    </g>}
-  </svg>
+  <div className={`rh-phase-crystal-image rh-phase-crystal-image-${index}`} aria-hidden="true" />
 );
 
 export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPilar }) => {
