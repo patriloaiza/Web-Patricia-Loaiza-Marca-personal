@@ -1178,7 +1178,7 @@ const sobrePatriciaHtml = `<!doctype html>
           </div>
         </div>
         <div style="margin-top: 16px; pt-2; border-top: 1px solid #262626; display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-family: 'JetBrains Mono', monospace; padding-top: 12px;">
-          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Desde 1996: gestión corporativa, cooperación y consultoría. Más de 17 años como consultora independiente en marketing y negocios (desde octubre de 2009).</span>
+          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Desde 1996: gestión corporativa, cooperación y consultoría. Más de 9 años como consultora independiente en marketing y negocios (desde junio de 2017).</span>
           <strong style="color: #f87171;">+30 AÑOS DE EXPERIENCIA INTEGRAL</strong>
         </div>
       </div>
@@ -1616,7 +1616,7 @@ ${HITOS_EVOLUCION.map((h) => `- **${h.organization}**${h.period ? ` (${h.period}
 
 ## 2. Metodología Propia CREA Y MONETIZA® (5 Pasos)
 
-${PROCESS_5_STEPS.map((st) => `- **Paso ${st.step} · ${st.title}** (${st.subtitle}): ${st.action} *Entregable:* ${st.output}`).join('\n')}
+${METHODOLOGY_CREA_Y_MONETIZA.map((st) => `- **${st.phase} · ${st.title}** (${st.subtitle}): ${st.description} *Resultados y entregables:* ${st.deliverables.join('; ')}`).join('\n')}
 
 ## 3. Catálogo Completo de los 5 Pilares de Servicio (Estructura, Mensaje y Recorrido Comercial)
 
