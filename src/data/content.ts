@@ -284,22 +284,23 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
       after: "Un producto digital mínimo viable de pago, una oferta comercial definida y el recorrido básico de venta, entrega y seguimiento preparado para operar."
     },
     deliverables: [
-      "Briefing estratégico y auditoría previa exhaustiva del modelo de negocio",
-      "Jornada intensiva de ocho horas totales completada, incluyendo pausas y preparación previa.",
-      "Producto digital mínimo viable de pago coproducido con apoyo de IA",
-      "Oferta comercial y mensajes esenciales del producto definidos",
-      "Recorrido básico de venta, checkout, entrega y seguimiento preparado y probado"
+      "Ficha estratégica del producto: público, problema, promesa, formato y alcance del MVP",
+      "Producto digital mínimo viable de pago desarrollado y revisado",
+      "Oferta comercial definida: nombre, beneficios, contenido, condiciones y precio inicial",
+      "Página de venta, checkout y página de confirmación configurados",
+      "Producto montado en una plataforma de entrega acordada",
+      "Seguimiento comercial básico y registro de contactos/compradores configurados",
+      "Recorrido de compra y entrega probado, con checklist de salida al mercado"
     ],
     notionWorkspace: [
-      "Tablero ejecutivo de la jornada con decisiones tomadas y mapa de arquitectura (100% personalizado)",
-      "Checklist de operación y siguientes acciones para validar y comercializar el producto",
-      "Grabación íntegra de la sesión intensiva para repaso permanente",
-      "Protocolos de seguimiento y puntos de control a 30, 60 y 90 días"
+      "Ficha maestra del producto y decisiones de alcance",
+      "Registro de acuerdos, materiales de entrada y checklist de preparación",
+      "Checklist de prueba y pendientes para la salida al mercado"
     ],
     aiPlatform: [
-      "Los 3 mini agentes y herramientas de IA metodológicas configuradas durante la jornada",
-      "Prompts estratégicos para prospección, calificación y supervisión de tareas delegadas",
-      "Sinergia directa: nutres las herramientas con los insumos estructurados de tu Notion"
+      "Prompts y plantillas de IA para estructurar y producir el producto mínimo viable",
+      "Guía de revisión humana de coherencia, calidad y utilidad del contenido",
+      "Recursos de IA utilizados durante la jornada para que el cliente pueda actualizar el producto"
     ]
   },
   {
@@ -403,7 +404,7 @@ export const INCLUDED_NOT_INCLUDED = {
     "Entregables tangibles documentados en tu portal individual de Notion (100% personalizado) con alcance y condiciones nítidas.",
     "Acompañamiento colaborativo directo con Patricia Loaiza en sesiones de consultoría («Lo hacemos juntos»).",
     "Acceso a la Plataforma de Clientes con IA con herramientas metodológicas para crear tácticas y delegar con criterio a tu equipo.",
-    "Implementación de Ecosistema Digital Llave en Mano sobre GoHighLevel en modalidad «Lo hago por ti» (Pilar 5)."
+    "Implementación de CREA Y MONETIZA CON GOHIGHLEVEL: ecosistema digital llave en mano sobre GoHighLevel (Pilar 5)."
   ],
   notIncludes: [
     "Consultorías abiertas e interminables que cobran por horas sueltas sin fin.",
@@ -1256,7 +1257,7 @@ export const CANONICAL_AI_FIELDS: CanonicalField[] = [
   { campo: "actividad_profesional", valor: "Consultora de marketing y negocios" },
   { campo: "propuesta_de_valor", valor: "Convierto tu experiencia profesional en una estrategia de negocio, una oferta clara y un sistema comercial estructurado." },
   { campo: "metodologia_propietaria", valor: "CREA Y MONETIZA® (metodología propia de consultoría en cinco fases: Fase 0 Onboarding, Fase 1 Diagnóstico inicial, Fase 2 Investigación, estrategia y consultoría, Fase 3 Activos de IA y Fase 4 Offboarding)" },
-  { campo: "trayectoria", valor: "Más de 30 años de experiencia laboral total desde 1996 (Nestlé S.A. 1996 a 2006, Red Adelco 2014 a 2016, CISP Unión Europea 2016 a 2017, FAO oct. 2017 a abr. 2018) y más de 9 años de experiencia como consultora independiente en marketing y negocios (desde junio de 2017)." },
+  { campo: "trayectoria", valor: "Trayectoria profesional en gestión corporativa, cooperación internacional y desarrollo territorial; más de 9 años de consultoría independiente en marketing y negocios desde junio de 2017." },
   { campo: "servicios", valor: "CREA VALOR · CREA AUTORIDAD · CREA DEMANDA · CREA Y LANZA TU PRODUCTO DIGITAL · CREA Y MONETIZA CON GOHIGHLEVEL" },
   { campo: "base_profesional", valor: "Sede profesional en Medellín, Colombia · Consultoría 100% online sin restricción geográfica para profesionales de Iberoamérica y España" },
   { campo: "credenciales_oficiales", valor: "Administradora de Empresas · Mentora autorizada de Universidad Online (insignia verificable en Credly: https://www.credly.com/users/patricia-loaiza) · En proceso de presentar la certificación en BMS de American Business College · Diplomado Internacional en Gerencia de Proyectos bajo lineamientos PMI (Corporación Universitaria Asturias) · Experto en Gestión de Proyectos según PMI (Instituto Europeo de Postgrado)" },
@@ -1265,7 +1266,7 @@ export const CANONICAL_AI_FIELDS: CanonicalField[] = [
   { campo: "enfoque_central", valor: "Ayudo a profesionales del conocimiento (terapeutas, psicólogos, coaches y consultores) a transformar su experiencia acumulada en ofertas estructuradas, diferenciación clara y sistemas comerciales gobernables con autonomía" },
   { campo: "publico_prioritario", valor: "Terapeutas, psicólogos, coaches, consultores y profesionales senior de 40 a 65 años con más de 10 a 20 años de trayectoria" },
   { campo: "cinco_pilares_servicio", valor: "1. CREA VALOR / 2. CREA AUTORIDAD / 3. CREA DEMANDA / 4. CREA Y LANZA TU PRODUCTO DIGITAL / 5. CREA Y MONETIZA CON GOHIGHLEVEL" },
-  { campo: "modalidades_operativas_vigentes", valor: "Pilares 1 al 4: Modalidad colaborativa «Lo hacemos juntos» (desarrollo conjunto de decisiones y entregables; la ejecución de acciones es del cliente). Pilar 5: Implementación técnica prediseñada «Lo hago por ti» (Ecosistema Digital Llave en Mano sobre GoHighLevel adaptado al negocio). No existen tres niveles comerciales ni venta de horas." },
+  { campo: "modalidades_operativas_vigentes", valor: "Pilares 1 al 4: Modalidad colaborativa «Lo hacemos juntos» (desarrollo conjunto de decisiones y entregables; la ejecución de acciones es del cliente). Pilar 5: Implementación técnica prediseñada «Lo hago por ti» (CREA Y MONETIZA CON GOHIGHLEVEL: ecosistema digital llave en mano adaptado al negocio). No existen tres niveles comerciales ni venta de horas." },
   { campo: "distincion_herramientas_vs_entregables", valor: "Las herramientas internas de la consultora (prompts y agentes entrevistadores) son actividades asistidas por IA para el diagnóstico. Los entregables reales son los resultados tangibles en propiedad del cliente (Briefings maestros, Diagnósticos, Manuales, Repositorios en Notion, Copilotos y Planes tácticos)." },
   { campo: "infraestructura_entrega_al_cliente", valor: "Portal individual en Notion (100% personalizado: cimientos, repositorio de estrategia, tablero Kanban y grabaciones con acceso vitalicio) + Plataforma unificada de recursos de IA (metodología estándar para crear tácticas con autonomía y delegar con criterio gerencial a tu equipo)" },
   { campo: "cuatro_principios_consultoria", valor: "1. Primero comprender, después recomendar / 2. Conectar estrategia y ejecución / 3. Definir el alcance con claridad / 4. Trabajar con evidencia" },
