@@ -440,3 +440,23 @@
   .rh-hero-image{height:360px;min-height:360px}
   .rh-hero-image>img{height:100%;width:auto;max-width:100%;object-fit:contain}
 }
+
+/* Tres perfiles de cliente: imagen editorial protagonista, sin repetir el ajedrez. */
+.rh-avatar-evolution{
+  background:linear-gradient(180deg,#fcfaf8,#f6eeea);
+  padding:20px 0 24px;
+  border-top:1px solid #fff;
+  border-bottom:1px solid #e5d8d1;
+}
+.rh-avatar-infographic{width:100%;margin:0;overflow:hidden;background:#fbf6f2}
+.rh-avatar-infographic img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.rh-avatar-mobile-copy{display:none}
+@media(max-width:700px){
+  .rh-avatar-evolution{padding:13px 0 18px}
+  .rh-avatar-infographic img{width:100%;height:auto}
+  .rh-avatar-mobile-copy{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}
+  .rh-avatar-mobile-copy article{padding:11px 13px;background:#fff;border-left:3px solid #E40714;box-shadow:0 4px 12px #4b211309}
+  .rh-avatar-mobile-copy span{font-size:7px;font-weight:900;letter-spacing:.15em;color:#B2030A}
+  .rh-avatar-mobile-copy h3{font:400 18px Georgia,serif;margin:4px 0}
+  .rh-avatar-mobile-copy p{font-size:8px;line-height:1.45;color:#70655f;margin:0}
+}
