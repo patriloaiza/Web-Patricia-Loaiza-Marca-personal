@@ -593,52 +593,61 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
         bullets: ["Prueba del recorrido de compra", "Verificación de acceso y entrega", "Registro de ajustes pendientes y dependencias", "Checklist para comenzar la comercialización"]
       }
     ],
-    deliverablesTangibles: [
-      "Briefing estratégico previo a la jornada",
-      "Auditoría del modelo de negocio + Portafolio y pricing ordenados",
-      "Estrategia AI-First del negocio priorizada",
-      "Growth Marketing Plan + Business Marketing Plan aterrizado",
-      "Estructura comercial y recorrido del cliente definidos",
-      "Visión a 10 años + Tablero de KPIs y North Star Metric",
-      "Servicio productizado completo + Los 3 Agentes de IA metodológicos operativos",
-      "Plan de Acción 30-60-90 Días + Documento Master",
-      "Grabación íntegra de 7 horas de la jornada intensiva",
-      "Portal en Notion (100% personalizado) con todos los acuerdos y accesos permanentes"
+    deliverablesTangibles:     deliverablesTangibles: [
+      "Ficha estratégica del producto: público, problema, promesa, formato y alcance del MVP",
+      "Producto digital mínimo viable de pago desarrollado y revisado",
+      "Oferta comercial definida: nombre, beneficios, contenido, condiciones y precio inicial",
+      "Página de venta, checkout y página de confirmación configurados",
+      "Producto montado en una plataforma de entrega acordada",
+      "Seguimiento comercial básico y registro de contactos/compradores configurados",
+      "Recorrido de compra y entrega probado, con checklist de salida al mercado"
     ],
-    notionWorkspace: [
-      "Tablero ejecutivo de la jornada con decisiones tomadas y mapa de arquitectura (100% personalizado)",
-      "Plan de Acción 30-60-90 días detallado por semanas y entregables",
-      "Grabación íntegra de la sesión intensiva (7 horas) para repaso permanente",
-      "Protocolos de seguimiento y puntos de control a 30, 60 y 90 días"
+    notionWorkspace:     notionWorkspace: [
+      "Ficha maestra del producto y decisiones de alcance",
+      "Registro de acuerdos, materiales de entrada y checklist de preparación",
+      "Checklist de prueba y pendientes para la salida al mercado"
     ],
-    aiPlatform: [
-      "3 mini agentes y herramientas de IA metodológicas configuradas durante la jornada",
-      "Prompts estratégicos para prospección, calificación y supervisión de tareas delegadas a tu equipo",
-      "Sinergia directa: nutres las herramientas con los insumos estructurados de tu Notion"
+    aiPlatform:     aiPlatform: [
+      "Prompts y plantillas de IA para estructurar y producir el producto mínimo viable",
+      "Guía de revisión humana de coherencia, calidad y utilidad del contenido",
+      "Recursos de IA utilizados durante la jornada para que el cliente pueda actualizar el producto"
     ],
-    scopeLimits: {
+    scopeLimits:     scopeLimits: {
       included: [
-        "Auditoría previa exhaustiva del negocio con Briefing estructurado",
-        "Jornada intensiva 1 a 1 de 7 horas (10:00 a. m. a 5:00 p. m. Online o Presencial)",
-        "Desarrollo completo de los 6 frentes estratégicos durante el encuentro",
-        "Configuración de los 3 Agentes de IA y entrega del Plan 30-60-90",
-        "Grabación íntegra en video y portal en Notion con acceso permanente"
+        "Preparación previa y briefing obligatorio con información, materiales y accesos",
+        "Una jornada intensiva 1 a 1 de ocho horas totales, incluyendo pausas",
+        "Un producto digital mínimo viable de pago, una oferta comercial y una plataforma de entrega acordada",
+        "Desarrollo asistido por IA, configuración del recorrido de venta, entrega y seguimiento básico",
+        "Prueba del flujo acordado y documentación de pendientes"
       ],
       notIncluded: [
-        "Ejecución de las tareas tácticas del plan 30-60-90 en nombre del cliente",
-        "Desarrollo de software a medida o programación informática desde cero",
-        "Gastos de desplazamiento o alojamiento si la jornada se realiza presencial fuera de sede",
-        "Gestión continua diaria de campañas publicitarias"
+        "Creación de una academia completa, curso extenso o catálogo de múltiples productos",
+        "Campañas publicitarias, inversión en pauta o garantía de ventas",
+        "Producción ilimitada de contenido o revisiones posteriores sin límite",
+        "Desarrollo de software a medida o integraciones de terceros no acordadas",
+        "Costos de licencias, dominios, pasarelas o plataformas externas"
       ]
     },
-    faqs: [
+    faqs:     faqs: [
       {
-        question: "¿Por qué hacer una jornada de un día en vez de meses de consultoría?",
-        answer: "Porque muchos profesionales senior ya tienen experiencia y clientes, pero están bloqueados por exceso de dispersión o indecisión tecnológica. Una jornada intensiva de 7 horas permite tomar decisiones definitivas, diseñar la oferta, configurar los agentes de IA y salir con una hoja de ruta 30-60-90 sin dilatar el proceso."
+        question: "¿Qué tipo de producto digital puedo desarrollar?",
+        answer: "La jornada está pensada para un producto digital mínimo viable de pago, como una guía, workbook, kit de herramientas, metodología aplicada o minicurso breve. El formato se elige según el problema del comprador y el alcance que pueda producirse y revisarse durante la jornada."
       },
       {
-        question: "¿Qué insumos debo tener listos antes del Digital Business Day?",
-        answer: "Se te envía con anticipación el Briefing previo estructurado. Con tus respuestas sobre tu modelo actual, ofertas y clientes, Patricia llega a la jornada con el diagnóstico preliminar listo para aprovechar las 7 horas en decisiones y construcción."
+        question: "¿La inteligencia artificial crea todo el producto en un minuto?",
+        answer: "La IA acelera tareas de investigación, estructuración y producción, pero el valor de la jornada está en definir estratégicamente qué vender, para quién, con qué alcance y precio, revisar la calidad del producto y conectar la oferta con el sistema de venta, pago, entrega y seguimiento."
+      },
+      {
+        question: "¿Qué debo preparar antes de la jornada?",
+        answer: "Debes completar el briefing y entregar los materiales de base, información sobre tu público y problema que deseas resolver, además de los accesos a las plataformas acordadas. Esta preparación permite dedicar la jornada a decisiones y coproducción."
+      },
+      {
+        question: "¿Saldré con el producto listo para vender?",
+        answer: "El objetivo es salir con un producto mínimo viable desarrollado y montado, una oferta y un recorrido digital de venta y entrega configurados y probados dentro del alcance acordado. No se garantizan ventas ni resultados comerciales."
+      },
+      {
+        question: "¿Incluye un CRM completo para todo mi negocio?",
+        answer: "Incluye únicamente el registro y seguimiento básico relacionado con este producto y el recorrido comercial definido. La implementación de un ecosistema más amplio del negocio corresponde al Pilar 5, CREA Y MONETIZA CON GOHIGHLEVEL."
       }
     ]
   },
