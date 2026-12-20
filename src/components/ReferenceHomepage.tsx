@@ -127,7 +127,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
           <div className="rh-avatar-heading">
             <span className="rh-kicker">El desafío de los profesionales con trayectoria</span>
             <h2>Consultoría de marketing y negocios: identifica qué está frenando tu negocio</h2>
-            <p>Tu experiencia merece una oferta que se entienda, una autoridad visible y procesos que puedas sostener.</p>
+            <p>Tu experiencia merece una oferta que se entienda, una autoridad visible y procesos que puedas sostener</p>
           </div>
           <div className="rh-avatar-cards">
             <article className="rh-avatar-card">
@@ -135,8 +135,8 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               <div className="rh-avatar-copy">
                 <span className="rh-avatar-level">Nivel 1</span>
                 <h3>El Experto Invisible</h3>
-                <b>Sabes mucho, pero tu oferta no lo refleja.</b>
-                <p>Define tus servicios y muestra qué los hace diferentes.</p>
+                <b>Sabes mucho, pero tu oferta no lo refleja</b>
+                <p>Define tus servicios y muestra qué los hace diferentes</p>
               </div>
             </article>
             <article className="rh-avatar-card">
@@ -144,8 +144,8 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               <div className="rh-avatar-copy">
                 <span className="rh-avatar-level">Nivel 2</span>
                 <h3>El Profesional Saturado</h3>
-                <b>Tienes trayectoria, pero aún no te ven como referente.</b>
-                <p>Haz visible tu criterio y el valor de lo que sabes.</p>
+                <b>Tienes trayectoria, pero aún no te ven como referente</b>
+                <p>Haz visible tu criterio y el valor de lo que sabes</p>
               </div>
             </article>
             <article className="rh-avatar-card">
@@ -153,14 +153,14 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               <div className="rh-avatar-copy">
                 <span className="rh-avatar-level">Nivel 3</span>
                 <h3>El Visionario del Legado</h3>
-                <b>El negocio depende demasiado de ti.</b>
-                <p>Ordena y documenta los procesos para ganar autonomía y proyectar a largo plazo.</p>
+                <b>El negocio depende demasiado de ti</b>
+                <p>Ordena y documenta los procesos para ganar autonomía y proyectar a largo plazo</p>
               </div>
             </article>
           </div>
           <div className="rh-avatar-challenge">
             <span className="rh-challenge-target" aria-hidden="true">◎</span>
-            <p><b>El reto:</b> dejar de improvisar y construir una estructura que puedas dirigir con criterio.</p>
+            <p><b>El reto:</b> dejar de improvisar y construir una estructura que puedas dirigir con criterio</p>
           </div>
         </div>
       </section>
