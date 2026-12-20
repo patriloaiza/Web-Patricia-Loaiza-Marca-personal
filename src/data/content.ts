@@ -217,7 +217,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
     id: "pilar-2-del",
     pilarNumber: "02",
     pilarName: "Marca de Autoridad",
-    subname: "Posicionamiento, mensaje y conexión con la monetización",
+    subname: "Marca personal, posicionamiento y diferenciación profesional.",
     modality: "Modalidad colaborativa «Lo hacemos juntos»",
     modalityNote: "Trabajo conjunto en esencia, narrativa y mensajes comerciales; el cliente valida y asume la comunicación en sus canales.",
     transformation: {
@@ -246,7 +246,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
     id: "pilar-3-del",
     pilarNumber: "03",
     pilarName: "Sistema de Contenidos con IA",
-    subname: "Voz, estrategia y producción de contenidos con IA",
+    subname: "Sistema de contenidos estratégicos para atraer oportunidades comerciales.",
     modality: "Modalidad colaborativa «Lo hacemos juntos»",
     modalityNote: "Configuramos tu sistema, pilares y copilotos de IA; la grabación, validación y distribución del contenido es responsabilidad del cliente.",
     transformation: {
@@ -276,7 +276,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
     id: "pilar-4-del",
     pilarNumber: "04",
     pilarName: "Jornada de Negocios Digitales",
-    subname: "Jornada intensiva 1 a 1 de estructuración y sistemas con IA",
+    subname: "Producto digital mínimo viable de pago y sistema comercial preparado en una jornada intensiva.",
     modality: "Modalidad colaborativa intensiva «Lo hacemos juntos»",
     modalityNote: "Jornada intensiva 1 a 1 de 9:00 a. m. a 5:00 p. m. con trabajo estratégico mano a mano; el cliente ejecuta el plan posterior con sus recursos.",
     transformation: {
@@ -306,7 +306,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
     id: "pilar-5-del",
     pilarNumber: "05",
     pilarName: "Ecosistema Digital Llave en Mano",
-    subname: "Presencia digital, captación y gestión comercial en un solo sistema",
+    subname: "Implementación llave en mano de tu ecosistema digital en GoHighLevel.",
     modality: "Modalidad de implementación «Lo hago por ti»",
     modalityNote: "Implementación técnica prediseñada llave en mano que se adapta a la marca, oferta y necesidades del cliente sobre GoHighLevel (GHL). Salvedad: no es un desarrollo desde cero ni diseño a medida sin límites.",
     transformation: {
@@ -646,8 +646,8 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "pilar-1",
     number: "01",
-    name: "Estrategia de Negocio",
-    subname: "Oferta, precio y ruta de ventas de tu consultoría",
+    name: "CREA VALOR",
+    subname: "Estrategia de negocio, propuesta de valor y productización de servicios.",
     focus: "Transforma un negocio de servicios que funciona de manera reactiva o depende excesivamente de tu atención individual en un modelo estructurado estratégicamente, con una oferta organizada, propuesta de valor clara y dirección de crecimiento.",
     idealFor: [
       "Tienes experiencia y clientes, pero tu modelo depende excesivamente de tu esfuerzo cotidiano",
@@ -687,7 +687,7 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "pilar-2",
     number: "02",
-    name: "Marca de Autoridad",
+    name: "CREA AUTORIDAD",
     subname: "Posicionamiento, mensaje y conexión con la monetización",
     focus: "Construcción de una marca personal clara, diferenciada y reconocible, capaz de comunicar el valor de la experiencia profesional, fortalecer el posicionamiento y conectar la identidad del experto con oportunidades comerciales de alto valor.",
     idealFor: [
@@ -728,7 +728,7 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "pilar-3",
     number: "03",
-    name: "Sistema de Contenidos con IA",
+    name: "CREA DEMANDA",
     subname: "Voz, estrategia y producción de contenidos con IA",
     focus: "Desarrollo de un sistema estratégico de contenidos que permite atraer atención cualificada, fortalecer tu autoridad, conectar con tu audiencia y generar oportunidades comerciales mediante contenidos alineados con la marca y apoyados por herramientas de Inteligencia Artificial.",
     idealFor: [
@@ -769,35 +769,37 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "pilar-4",
     number: "04",
-    name: "Jornada de Negocios Digitales",
+    name: "CREA Y LANZA TU PRODUCTO DIGITAL",
     subname: "Jornada intensiva 1 a 1 de estructuración y sistemas con IA",
-    focus: "Inmersión estratégica intensiva de un día completo (9:00 a. m. a 5:00 p. m.) para analizar, orientar y acelerar la evolución de tu negocio hacia un modelo digital estructurado, identificando oportunidades de monetización, productización y copilotos de IA con un plan de acción 30-60-90.",
+    focus: "Jornada intensiva de coproducción para convertir tu conocimiento en un producto digital mínimo viable de pago, desarrollar sus materiales con apoyo de IA y preparar la oferta, la página de venta, el proceso de pago, la entrega y el seguimiento comercial básico.",
     idealFor: [
-      "Tienes una oferta o saber hacer que deseas digitalizar pero te abruma la dispersión tecnológica",
-      "Quieres integrar IA de forma práctica en tu captación, ventas y entrega de servicios",
-      "Necesitas claridad absoluta en un solo día para salir con decisiones tomadas y ruta lista",
-      "Buscas productizar tu conocimiento y crear asistentes de IA a tu medida sin rodeos"
+      "Tienes conocimientos o experiencia que pueden convertirse en un producto digital de pago",
+      "Quieres crear una guía, workbook, kit de herramientas, metodología aplicada o minicurso breve",
+      "Necesitas transformar una idea en una oferta concreta y comercializable",
+      "Quieres salir con el producto montado y su recorrido básico de venta y entrega preparado"
     ],
     whatWeWork: [
-      "Auditoría previa exhaustiva del modelo de negocio y requerimientos técnicos",
-      "Inmersión estratégica 1 a 1 intensiva (jornada de 9:00 a. m. a 5:00 p. m.)",
-      "Estrategia AI-First: qué automatizar, qué asistir con IA y qué mantener 100% humano",
-      "Estrategia de marketing, ventas y captación digital asistida por IA",
-      "Productización y copilotos de IA configurados para acelerar tu entrega",
-      "Construcción del Plan de Acción y Transformación 30-60-90 días"
+      "Conceptualización del producto: público, problema, transformación y formato",
+      "Diseño de la oferta comercial, propuesta de valor y precio inicial",
+      "Coproducción del producto digital mínimo viable con apoyo de IA",
+      "Preparación de la página de venta, checkout y página de confirmación",
+      "Montaje del producto en una plataforma de entrega seleccionada",
+      "Configuración del seguimiento comercial básico y prueba del recorrido de compra"
     ],
     deliverablesTangibles: [
-      "Auditoría previa y diagnóstico del modelo digital",
-      "Jornada intensiva 1 a 1 completada con decisiones y activos diseñados",
-      "Arquitectura de Sistemas Digitales y Copilotos de IA configurados",
-      "Plan de Acción y Transformación 30-60-90 Días documentado",
-      "Tablero en Notion con acuerdos, grabaciones y hoja de ruta"
+      "Ficha estratégica del producto y su público objetivo",
+      "Producto digital mínimo viable de pago desarrollado y revisado",
+      "Oferta comercial con nombre, promesa, beneficios y precio inicial",
+      "Página de venta, checkout y página de confirmación configurados",
+      "Producto montado en una plataforma de entrega",
+      "CRM y seguimiento comercial básico configurados para el recorrido acordado",
+      "Prueba documentada del proceso de compra y entrega"
     ],
     modalities: ["Lo hacemos juntos (inmersión intensiva 1 a 1)"],
-    targetProfile: "Perfil prioritario: Profesional o experto interesado en la creación, aceleración o evolución de productos y negocios digitales con IA sin perder semanas en ensayo y error.",
+    targetProfile: "Perfil prioritario: Profesional o experto que desea convertir su conocimiento en un producto digital de pago y necesita coproducirlo y preparar su sistema comercial en una jornada intensiva.",
     transformation: {
-      before: "Ideas digitales dispersas, parálisis por exceso de herramientas, dudas sobre cómo aplicar IA y semanas postergando la digitalización de tu negocio.",
-      after: "Una jornada intensiva donde sales con tu modelo digital definido, arquitectura técnica clara, copilotos de IA configurados y un plan de acción de 30-60-90 días listo para ejecutar."
+      before: "Conocimiento valioso todavía disperso, una idea de producto sin concretar y dudas sobre cómo empaquetarlo, venderlo y entregarlo digitalmente.",
+      after: "Un producto digital mínimo viable de pago desarrollado y montado en una plataforma de entrega, con su oferta y recorrido básico de venta, compra y seguimiento preparados."
     },
     benefits: [
       "Inmersión estratégica profunda 1 a 1 de 9:00 a. m. a 5:00 p. m. dedicada en exclusiva a tu negocio",
@@ -811,9 +813,9 @@ export const SERVICES: ServiceItem[] = [
   {
     id: "pilar-5",
     number: "05",
-    name: "Ecosistema Digital Llave en Mano",
+    name: "CREA Y MONETIZA CON GOHIGHLEVEL",
     subname: "Presencia digital, captación y gestión comercial en un solo sistema",
-    focus: "Implementación tecnológica prediseñada y adaptada a la identidad, oferta y necesidades comerciales del cliente sobre la plataforma GoHighLevel (GHL). El único servicio en modalidad «Lo hago por ti».",
+    focus: "Implementación llave en mano en GoHighLevel: adaptamos y configuramos páginas, embudos, CRM, automatizaciones y comunicaciones para integrar la captación y la gestión comercial de tu negocio. Es el único servicio en modalidad «Lo hago por ti».",
     idealFor: [
       "Tienes una oferta estructurada pero tus herramientas comerciales están dispersas o desconectadas",
       "Pierdes prospectos y ventas por falta de seguimiento continuo y procesos manuales",
