@@ -238,7 +238,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             ))}
           </div>
         </div>
-        <div className="rh-method-credit">Metodología propia de Patricia Loaiza · Marcos BMS de Vilma Núñez y Journi adaptados con atribución explícita.</div>
+        <div className="rh-method-credit">{METHODOLOGY_CREDITS.creaYMonetiza.author} · Metodología propia CREA Y MONETIZA® · Referencias BMS de {METHODOLOGY_CREDITS.bmsFramework.authors}, adaptadas con atribución explícita.</div>
       </section>
 
       <section className="rh-value-band" id="que-te-llevas">
@@ -259,6 +259,23 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             <p>Consultoría estratégica. Construimos contigo la dirección y los activos; tú lideras la ejecución acordada.</p>
             <a href="#fases">Cómo trabajamos →</a>
           </div>
+        </div>
+      </section>
+
+      <section className="rh-infrastructure">
+        <div className="rh-wrap rh-infrastructure-grid">
+          <article>
+            <div className="rh-infra-art"><img src={ART.clientSystem} alt="Sistema visual para organizar información y clientes" loading="lazy" /></div>
+            <div className="rh-infra-copy"><span className="rh-kicker">01 · Organización</span><h3>{CLIENT_DELIVERY_INFRASTRUCTURE.notionPortal.title}</h3><p>Un espacio privado para tus cimientos, fases, tareas, entregables aprobados y acuerdos.</p>
+              <details><summary>Qué contiene <b>＋</b></summary><ul>{CLIENT_DELIVERY_INFRASTRUCTURE.notionPortal.sections.map((item, index) => <li key={index}><b>{item.name}:</b> {item.desc}</li>)}</ul></details>
+            </div>
+          </article>
+          <article>
+            <div className="rh-infra-art"><img src={ART.contentSystem} alt="Sistema de contenidos y herramientas de inteligencia artificial" loading="lazy" /></div>
+            <div className="rh-infra-copy"><span className="rh-kicker">02 · Capacidad con IA</span><h3>{CLIENT_DELIVERY_INFRASTRUCTURE.aiPlatform.title}</h3><p>Herramientas y asistentes metodológicos conectados con el conocimiento estructurado de tu negocio.</p>
+              <details><summary>Qué contiene <b>＋</b></summary><ul>{CLIENT_DELIVERY_INFRASTRUCTURE.aiPlatform.resources.map((item, index) => <li key={index}><b>{item.name}:</b> {item.desc}</li>)}</ul></details>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -299,6 +316,17 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             <h3>Lo que no prometemos</h3>
             <ul className="rh-no-promises"><li>Cifras de ventas garantizadas</li><li>Viralidad o volumen de seguidores</li><li>Resultados automáticos sin acción</li><li>Disponibilidad operativa ilimitada</li></ul>
           </article>
+        </div>
+        <div className="rh-wrap rh-scope-more">
+          <details>
+            <summary>Ver criterios completos de encaje, alcance y límites <b>＋</b></summary>
+            <div className="rh-scope-detail-grid">
+              <div><h4>Para quién es</h4><ul>{INCLUDED_NOT_INCLUDED.forWhom.map((item, index) => <li key={index}>{item}</li>)}</ul></div>
+              <div><h4>Para quién no es</h4><ul>{INCLUDED_NOT_INCLUDED.notForWhom.map((item, index) => <li key={index}>{item}</li>)}</ul></div>
+              <div><h4>Qué incluye</h4><ul>{INCLUDED_NOT_INCLUDED.includes.map((item, index) => <li key={index}>{item}</li>)}</ul></div>
+              <div><h4>Qué no incluye</h4><ul>{INCLUDED_NOT_INCLUDED.notIncludes.map((item, index) => <li key={index}>{item}</li>)}</ul></div>
+            </div>
+          </details>
         </div>
       </section>
 
