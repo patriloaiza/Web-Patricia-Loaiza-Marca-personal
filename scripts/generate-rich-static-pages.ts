@@ -1116,7 +1116,7 @@ const sobrePatriciaHtml = `<!doctype html>
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
-  <meta name="twitter:description" content="Trayectoria en gestión corporativa, cooperación internacional y desarrollo territorial; más de 9 años de consultoría independiente en marketing y negocios." />
+  <meta name="twitter:description" content="30 años de trayectoria profesional desde 1996; consultoría en desarrollo territorial y negocios para Red Adelco, CISP y FAO; 9 años en marketing digital y consultoría independiente desde junio de 2017." />
   <meta name="twitter:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
   <style>${COMMON_CSS}</style>
 </head>
@@ -1178,7 +1178,7 @@ const sobrePatriciaHtml = `<!doctype html>
           </div>
         </div>
         <div style="margin-top: 16px; pt-2; border-top: 1px solid #262626; display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-family: 'JetBrains Mono', monospace; padding-top: 12px;">
-          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Gestión corporativa y cooperación internacional; más de 9 años como consultora independiente en marketing y negocios desde junio de 2017.</span>
+          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Trayectoria profesional desde 1996; consultoría territorial y de negocios para Red Adelco, CISP y FAO; desde junio de 2017, consultoría independiente en marketing digital y negocios.</span>
           <strong style="color: #f87171;">30 AÑOS DE TRAYECTORIA · 9 EN MARKETING DIGITAL</strong>
         </div>
       </div>
@@ -1498,7 +1498,8 @@ const forAiHtml = `<!DOCTYPE html>
               <li>Gestión y comercialización corporativa multinacional en <strong>Nestlé</strong> (1996 a 2006).</li>
                <li><strong>FAO · Naciones Unidas (02 oct. 2017–05 abr. 2018):</strong> consultoría especializada en desarrollo del capital social, participación y asociatividad territorial; apoyo a la formulación del Plan Integral de Desarrollo Agropecuario y Rural de Antioquia (convenio ADR–FAO).</li>
                <li><strong>CISP · ONG italiana (07 mar. 2016–28 feb. 2017):</strong> coordinación de emprendimientos y plan de abastecimiento, con consultoría y asistencia técnica para organizaciones productivas.</li>
-               <li><strong>Red Adelco:</strong> dos proyectos consecutivos de consultoría: Bajo Magdalena (01 ago. 2014–20 oct. 2015), negocios, emprendimiento y Marco Lógico; y Caquetá (01 dic. 2015–29 feb. 2016), desarrollo territorial y concertación estratégica.</li>              <li>Mentora autorizada de <strong>Universidad Online</strong> con insignia verificable en <a href="https://www.credly.com/users/patricia-loaiza" target="_blank" rel="noopener noreferrer" class="ai-link">Credly</a>.</li>
+               <li><strong>Red Adelco:</strong> dos proyectos consecutivos de consultoría: Bajo Magdalena (01 ago. 2014–20 oct. 2015), negocios, emprendimiento y Marco Lógico; y Caquetá (01 dic. 2015–29 feb. 2016), desarrollo territorial y concertación estratégica.</li>
+               <li>Mentora autorizada de <strong>Universidad Online</strong> con insignia verificable en <a href="https://www.credly.com/users/patricia-loaiza" target="_blank" rel="noopener noreferrer" class="ai-link">Credly</a>.</li>
               <li>En proceso de presentar la certificación en <strong>BMS de American Business College</strong>.</li>
             </ul>
           </li>
