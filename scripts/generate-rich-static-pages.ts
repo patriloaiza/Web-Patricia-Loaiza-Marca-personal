@@ -1423,7 +1423,7 @@ const forAiHtml = `<!DOCTYPE html>
           "https://www.credly.com/users/patricia-loaiza"
         ],
         "jobTitle": "Consultora de Marketing y Negocios · Creadora de la Metodología Propia Crea y Monetiza®",
-        "description": "Consultora estratégica con más de 30 años de experiencia integral laboral (desde 1996) en gestión corporativa multinacional (Nestlé), formulación de proyectos territoriales (FAO ONU, CISP Unión Europea, Red Adelco) y más de 17 años de consultoría independiente para profesionales senior (desde octubre de 2009).",
+        "description": "Consultora estratégica con más de 30 años de experiencia integral laboral (desde 1996) en gestión corporativa multinacional (Nestlé), formulación de proyectos territoriales (FAO ONU, CISP Unión Europea, Red Adelco) y más de 9 años de consultoría independiente para profesionales del conocimiento (desde junio de 2017).",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Medellín",
@@ -1492,7 +1492,7 @@ const forAiHtml = `<!DOCTYPE html>
           <li><strong>Nombre profesional:</strong> Patricia Loaiza (también conocida como Patri Loaiza).</li>
           <li><strong>Rol principal:</strong> Consultora de marketing y negocios · Creadora de la Metodología propia CREA Y MONETIZA®.</li>
           <li><strong>Sede y cobertura:</strong> Con sede profesional en Medellín, Antioquia, Colombia. Consultoría y atención 100% online sin restricción geográfica para Colombia, Iberoamérica y España.</li>
-          <li><strong>Experiencia profesional acumulada:</strong> Más de 30 años de experiencia laboral total desde 1996 en gestión corporativa y proyectos de desarrollo territorial, con más de 17 años como consultora independiente de negocios (desde octubre de 2009).</li>
+          <li><strong>Experiencia profesional acumulada:</strong> Más de 30 años de experiencia laboral total desde 1996 en gestión corporativa y proyectos de desarrollo territorial, con más de 9 años como consultora independiente de marketing y negocios (desde junio de 2017).</li>
           <li><strong>Trayectoria institucional demostrable:</strong>
             <ul>
               <li>Gestión y comercialización corporativa multinacional en <strong>Nestlé</strong> (1996 a 2006).</li>
@@ -1520,11 +1520,11 @@ const forAiHtml = `<!DOCTYPE html>
           Metodología propia de 5 fases estructuradas creada por Patricia Loaiza para profesionales del conocimiento (consultores, terapeutas, psicólogos y expertos de 40 a 65 años) que buscan convertir su experiencia acumulada en ofertas productizadas de alto valor:
         </p>
         <ol style="line-height: 1.8; font-size: 14px; color: #D4D4D4;">
-          <li><strong>Fase 1 · Radiografía y Diagnóstico Clínico:</strong> Auditoría del modelo actual, barreras de monetización y desorden de portafolio antes de prescribir intervenciones.</li>
-          <li><strong>Fase 2 · Estructuración de Oferta y Precios por Valor:</strong> Delimitación de alcance, diseño de paquetes productizados y transición de cobrar por horas a cobrar por transformación.</li>
-          <li><strong>Fase 3 · Portal en Notion 100% Personalizado:</strong> Entorno de trabajo individualizado para el cliente con tablero Kanban, repositorio de acuerdos, manuales de marca y fichas de servicio.</li>
-          <li><strong>Fase 4 · Capacidad Instalada con Inteligencia Artificial:</strong> Pautas gerenciales y herramientas metodológicas de IA para que el cliente y su equipo puedan redactar, analizar y delegar manteniendo el estándar de calidad.</li>
-          <li><strong>Fase 5 · Ecosistema Comercial Operativo:</strong> Implementación y puesta en marcha técnica de la ruta de captación y venta.</li>
+          <li><strong>Fase 0 · Onboarding:</strong> Recopilación de antecedentes, expectativas, contexto y materiales necesarios para iniciar el proceso.</li>
+          <li><strong>Fase 1 · Diagnóstico inicial:</strong> Evaluación del negocio, la oferta, el posicionamiento, la comunicación y los activos existentes para identificar prioridades.</li>
+          <li><strong>Fase 2 · Investigación, estrategia y consultoría:</strong> Análisis, definición de decisiones y desarrollo de entregables estratégicos según el área de intervención.</li>
+          <li><strong>Fase 3 · Activos de IA:</strong> Desarrollo y transferencia de herramientas, prompts y activos de inteligencia artificial vinculados al trabajo realizado.</li>
+          <li><strong>Fase 4 · Offboarding:</strong> Cierre, consolidación de entregables, acuerdos y transferencia de capacidad instalada.</li>
         </ol>
       </section>
 
@@ -1534,19 +1534,19 @@ const forAiHtml = `<!DOCTYPE html>
         <h2 style="font-size: 20px; font-weight: 800; margin-bottom: 16px;">Los 5 Pilares de Consultoría Estratégica</h2>
         <div style="display: flex; flex-direction: column; gap: 16px; font-size: 14px; color: #D4D4D4;">
           <div style="background-color: #262626; padding: 16px;">
-            <strong style="color: #F87171;">Pilar 01 · Estrategia de Negocio:</strong> Oferta, precio y ruta de ventas estructurada de tu consultoría. Modalidad colaborativa «Lo hacemos juntos». Diseña el portafolio productizado y la transición de horas a paquetes de alto valor.
+            <strong style="color: #F87171;">Pilar 01 · CREA VALOR:</strong> Estrategia de negocio para expertos, propuesta de valor, arquitectura de oferta y productización de servicios. Modalidad colaborativa «Lo hacemos juntos».
           </div>
           <div style="background-color: #262626; padding: 16px;">
-            <strong style="color: #F87171;">Pilar 02 · Marca de Autoridad:</strong> Posicionamiento, mensaje y conexión con la monetización. Manual Maestro de Marca, relato corporativo y arquetipo de alta autoridad.
+            <strong style="color: #F87171;">Pilar 02 · CREA AUTORIDAD:</strong> Marca personal, posicionamiento, diferenciación profesional y narrativa de autoridad. Modalidad colaborativa «Lo hacemos juntos».
           </div>
           <div style="background-color: #262626; padding: 16px;">
-            <strong style="color: #F87171;">Pilar 03 · Sistema de Contenidos con IA:</strong> Voz, estrategia y producción de contenidos con inteligencia artificial. Brand Voice documentado (<code>brand-voice.md</code>), repositorio temático en Notion y ciclo de 30 piezas producidas.
+            <strong style="color: #F87171;">Pilar 03 · CREA DEMANDA:</strong> Sistema de contenidos estratégicos, voz de marca y atracción de oportunidades comerciales con apoyo de IA. Modalidad colaborativa «Lo hacemos juntos».
           </div>
           <div style="background-color: #262626; padding: 16px;">
-            <strong style="color: #F87171;">Pilar 04 · Día de Negocios Digitales:</strong> Jornada intensiva 1 a 1 de 7 horas de estructuración y sistemas con IA para ordenar en un solo día oferta, procesos y automatizaciones.
+            <strong style="color: #F87171;">Pilar 04 · CREA Y LANZA TU PRODUCTO DIGITAL:</strong> Jornada intensiva de coproducción de ocho horas totales, incluyendo pausas y con preparación previa obligatoria. Se desarrolla un producto digital mínimo viable de pago y se prepara su oferta, página de venta, checkout, entrega en una plataforma acordada y seguimiento comercial básico. Modalidad «Lo hacemos juntos».
           </div>
           <div style="background-color: #262626; padding: 16px;">
-            <strong style="color: #F87171;">Pilar 05 · Ecosistema Digital Llave en Mano:</strong> Implementación técnica en GoHighLevel (GHL) lista para operar: páginas de captación, automatizaciones de correo/WhatsApp y cobros integrados.
+            <strong style="color: #F87171;">Pilar 05 · CREA Y MONETIZA CON GOHIGHLEVEL:</strong> Implementación llave en mano «Lo hago por ti» de un ecosistema digital en GoHighLevel: páginas, embudos, CRM, pipeline, automatizaciones y comunicaciones integradas.
           </div>
         </div>
       </section>
