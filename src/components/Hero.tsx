@@ -158,10 +158,10 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices }) => {
                       <span className="w-2 h-2 bg-[#E30613] mt-1 shrink-0" />
                       <div>
                         <strong className="text-xs font-bold text-neutral-900 block leading-tight">
-                          Más de 9 años como consultora independiente
+                          30 años de trayectoria profesional
                         </strong>
                         <span className="text-[11px] text-neutral-600 block mt-1 leading-relaxed">
-                          Trayectoria en gestión corporativa y proyectos de desarrollo territorial; desde junio de 2017, consultoría independiente en marketing y negocios.
+                          Consultoría en desarrollo territorial y negocios para Red Adelco, CISP y FAO (2014–2018); 9 años de consultoría independiente especializada en marketing digital y negocios desde junio de 2017.
                         </span>
                       </div>
                     </div>
@@ -171,10 +171,10 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices }) => {
                         <strong className="text-neutral-900 font-semibold">1996 a 2006 · Nestlé S.A.:</strong> administración, facturación, cartera y tesorería en la Regional Antioquia.
                       </p>
                       <p className="leading-snug">
-                        <strong className="text-neutral-900 font-semibold">2009 a 2018 · Desarrollo territorial:</strong> Fundación Internacional María Luisa de Moreno, Red Adelco, CISP y FAO (ONU), con roles de coordinación y consultoría.
+                        <strong className="text-neutral-900 font-semibold">2014 a 2018 · Consultoría territorial y de negocios:</strong> dos proyectos consecutivos con Red Adelco (2014–2016), CISP (2016–2017) y FAO (2017–2018).
                       </p>
                       <p className="leading-snug">
-                        <strong className="text-neutral-900 font-semibold">Desde 2017 · Profesional independiente:</strong> copywriting, marketing y negocios. Creadora de la metodología Crea y Monetiza®.
+                        <strong className="text-neutral-900 font-semibold">Desde junio de 2017 · Marketing digital:</strong> consultoría independiente en marketing y negocios. Creadora de la metodología Crea y Monetiza®.
                       </p>
                     </div>
                   </div>
