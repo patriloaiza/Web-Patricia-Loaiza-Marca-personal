@@ -526,7 +526,7 @@ PILARES_FULL_DETAIL.forEach((pilar, index) => {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   ${GA4_HEAD_SNIPPET}
   <title>${pilar.commercialName} | Patricia Loaiza · Consultora de Negocios</title>
-  <meta name="description" content="${pilar.subname}. ${pilar.tagline}" />
+  <meta name="description" content="${pilar.subname.replace(/[.!?\\s]+$/, '')} ${pilar.tagline}" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -537,14 +537,14 @@ PILARES_FULL_DETAIL.forEach((pilar, index) => {
   <meta property="og:type" content="article" />
   <meta property="og:url" content="${BASE_URL}/pages/${fileName}" />
   <meta property="og:title" content="${pilar.commercialName} | Patricia Loaiza" />
-  <meta property="og:description" content="${pilar.subname}. ${pilar.tagline}" />
+  <meta property="og:description" content="${pilar.subname.replace(/[.!?\\s]+$/, '')} ${pilar.tagline}" />
   <meta property="og:image" content="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" />
   <meta property="og:site_name" content="Patricia Loaiza · Consultora de Marketing y Negocios" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${pilar.commercialName} | Patricia Loaiza" />
-  <meta name="twitter:description" content="${pilar.subname}. ${pilar.tagline}" />
+  <meta name="twitter:description" content="${pilar.subname.replace(/[.!?\\s]+$/, '')} ${pilar.tagline}" />
   <meta name="twitter:image" content="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" />
 
   <!-- Schema.org Structured Data -->
@@ -565,7 +565,7 @@ PILARES_FULL_DETAIL.forEach((pilar, index) => {
         "https://www.credly.com/users/patricia-loaiza"
       ]
     },
-    "description": "${pilar.subname}. ${pilar.tagline}",
+    "description": "${pilar.subname.replace(/[.!?\\s]+$/, '')} ${pilar.tagline}",
     "url": "${BASE_URL}/pages/${fileName}"
   }
   </script>
