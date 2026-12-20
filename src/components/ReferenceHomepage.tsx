@@ -131,7 +131,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
           </div>
           <div className="rh-avatar-cards">
             <article className="rh-avatar-card">
-              <div className="rh-avatar-art rh-avatar-expert" role="img" aria-label="Figura profesional de cristal con signo de interrogación rojo, símbolo de una experiencia valiosa que todavía no se hace visible"></div>
+              <div className="rh-avatar-art"><img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/avatar-experto-invisible-3d.jpg" alt="Experto Invisible: figura de cristal con signo de interrogación rojo" loading="lazy" width="280" height="280" /></div>
               <div className="rh-avatar-copy">
                 <span className="rh-avatar-level">Nivel 1</span>
                 <h3>El Experto Invisible</h3>
@@ -140,7 +140,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               </div>
             </article>
             <article className="rh-avatar-card">
-              <div className="rh-avatar-art rh-avatar-saturated" role="img" aria-label="Figura profesional de cristal con gafas y estrella roja, símbolo de trayectoria que necesita visibilidad y reconocimiento"></div>
+              <div className="rh-avatar-art"><img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/avatar-profesional-saturado-3d.jpg" alt="Profesional Saturado: figura de cristal con gafas y estrella roja" loading="lazy" width="280" height="280" /></div>
               <div className="rh-avatar-copy">
                 <span className="rh-avatar-level">Nivel 2</span>
                 <h3>El Profesional Saturado</h3>
@@ -149,7 +149,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               </div>
             </article>
             <article className="rh-avatar-card">
-              <div className="rh-avatar-art rh-avatar-visionary" role="img" aria-label="Figura profesional de cristal observando el horizonte con binoculares rojos, símbolo de visión, proyección y legado"></div>
+              <div className="rh-avatar-art"><img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/avatar-visionario-legado-3d.jpg" alt="Visionario del Legado: figura de cristal observando el horizonte con binoculares rojos" loading="lazy" width="280" height="280" /></div>
               <div className="rh-avatar-copy">
                 <span className="rh-avatar-level">Nivel 3</span>
                 <h3>El Visionario del Legado</h3>
