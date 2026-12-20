@@ -1357,3 +1357,56 @@
  .rh-method-process-top>b{font-size:12px}
  .rh-method-process-card>p{font-size:9px;min-height:0}
 }
+
+/* Ajuste visual aprobado · cinco fases con cristales 3D */
+.rh-method-process-grid{gap:12px;align-items:stretch}
+.rh-method-process-card{
+  padding:15px 15px 16px;
+  border:1px solid #ead8d1;
+  border-top:3px solid #E40714;
+  border-radius:12px;
+  background:linear-gradient(155deg,#fffdfb 0%,#fbf1ed 100%);
+  box-shadow:0 9px 22px rgba(78,35,27,.08);
+}
+.rh-method-process-card:hover{transform:translateY(-4px);box-shadow:0 15px 28px rgba(78,35,27,.13)}
+.rh-phase-art{
+  height:166px;
+  margin:0 -4px 10px;
+  background:radial-gradient(ellipse at 50% 78%,rgba(227,185,174,.34) 0%,rgba(255,255,255,.5) 48%,transparent 76%);
+  border-radius:9px;
+}
+.rh-phase-crystal-svg{width:100%;max-width:220px;height:166px;filter:drop-shadow(0 8px 8px rgba(96,40,35,.12))}
+.rh-method-process-top .rh-phase-number{
+  display:inline-flex;
+  align-items:center;
+  width:max-content;
+  border-radius:999px;
+  padding:5px 11px;
+  margin:0 0 10px;
+  color:#fff;
+  background:linear-gradient(135deg,#e40714,#b2030a);
+  font-size:10px;
+  line-height:1;
+  font-weight:900;
+  letter-spacing:.1em;
+}
+.rh-method-process-top>b{font-size:clamp(14px,1.15vw,18px);line-height:1.18;letter-spacing:-.025em}
+.rh-method-process-card>p{font-size:12px;line-height:1.42;min-height:3em;margin:9px 0 14px;color:#655b56}
+.rh-method-process-card details{padding-top:10px}
+.rh-method-process-card summary{font-size:12px}
+.rh-method-process-card summary b{font-size:18px}
+.rh-method-process-card details p{font-size:11px;line-height:1.5}
+@media(max-width:980px){
+ .rh-method-process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .rh-phase-art,.rh-phase-crystal-svg{height:145px}
+}
+@media(max-width:700px){
+ .rh-method-process-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .rh-method-process-card,.rh-method-process-card:nth-child(4),.rh-method-process-card:nth-child(5){padding:10px}
+ .rh-phase-art{height:115px;margin:0 -3px 7px}
+ .rh-phase-crystal-svg{height:115px;max-width:160px}
+ .rh-method-process-top .rh-phase-number{font-size:8px;padding:4px 8px;margin-bottom:7px}
+ .rh-method-process-top>b{font-size:13px}
+ .rh-method-process-card>p{font-size:10px;line-height:1.4}
+ .rh-method-process-card summary{font-size:10px}
+}
