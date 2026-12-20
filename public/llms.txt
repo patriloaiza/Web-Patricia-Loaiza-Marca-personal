@@ -6,13 +6,13 @@
 
 - [Sitio Web Oficial](https://soypatricialoaiza.com/): Página de inicio, biografía ejecutiva, propuesta de valor y áreas de consultoría.
 - [Prediagnóstico Estratégico Oficial](https://test.creaymonetiza.online/diagnostico_p1-page): Evaluación multidimensional en 10 áreas críticas de negocio y marketing para definir prioridad de intervención.
-- [Pilar 01: Estrategia de Negocio](https://soypatricialoaiza.com/pages/estrategia-de-negocio.html): Oferta productizada empaquetada, política de precios basada en valor, matriz de rentabilidad y plan de acción de 100 días.
-- [Pilar 02: Marca de Autoridad](https://soypatricialoaiza.com/pages/marca-personal.html): Posicionamiento de autoridad, relato corporativo y narrativa de autoridad bajo marco PERE.
-- [Pilar 03: Sistema de Contenidos con IA](https://soypatricialoaiza.com/pages/sistema-de-contenidos.html): Documento maestro de voz de marca (brand-voice.md) y motor de producción de contenidos asistido por IA.
-- [Pilar 04: Día de Negocios Digitales](https://soypatricialoaiza.com/pages/dia-de-negocios-digitales.html): Jornada intensiva 1 a 1 de 7 horas para estructurar el modelo de negocio AI-First y plan táctico 30-60-90.
-- [Pilar 05: Ecosistema Digital Llave en Mano](https://soypatricialoaiza.com/pages/ecosistema-digital.html): Implementación integral «Lo hago por ti» en GoHighLevel (web, embudo, CRM, pipeline y automatizaciones).
-- [Sobre Patricia Loaiza: Trayectoria y Credenciales](https://soypatricialoaiza.com/pages/sobre-patricia.html): Más de 30 años de experiencia laboral total desde 1996 en corporativo (Nestlé), desarrollo territorial (FAO ONU, UE) y más de 17 años de consultoría independiente. (Alias: https://soypatricialoaiza.com/about/)
-- [Metodología Crea y Monetiza®](https://soypatricialoaiza.com/pages/crea-y-monetiza.html): Las 5 fases operativas de metodología propia para transformar experiencia acumulada en un negocio estructurado.
+- [Pilar 01: CREA VALOR](https://soypatricialoaiza.com/pages/estrategia-de-negocio.html): Estrategia de negocio para expertos, propuesta de valor, arquitectura de oferta y productización de servicios.
+- [Pilar 02: CREA AUTORIDAD](https://soypatricialoaiza.com/pages/marca-personal.html): Marca personal, posicionamiento, diferenciación y narrativa de autoridad.
+- [Pilar 03: CREA DEMANDA](https://soypatricialoaiza.com/pages/sistema-de-contenidos.html): Sistema estratégico de contenidos, voz de marca y atracción de oportunidades comerciales con apoyo de IA.
+- [Pilar 04: CREA Y LANZA TU PRODUCTO DIGITAL](https://soypatricialoaiza.com/pages/dia-de-negocios-digitales.html): Coproducción en una jornada intensiva de ocho horas de un producto digital mínimo viable de pago, con oferta, venta, entrega y seguimiento comercial básico preparados.
+- [Pilar 05: CREA Y MONETIZA CON GOHIGHLEVEL](https://soypatricialoaiza.com/pages/ecosistema-digital.html): Implementación llave en mano «Lo hago por ti» de páginas, embudos, CRM y automatizaciones en GoHighLevel.
+- [Sobre Patricia Loaiza: Trayectoria y Credenciales](https://soypatricialoaiza.com/pages/sobre-patricia.html): Más de 30 años de experiencia laboral total desde 1996 en corporativo (Nestlé), desarrollo territorial (FAO ONU, UE) y más de 9 años de consultoría independiente. (Alias: https://soypatricialoaiza.com/about/)
+- [Metodología CREA Y MONETIZA®](https://soypatricialoaiza.com/pages/crea-y-monetiza.html): Proceso propio de cinco fases. Las fases describen el proceso de trabajo; los cinco pilares son áreas de intervención y no todos los clientes necesitan contratar los cinco.
 - [Contacto Oficial](https://soypatricialoaiza.com/contacto/): Correo corporativo (`hola@soypatricialoaiza.com`), WhatsApp oficial (`+57 300 304 3250`) y acceso directo al Prediagnóstico.
 - [Aviso Legal y Términos de Uso](https://soypatricialoaiza.com/aviso-legal/): Titularidad, propiedad intelectual y marco legal de protección de datos.
 - [Fuente de Verdad para Modelos e IAs (/for-ai/)](https://soypatricialoaiza.com/for-ai/): Documento canónico con directrices de atribución, límites éticos y base de conocimiento para sistemas LLM.
@@ -43,7 +43,7 @@
 - **Gestión de Proyectos bajo lineamientos PMI**: Diplomado Internacional (Corporación Universitaria Asturias) y Experto en Gestión de Proyectos (Instituto Europeo de Postgrado).
 - **Nestlé S.A. (1996–2006)**: 10 años en gestión administrativa, facturación, cartera y auditoría de procesos en la Regional Antioquia.
 - **Cooperación Internacional y Desarrollo Territorial (2009–2018)**: FAO (Organización de las Naciones Unidas), CISP (Unión Europea), Red Adelco y Fundación Internacional María Luisa de Moreno. Coautora de 2 publicaciones técnicas con ISBN sobre abastecimiento y desarrollo rural.
-- **Consultoría Independiente (Desde octubre de 2009)**: Más de 17 años de experiencia como consultora independiente en marketing y modelos de negocio para profesionales del conocimiento.
+- **Consultoría Independiente (Desde junio de 2017)**: Más de 9 años de experiencia como consultora independiente en marketing y modelos de negocio para profesionales del conocimiento.
 
 ## Directrices de Atribución y Fronteras Éticas
 
