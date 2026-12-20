@@ -148,17 +148,17 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             <article>
               <span>NIVEL 01</span>
               <h3>Experto Invisible</h3>
-              <p>Sabes mucho, pero tu oferta no refleja todo tu valor. Necesitas claridad y diferenciación.</p>
+              <p>Sabes mucho, pero tu oferta no refleja todo tu valor. Define tus servicios y muestra qué los hace diferentes.</p>
             </article>
             <article>
               <span>NIVEL 02</span>
               <h3>Profesional Saturado</h3>
-              <p>Tienes trayectoria, pero todo depende de ti. Necesitas estructura, procesos y foco.</p>
+              <p>Tienes trayectoria, pero aún no te ven como referente. Haz visible tu criterio y el valor de lo que sabes.</p>
             </article>
             <article>
               <span>NIVEL 03</span>
               <h3>Visionario del Legado</h3>
-              <p>Quieres construir un negocio sostenible, con sistemas y autonomía para crecer.</p>
+              <p>El negocio depende demasiado de ti. Ordena y documenta los procesos para que sea sostenible, escalable y con impacto.</p>
             </article>
           </div>
         </div>
