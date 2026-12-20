@@ -9,6 +9,7 @@ import {
   HITOS_EVOLUCION,
   FORMACION_ACADEMICA,
   METHODOLOGY_CREDITS,
+  CONSULTING_PRINCIPLES,
   PEOPLE_ALSO_ASK_FAQS,
   STRATEGIC_QUESTIONS
 } from '../data/content.ts';
@@ -109,7 +110,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
   const selectedDeliverables = DELIVERABLES_BY_PILAR.find((item) => item.pilarNumber === selectedService.number);
   const selectedCopy = PILLAR_SHORT[selectedPilarId];
 
-  const shortServiceFaqs = PEOPLE_ALSO_ASK_FAQS.slice(0, 4);
+  const shortServiceFaqs = PEOPLE_ALSO_ASK_FAQS.slice(0, 5);
   const strategicQuestions = STRATEGIC_QUESTIONS.slice(0, 10);
 
   const journey = useMemo(() => [...HITOS_EVOLUCION].reverse(), []);
@@ -278,6 +279,14 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
+      <section className="rh-implementation-strip">
+        <div className="rh-wrap rh-implementation-grid">
+          <img src={ART.ghl} alt="Embudo y CRM conectados: implementación tecnológica en GoHighLevel" loading="lazy" />
+          <div><span className="rh-kicker">Pilar 05 · Lo hago por ti</span><h3>La tecnología también puede quedar instalada.</h3><p>Implementación prediseñada en GoHighLevel: páginas, embudos, CRM y automatizaciones adaptadas a tu marca y oferta.</p></div>
+          <button type="button" className="rh-button" onClick={() => onSelectPilar('pilar-5')}>Ver implementación <span>→</span></button>
+        </div>
+      </section>
+
       <section className="rh-phases" id="fases">
         <div className="rh-wrap rh-phases-wrap">
           <div className="rh-phase-title"><b>Fases 0–4</b><span>Un proceso con dirección para dejar de improvisar.</span></div>
@@ -329,6 +338,18 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
+      <section className="rh-principles">
+        <div className="rh-wrap">
+          <div className="rh-principles-heading"><span className="rh-kicker">Principios de consultoría</span><h2>Trabajar con criterio cambia <em>las decisiones.</em></h2></div>
+          <div className="rh-principles-row">
+            {CONSULTING_PRINCIPLES.slice(0,4).map((item, index) => {
+              const arts = [ART.chess, ART.handshake, ART.contentSystem, ART.system];
+              return <article key={index}><img src={arts[index]} alt="" loading="lazy" /><b>{item.title}</b><p>{item.description}</p></article>;
+            })}
+          </div>
+        </div>
+      </section>
+
       <section className="rh-credibility" id="sobre-patricia-trayectoria">
         <div className="rh-wrap">
           <div className="rh-credibility-head">
@@ -362,7 +383,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
           <div className="rh-faq-intro"><span className="rh-kicker">Preguntas frecuentes</span><h2>Sobre la consultoría de <em>marketing y negocios.</em></h2><p>Respuestas para entender el proceso y decidir con claridad.</p></div>
           <div className="rh-faq-content">
             <div className="rh-faq-tabs">
-              <button type="button" className={faqMode === 'service' ? 'active' : ''} onClick={() => { setFaqMode('service'); setActiveFaqIndex(0); }}>Contratación <span>04</span></button>
+              <button type="button" className={faqMode === 'service' ? 'active' : ''} onClick={() => { setFaqMode('service'); setActiveFaqIndex(0); }}>Contratación <span>05</span></button>
               <button type="button" className={faqMode === 'strategic' ? 'active' : ''} onClick={() => { setFaqMode('strategic'); setActiveFaqIndex(0); }}>Consultorio estratégico <span>10</span></button>
             </div>
             {faqMode === 'service' ? shortServiceFaqs.map((faq, index) => (
@@ -376,6 +397,18 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                 {activeFaqIndex === index && <div className="rh-faq-answer"><p>{faq.excerpt}</p><p>{faq.howICanHelp}</p></div>}
               </details>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="rh-resources" id="recursos">
+        <div className="rh-wrap">
+          <div className="rh-resources-heading"><span className="rh-kicker">Recursos para continuar</span><h2>Explora el siguiente paso <em>con intención.</em></h2></div>
+          <div className="rh-resource-row">
+            <a href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer"><img src={ART.diagnosis} alt="" loading="lazy" /><b>Prediagnóstico oficial</b><span>Identifica brechas y define tu prioridad.</span><i>Comenzar →</i></a>
+            <a href="./pages/crea-y-monetiza.html"><img src={ART.method} alt="" loading="lazy" /><b>CREA Y MONETIZA®</b><span>Conoce la metodología y sus fases.</span><i>Explorar →</i></a>
+            <a href="#cinco-pilares"><img src={ART.handshake} alt="" loading="lazy" /><b>Cinco pilares</b><span>Revisa las áreas de consultoría e implementación.</span><i>Ver servicios →</i></a>
+            <a href="#consultorio-faqs"><img src={ART.compass} alt="" loading="lazy" /><b>Consultorio estratégico</b><span>Profundiza en preguntas de negocio.</span><i>Consultar →</i></a>
           </div>
         </div>
       </section>
