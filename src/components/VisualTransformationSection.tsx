@@ -2,11 +2,11 @@ import React from 'react';
 import { Lightbulb, Gem, Megaphone, PackageCheck, Workflow, ArrowRight, Compass, Target, Layers, Sparkles } from 'lucide-react';
 
 const steps = [
-  { n: '01', title: 'CREA VALOR', text: 'Ordena tu conocimiento en una oferta clara.', icon: Gem, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp' },
-  { n: '02', title: 'CREA AUTORIDAD', text: 'Haz visible tu experiencia y diferenciación.', icon: Target, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png' },
-  { n: '03', title: 'CREA DEMANDA', text: 'Convierte tus ideas en conversaciones relevantes.', icon: Megaphone, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png' },
-  { n: '04', title: 'CREA Y LANZA', text: 'Lleva tu conocimiento a un producto digital.', icon: PackageCheck, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png' },
-  { n: '05', title: 'CREA Y MONETIZA', text: 'Conecta páginas, CRM y automatizaciones.', icon: Workflow, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/ecosistema-digital-embudo-crm.png' },
+  { n: '01', title: 'CREA VALOR', text: 'Ordena tu conocimiento en una oferta clara.', icon: Gem, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp' },
+  { n: '02', title: 'CREA AUTORIDAD', text: 'Haz visible tu experiencia y diferenciación.', icon: Target, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png' },
+  { n: '03', title: 'CREA DEMANDA', text: 'Convierte tus ideas en conversaciones relevantes.', icon: Megaphone, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png' },
+  { n: '04', title: 'CREA Y LANZA', text: 'Lleva tu conocimiento a un producto digital.', icon: PackageCheck, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png' },
+  { n: '05', title: 'CREA Y MONETIZA', text: 'Conecta páginas, CRM y automatizaciones.', icon: Workflow, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-ecosistema-digital-llave-en-mano.png' },
 ];
 
 export const VisualTransformationSection: React.FC = () => (
@@ -30,34 +30,22 @@ export const VisualTransformationSection: React.FC = () => (
             </div>
           </div>
           <div className="lg:col-span-8">
-            <div className="relative bg-white/80 border border-white p-5 sm:p-7 shadow-[0_18px_55px_rgba(80,35,25,.08)]">
-              <div className="absolute top-0 left-0 w-2 h-full bg-[#E40714]" />
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 items-stretch">
-                <div className="col-span-2 sm:col-span-1 flex flex-col items-center justify-center text-center p-4 bg-[#141414] text-white min-h-[150px]">
-                  <Lightbulb className="w-8 h-8 text-[#F36B70] mb-3" />
-                  <span className="text-[10px] uppercase tracking-widest text-neutral-300 mb-1">Punto de partida</span>
-                  <strong className="text-sm leading-tight">Tu experiencia</strong>
-                </div>
-                <div className="hidden sm:flex items-center justify-center text-[#E40714]"><ArrowRight className="w-6 h-6" /></div>
-                <div className="col-span-2 sm:col-span-1 flex flex-col items-center justify-center text-center p-4 bg-[#F8E8E3] min-h-[150px]">
-                  <Gem className="w-8 h-8 text-[#B2030A] mb-3" />
-                  <span className="text-[10px] uppercase tracking-widest text-neutral-600 mb-1">Se convierte en</span>
-                  <strong className="text-sm leading-tight text-[#141414]">Una oferta clara</strong>
-                </div>
-                <div className="col-span-2 sm:col-span-1 flex flex-col items-center justify-center text-center p-4 bg-[#F8E8E3] min-h-[150px]">
-                  <Target className="w-8 h-8 text-[#B2030A] mb-3" />
-                  <span className="text-[10px] uppercase tracking-widest text-neutral-600 mb-1">Se hace visible</span>
-                  <strong className="text-sm leading-tight text-[#141414]">Autoridad y demanda</strong>
-                </div>
-                <div className="col-span-2 sm:col-span-1 flex flex-col items-center justify-center text-center p-4 bg-[#141414] text-white min-h-[150px]">
-                  <Workflow className="w-8 h-8 text-[#F36B70] mb-3" />
-                  <span className="text-[10px] uppercase tracking-widest text-neutral-300 mb-1">Se conecta en</span>
-                  <strong className="text-sm leading-tight">Un sistema comercial</strong>
-                </div>
+            <div className="bg-white/85 border border-white p-4 sm:p-6 shadow-[0_18px_55px_rgba(80,35,25,.08)]">
+              <div className="grid grid-cols-5 gap-2 sm:gap-3 items-start">
+                {steps.map((step, index) => (
+                  <div key={step.n} className="relative min-w-0">
+                    <div className="relative aspect-square overflow-hidden bg-[#F5EDE8]">
+                      <img src={step.image} alt={step.title} loading={index < 3 ? "eager" : "lazy"} decoding="async" className="w-full h-full object-cover" />
+                      <span className="absolute top-2 left-2 bg-[#E40714] text-white text-[9px] sm:text-[10px] font-black px-1.5 py-1">{step.n}</span>
+                    </div>
+                    <p className="mt-2 text-[9px] sm:text-xs font-black text-[#141414] leading-tight text-center">{step.title}</p>
+                    {index < steps.length - 1 && <ArrowRight className="hidden sm:block absolute -right-3 top-1/3 w-4 h-4 text-[#E40714] z-10" />}
+                  </div>
+                ))}
               </div>
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-neutral-200 pt-4">
+              <div className="mt-5 flex items-center justify-between gap-3 border-t border-neutral-200 pt-4">
                 <span className="text-[10px] font-bold uppercase tracking-[.16em] text-neutral-500">CREA Y MONETIZA®</span>
-                <span className="text-xs font-semibold text-[#B2030A]">Estrategia · Autoridad · Demanda · Sistema</span>
+                <span className="text-[10px] sm:text-xs font-semibold text-[#B2030A]">De la experiencia a un negocio estructurado</span>
               </div>
             </div>
           </div>
