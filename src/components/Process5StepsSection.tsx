@@ -1,84 +1,80 @@
-import React from 'react';
-import { PROCESS_5_STEPS, BRAND_INFO } from '../data/content.ts';
-import { ArrowRight, CheckCircle2, ShieldCheck, Cpu } from 'lucide-react';
+import React, { useState } from 'react';
+import { PROCESS_5_STEPS } from '../data/content.ts';
+import { Plus, Minus, ClipboardList, ScanSearch, Compass, Sparkles, Flag } from 'lucide-react';
+
+const phaseVisuals = [
+  { Icon: ClipboardList },
+  { Icon: ScanSearch },
+  { Icon: Compass },
+  { Icon: Sparkles },
+  { Icon: Flag },
+];
 
 export const Process5StepsSection: React.FC = () => {
+  const [expanded, setExpanded] = useState<number | null>(null);
+
   return (
-    <section id="como-trabajo" className="py-20 bg-[#F7F7F7] border-b border-neutral-200">
+    <section id="como-trabajo" className="relative overflow-hidden py-20 sm:py-24 bg-[#F6ECE7] border-b border-[#E7D8D1]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Kicker */}
-        <div className="flex items-center gap-2 mb-3">
-          <span className="w-2.5 h-2.5 bg-[#E30613]" />
-          <span className="text-xs font-bold uppercase tracking-widest text-neutral-700 font-mono">
-            RUTA DE INTERVENCIÓN EN 5 PASOS
-          </span>
-        </div>
-
-        {/* Section Headline */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-tight mb-3">
-              Cómo trabajamos: del diagnóstico a la capacidad instalada.
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5 mb-10">
+          <div className="max-w-3xl">
+            <div className="flex items-center gap-2 mb-4">
+              <span className="w-6 h-[2px] bg-[#E40714]" />
+              <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-neutral-700">Cómo trabajamos contigo</span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] font-serif text-[#171414] leading-[1.08] tracking-tight">
+              Cinco fases para pasar de la claridad a la autonomía
             </h2>
-            <p className="text-base sm:text-lg text-neutral-600 max-w-2xl leading-relaxed">
-              Una secuencia clara, predecible y orientada a resultados tangibles. Sin consultorías abiertas interminables ni improvisación sobre la marcha.
-            </p>
           </div>
-
-          {/* Microcopy destacado de la auditoría */}
-          <div className="p-4 bg-white border-2 border-black shrink-0 max-w-xs shadow-xs">
-            <div className="flex items-center gap-2 text-xs font-black uppercase text-[#E30613] font-mono mb-1">
-              <ShieldCheck className="w-4 h-4 text-[#E30613]" />
-              <span>GARANTÍA DE MÉTODO</span>
-            </div>
-            <p className="text-xs font-bold text-neutral-900 leading-tight">
-              Diagnóstico personalizado. Entregables y fases definidos. Cero venta de horas sueltas.
-            </p>
-          </div>
+          <p className="max-w-md text-sm sm:text-base leading-relaxed text-neutral-600">
+            CREA Y MONETIZA organiza el acompañamiento en un recorrido con principio, decisiones y cierre. Primero entendemos tu realidad; después definimos qué necesita tu negocio y dejamos los recursos documentados para que puedas continuar.
+          </p>
         </div>
 
-        {/* 5 Steps Linear Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
-          {PROCESS_5_STEPS.map((step, idx) => (
-            <div
-              key={step.step}
-              className="p-5 bg-white border-2 border-neutral-200 hover:border-black transition-all flex flex-col justify-between group relative shadow-xs"
-            >
-              <div>
-                {/* Step indicator */}
-                <div className="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100">
-                  <span className="text-sm font-mono font-black text-[#E30613]">
-                    PASO {step.step}
-                  </span>
-                  <span className="text-[11px] font-mono font-bold text-neutral-600 group-hover:text-black transition-colors">
-                    0{idx + 1}/05
-                  </span>
-                </div>
-
-                <h3 className="text-lg font-black text-neutral-900 mb-1 leading-snug">
-                  {step.title}
-                </h3>
-
-                <p className="text-[11px] font-bold uppercase tracking-wider text-neutral-700 mb-3 font-mono">
-                  {step.subtitle}
-                </p>
-
-                <p className="text-xs text-neutral-600 leading-relaxed mb-4">
-                  {step.action}
-                </p>
-              </div>
-
-              <div className="pt-3 border-t border-neutral-100">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-neutral-700 block mb-1 font-mono">
-                  ENTREGABLE / SALIDA:
-                </span>
-                <div className="text-xs font-semibold text-neutral-800 leading-tight flex items-start gap-1.5">
-                  <span className="w-1.5 h-1.5 bg-[#E30613] mt-1 shrink-0" />
-                  <span>{step.output}</span>
-                </div>
-              </div>
-            </div>
-          ))}
+        <div className="relative mb-9">
+          <div className="hidden lg:block absolute left-[9%] right-[9%] top-[82px] h-px bg-gradient-to-r from-[#E40714]/20 via-[#B2030A]/70 to-[#E40714]/20" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {PROCESS_5_STEPS.map((step, idx) => {
+              const Icon = phaseVisuals[idx].Icon;
+              const isOpen = expanded === idx;
+              return (
+                <article key={step.step} className={`relative flex flex-col min-h-full rounded-[18px] border border-[#E7D8D1] border-t-[3px] border-t-[#E40714] bg-white/90 shadow-[0_10px_30px_rgba(70,35,30,0.06)] transition-all duration-300 ${isOpen ? 'ring-1 ring-[#E40714]/25 shadow-[0_14px_34px_rgba(70,35,30,0.11)]' : 'hover:-translate-y-1'}`}>
+                  <div className="px-5 pt-5 pb-4 flex-1">
+                    <div className="flex items-center justify-between mb-2">
+                      <span className="text-[10px] font-extrabold tracking-[0.18em] text-[#B2030A]">FASE {step.step}</span>
+                      <span className="text-[10px] font-semibold tracking-wider text-neutral-400">0{idx + 1} / 05</span>
+                    </div>
+                    <div className="relative mx-auto mb-3 flex h-[112px] items-center justify-center">
+                      <div className="absolute bottom-2 h-7 w-28 rounded-[50%] border border-white/90 bg-gradient-to-b from-white/80 via-[#F5D9D4]/65 to-[#D6B7B0]/30 shadow-[0_9px_16px_rgba(105,54,49,0.12)]" />
+                      <div className="absolute bottom-5 h-[72px] w-[72px] rounded-[24px] border border-white/90 bg-gradient-to-br from-white/80 via-[#FBE9E5]/50 to-[#E40714]/15 shadow-[inset_0_1px_8px_rgba(255,255,255,0.95),0_8px_18px_rgba(150,45,45,0.12)] backdrop-blur-sm rotate-[-8deg]" />
+                      <div className="relative z-10 flex h-[66px] w-[66px] items-center justify-center rounded-[20px] border border-white/90 bg-gradient-to-br from-white/90 via-white/35 to-[#E40714]/20 text-[#B2030A] shadow-[inset_0_2px_10px_rgba(255,255,255,0.95),0_5px_15px_rgba(140,30,30,0.16)] backdrop-blur-md">
+                        <Icon className="h-8 w-8 drop-shadow-[0_2px_2px_rgba(178,3,10,0.15)]" strokeWidth={1.5} />
+                      </div>
+                      <span className="absolute right-[calc(50%-52px)] top-3 h-3 w-3 rounded-full bg-white/90 shadow-[0_0_12px_5px_rgba(255,255,255,0.8)]" />
+                    </div>
+                    <h3 className="text-[17px] font-bold leading-snug text-[#171414] mb-2">{step.title}</h3>
+                    <p className="text-xs leading-relaxed text-neutral-600 mb-4">{step.subtitle}</p>
+                    <div className="border-t border-[#E9E2DE] pt-3">
+                      <p className="text-[11px] leading-relaxed text-neutral-700">{step.action}</p>
+                    </div>
+                  </div>
+                  <button type="button" aria-expanded={isOpen} onClick={() => setExpanded(isOpen ? null : idx)} className="mx-5 mb-4 flex items-center justify-between border-t border-[#E9E2DE] pt-3 text-left text-xs font-bold text-[#A80710] hover:text-[#E40714] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E40714]">
+                    <span>{isOpen ? 'Cerrar detalle' : 'Ver qué ocurre'}</span>
+                    {isOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
+                  </button>
+                  {isOpen && <div className="mx-4 mb-4 rounded-xl bg-[#F8F1EE] p-4 animate-fade-in">
+                    <p className="text-[10px] font-extrabold tracking-[0.16em] text-[#B2030A] uppercase mb-2">Qué queda al finalizar</p>
+                    <p className="text-xs leading-relaxed text-neutral-700">{step.output}</p>
+                  </div>}
+                </article>
+              );
+            })}
+          </div>
+        </div>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-2 border-t border-[#DDCFC9] pt-5 text-center text-[11px] tracking-wide text-neutral-500">
+          <span>Metodología propia de Patricia Loaiza</span>
+          <span className="hidden sm:inline text-[#E40714]">•</span>
+          <span>Marcos BMS de Vilma Núñez &amp; Journi, adaptados con atribución explícita</span>
         </div>
       </div>
     </section>
