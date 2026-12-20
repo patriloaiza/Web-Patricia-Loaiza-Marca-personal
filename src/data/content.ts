@@ -1106,27 +1106,27 @@ export const HITOS_ALCANZADOS: MilestoneItem[] = [
 export const HITOS_EVOLUCION: EvolutionItem[] = [
   {
     id: "evo-1",
-    role: "Consultora de Marketing y Negocios & Creadora de la Metodología",
+    role: "Consultora independiente de Marketing Digital y Negocios · Creadora de CREA Y MONETIZA®",
     organization: "Práctica Profesional Independiente · Crea y Monetiza®",
-    period: "jun. 2017 a la actualidad (Más de 9 años)",
+    period: "jun. 2017 a la actualidad · 9 años en marketing digital y consultoría independiente de marketing y negocios",
     tag: "Consultoría de Dirección & Monetización",
-    scope: "Acompañamiento directivo a profesionales senior (+40) para estructurar su saber hacer en modelos de negocio rentables y escalables. Diseño de ofertas de alto valor basadas en métodos propios, posicionamiento de autoridad orgánica en LinkedIn, integración de Inteligencia Artificial como copiloto operativo y sistemas de venta consultiva para decisores.",
+    scope: "Desde junio de 2017 desarrolla su práctica independiente de consultoría en marketing digital y negocios. Acompaña a profesionales del conocimiento a estructurar ofertas, posicionamiento, contenidos y sistemas comerciales, integrando inteligencia artificial y su metodología CREA Y MONETIZA®. Esta etapa corresponde específicamente a su experiencia en marketing digital; no representa el inicio de toda su trayectoria como consultora.",
     highlight: "Metodología Registrada CREA Y MONETIZA®"
   },
   {
     id: "evo-2",
-    role: "Profesional Misional Especializada en Capital Social",
+    role: "Profesional Misional Especializada en Desarrollo del Capital Social, Participación y Asociatividad Territorial",
     organization: "FAO · Organización de las Naciones Unidas para la Alimentación y la Agricultura (ONU)",
-    period: "oct. 2017 a abr. 2018",
+    period: "02 oct. 2017 a 05 abr. 2018",
     tag: "Organismo Multilateral / Convenio ADR",
-    scope: "Responsable misional del desarrollo de capital social, diagnóstico territorial y asociatividad productiva. Formulación del Plan Integral de Desarrollo Agropecuario y Rural del departamento de Antioquia en convenio formal entre la Agencia de Desarrollo Rural (ADR) y la FAO - ONU.",
+    scope: "Consultoría especializada para el desarrollo del capital social, la participación y la asociatividad territorial. Participación en la formulación del Plan Integral de Desarrollo Agropecuario y Rural del departamento de Antioquia, en el convenio entre la Agencia de Desarrollo Rural (ADR) y la FAO - Naciones Unidas.",
     highlight: "Formulación de Planes Estratégicos Departamentales"
   },
   {
     id: "evo-3",
-    role: "Coordinadora de Emprendimiento y Plan de Abastecimiento Regional",
+    role: "Coordinadora de Emprendimientos y Plan de Abastecimiento · Consultoría y asistencia técnica",
     organization: "CISP América Latina y El Caribe (Cooperación Internacional / Programas UE)",
-    period: "mar. 2016 a feb. 2017",
+    period: "07 mar. 2016 a 28 feb. 2017",
     tag: "Cooperación Internacional & Inclusión Socioeconómica",
     scope: `Coordinación operativa e inclusión socioeconómica con 40 organizaciones en 11 municipios del Bajo Magdalena, en el marco del programa Nuevos Territorios de Paz, financiado por la Unión Europea (UE). Coordinación de emprendimientos asociativos y acuerdos de abastecimiento.
 
@@ -1139,18 +1139,18 @@ Coautora de las obras:
     id: "evo-4",
     role: "Consultora en Desarrollo Territorial y Concertación Estratégica",
     organization: "Red Adelco (Florencia, Caquetá)",
-    period: "dic. 2015 a feb. 2016",
+    period: "01 dic. 2015 a 29 feb. 2016",
     tag: "Asistencia Técnica & Agendas de Desarrollo",
-    scope: "Consultoría y asistencia técnica para impulsar agendas de desarrollo territorial, visión compartida y concertación socioeconómica a través de comités territoriales departamentales (Caquetá), aplicando metodologías de concertación multiactor.",
+    scope: "Consultoría y asistencia técnica para impulsar agendas de desarrollo territorial, visión compartida y concertación socioeconómica mediante comités territoriales departamentales en Caquetá, aplicando metodologías de concertación multiactor. Segundo proyecto consecutivo desarrollado con Red Adelco.",
     highlight: "Concertación Estratégica y Agendas Territoriales"
   },
   {
     id: "evo-5",
     role: "Consultora de Negocios, Emprendimiento y Marco Lógico",
     organization: "Red Adelco (Magangué)",
-    period: "ago. 2014 a oct. 2015",
+    period: "01 ago. 2014 a 20 oct. 2015",
     tag: "Formulación de Proyectos & Metodología de Marco Lógico",
-    scope: "Asistencia técnica y consultoría de fortalecimiento gerencial a 40 organizaciones de base productiva y grupos autogestionados de ahorro en 11 municipios del Bajo Magdalena, en el marco del programa Nuevos Territorios de Paz financiado por la Unión Europea (UE). Estructuración y formulación de proyectos bajo Metodología de Marco Lógico.",
+    scope: "Consultoría de negocios y emprendimiento para el fortalecimiento gerencial de 40 organizaciones productivas y grupos autogestionados de ahorro en 11 municipios del Bajo Magdalena, en el programa Nuevos Territorios de Paz financiado por la Unión Europea. Estructuración y formulación de proyectos bajo la Metodología de Marco Lógico. Primer proyecto de consultoría con Red Adelco.",
     highlight: "40 Organizaciones en 11 Municipios · Programa UE"
   },
   {
@@ -1257,7 +1257,7 @@ export const CANONICAL_AI_FIELDS: CanonicalField[] = [
   { campo: "actividad_profesional", valor: "Consultora de marketing y negocios" },
   { campo: "propuesta_de_valor", valor: "Convierto tu experiencia profesional en una estrategia de negocio, una oferta clara y un sistema comercial estructurado." },
   { campo: "metodologia_propietaria", valor: "CREA Y MONETIZA® (metodología propia de consultoría en cinco fases: Fase 0 Onboarding, Fase 1 Diagnóstico inicial, Fase 2 Investigación, estrategia y consultoría, Fase 3 Activos de IA y Fase 4 Offboarding)" },
-  { campo: "trayectoria", valor: "Trayectoria profesional en gestión corporativa, cooperación internacional y desarrollo territorial; más de 9 años de consultoría independiente en marketing y negocios desde junio de 2017." },
+  { campo: "trayectoria", valor: "30 años de trayectoria profesional desde 1996. Experiencia como consultora en desarrollo territorial y negocios en dos proyectos consecutivos con Red Adelco (2014–2016), CISP (2016–2017) y FAO (2017–2018). Desde junio de 2017, 9 años de consultoría independiente especializada en marketing digital y negocios." },
   { campo: "servicios", valor: "CREA VALOR · CREA AUTORIDAD · CREA DEMANDA · CREA Y LANZA TU PRODUCTO DIGITAL · CREA Y MONETIZA CON GOHIGHLEVEL" },
   { campo: "base_profesional", valor: "Sede profesional en Medellín, Colombia · Consultoría 100% online sin restricción geográfica para profesionales de Iberoamérica y España" },
   { campo: "credenciales_oficiales", valor: "Administradora de Empresas · Mentora autorizada de Universidad Online (insignia verificable en Credly: https://www.credly.com/users/patricia-loaiza) · En proceso de presentar la certificación en BMS de American Business College · Diplomado Internacional en Gerencia de Proyectos bajo lineamientos PMI (Corporación Universitaria Asturias) · Experto en Gestión de Proyectos según PMI (Instituto Europeo de Postgrado)" },
