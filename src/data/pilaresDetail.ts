@@ -530,12 +530,13 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
       after: "Un producto digital mínimo viable de pago desarrollado y montado en una plataforma de entrega, con su oferta y recorrido básico de venta, compra y seguimiento preparados.",
     },
     keyComponents: [
-      "Frente 01: Estrategia AI-First (IA como ventaja competitiva real)",
-      "Frente 02: Adquisición con tracción medible y campañas con IA",
-      "Frente 03: Recorrido comercial y maximización del ticket",
-      "Frente 04 y 05: Productización y los 3 Agentes de IA operativos",
-      "Frente 06: Visión a 10 años, prioridades y liderazgo del fundador",
-      "Plan Maestro de Transformación 30-60-90 días"
+      "Conceptualización estratégica del producto y definición del público comprador",
+      "Coproducción del producto digital mínimo viable de pago con apoyo de IA",
+      "Diseño de la oferta, propuesta de valor y precio inicial",
+      "Página de venta, checkout y página de confirmación",
+      "Montaje en plataforma de entrega y acceso del comprador",
+      "CRM y seguimiento comercial básico asociado al producto",
+      "Prueba integral del recorrido de compra y entrega"
     ],
     phases: [
       {
