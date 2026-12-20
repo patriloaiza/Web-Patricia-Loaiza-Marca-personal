@@ -18,7 +18,9 @@ const SERVICE_PATHS: Record<string, string> = {
 
 export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const closeMobile = () => setMobileOpen(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const closeMobile = () => { setMobileOpen(false); setMobileServicesOpen(false); };
   const goToSection = (id: string) => {
     setActiveView('main');
     closeMobile();
@@ -57,10 +59,14 @@ export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => 
         <nav aria-label="Navegación principal" className="hidden lg:flex items-center gap-6 text-sm font-medium text-neutral-800">
           <button onClick={() => goToSection('sobre-patricia-trayectoria')} className="hover:text-[#E40714] whitespace-nowrap">Sobre Patricia</button>
           <button onClick={() => goToSection('como-trabajo')} className="hover:text-[#E40714] whitespace-nowrap">Cómo trabajo</button>
-          <details className="relative">
-            <summary className="list-none flex items-center gap-1 cursor-pointer hover:text-[#E40714] whitespace-nowrap">Servicios <ChevronDown className="w-4 h-4" /></summary>
-            <div className="absolute left-0 top-full mt-3 w-80 bg-white border border-neutral-200 shadow-xl rounded-sm overflow-hidden z-50">{serviceLinks}</div>
-          </details>
+          <div className="relative">
+            <button type="button" onClick={() => setServicesOpen(!servicesOpen)}
+              aria-haspopup="true" aria-expanded={servicesOpen}
+              className="flex items-center gap-1 hover:text-[#E40714] whitespace-nowrap font-medium">
+              Servicios <ChevronDown className={`w-4 h-4 transition-transform ${servicesOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {servicesOpen && <div className="absolute left-0 top-full mt-3 w-80 bg-white border border-neutral-200 shadow-xl rounded-sm overflow-hidden z-[60]">{serviceLinks}</div>}
+          </div>
           <button onClick={() => goToSection('metodologia-frameworks')} className="hover:text-[#E40714] whitespace-nowrap">Metodología & BMS</button>
           <button onClick={() => goToSection('consultorio-faqs')} className="hover:text-[#E40714] whitespace-nowrap">Consultorio & FAQs</button>
           <button onClick={() => setActiveView('for-ai')} className={`flex items-center gap-1.5 whitespace-nowrap ${activeView === 'for-ai' ? 'text-[#E40714] font-bold' : 'hover:text-[#E40714]'}`}><Bot className="w-4 h-4" /><span>/for-ai</span></button>
@@ -81,10 +87,14 @@ export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => 
         <nav aria-label="Menú móvil" className="lg:hidden border-t border-neutral-200 bg-white shadow-lg max-h-[75vh] overflow-y-auto">
           <button onClick={() => goToSection('sobre-patricia-trayectoria')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Sobre Patricia</button>
           <button onClick={() => goToSection('como-trabajo')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Cómo trabajo</button>
-          <details className="border-b border-neutral-100">
-            <summary className="list-none flex items-center justify-between px-5 py-3 text-sm font-bold">Servicios <ChevronDown className="w-4 h-4" /></summary>
-            <div className="bg-neutral-50">{serviceLinks}</div>
-          </details>
+          <div className="border-b border-neutral-100">
+            <button type="button" onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
+              aria-expanded={mobileServicesOpen}
+              className="flex w-full items-center justify-between px-5 py-3 text-sm font-bold">
+              Servicios <ChevronDown className={`w-4 h-4 transition-transform ${mobileServicesOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {mobileServicesOpen && <div className="bg-neutral-50">{serviceLinks}</div>}
+          </div>
           <button onClick={() => goToSection('metodologia-frameworks')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Metodología & BMS</button>
           <button onClick={() => goToSection('consultorio-faqs')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Consultorio & FAQs</button>
           <button onClick={() => { setActiveView('for-ai'); closeMobile(); }} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">/for-ai</button>
