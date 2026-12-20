@@ -158,10 +158,10 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices }) => {
                       <span className="w-2 h-2 bg-[#E30613] mt-1 shrink-0" />
                       <div>
                         <strong className="text-xs font-bold text-neutral-900 block leading-tight">
-                          Desde 1996 · 30 años de trayectoria profesional
+                          Más de 9 años como consultora independiente
                         </strong>
                         <span className="text-[11px] text-neutral-600 block mt-1 leading-relaxed">
-                          Primero en administración y finanzas corporativas, luego en proyectos de desarrollo territorial y, desde 2017, en marketing y negocios.
+                          Trayectoria en gestión corporativa y proyectos de desarrollo territorial; desde junio de 2017, consultoría independiente en marketing y negocios.
                         </span>
                       </div>
                     </div>
