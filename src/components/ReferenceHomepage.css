@@ -1335,3 +1335,25 @@
  .rh-transformation-collab-copy h3{font-size:23px}
  .rh-transformation-collab-copy p{font-size:10px;line-height:1.5}
 }
+
+/* WEB MAESTRA · Fases con iconografía de cristal translúcido 3D */
+.rh-method-process-card{padding:12px 13px 13px;background:linear-gradient(150deg,#fff 0%,#fffaf7 55%,#f8eee9 100%);border-radius:9px;overflow:hidden}
+.rh-phase-art{height:112px;display:flex;align-items:center;justify-content:center;margin:-2px -2px 8px;background:radial-gradient(ellipse at 50% 76%,#f4ddd5 0%,#fff9f6 48%,transparent 76%);border-radius:6px}
+.rh-phase-crystal-svg{display:block;width:min(100%,170px);height:112px;overflow:visible;filter:drop-shadow(0 7px 7px #7d29251a)}
+.rh-method-process-top>span{margin-bottom:6px}
+.rh-method-process-top>b{font-size:14px;line-height:1.24}
+.rh-method-process-card>p{font-size:10.5px;line-height:1.42;min-height:3em;margin:7px 0 11px}
+.rh-method-process-card details{padding-top:9px}
+.rh-method-process-card summary{font-size:10px}
+@media(max-width:980px){
+ .rh-method-process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .rh-method-process-card:nth-child(4),.rh-method-process-card:nth-child(5){grid-column:auto}
+}
+@media(max-width:700px){
+ .rh-method-process-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .rh-method-process-card,.rh-method-process-card:nth-child(4),.rh-method-process-card:nth-child(5){padding:10px 9px}
+ .rh-phase-art{height:94px;margin-bottom:6px}
+ .rh-phase-crystal-svg{height:94px;width:min(100%,145px)}
+ .rh-method-process-top>b{font-size:12px}
+ .rh-method-process-card>p{font-size:9px;min-height:0}
+}
