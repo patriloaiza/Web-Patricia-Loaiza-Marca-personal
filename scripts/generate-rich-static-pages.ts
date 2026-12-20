@@ -389,11 +389,11 @@ const renderFooter = () => `
             <strong style="color: #FFF; font-size: 12px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase;">CINCO PILARES</strong>
           </div>
           <ul style="list-style: none; padding: 0; margin: 0; font-size: 12px; line-height: 2.2;">
-            <li><a href="./estrategia-de-negocio.html" style="color: #A3A3A3; text-decoration: none;">Pilar 1: Estrategia de Negocio</a></li>
-            <li><a href="./marca-personal.html" style="color: #A3A3A3; text-decoration: none;">Pilar 2: Marca Personal</a></li>
-            <li><a href="./sistema-de-contenidos.html" style="color: #A3A3A3; text-decoration: none;">Pilar 3: Sistema de Contenidos</a></li>
+            <li><a href="./estrategia-de-negocio.html" style="color: #A3A3A3; text-decoration: none;">Pilar 1: CREA VALOR</a></li>
+            <li><a href="./marca-personal.html" style="color: #A3A3A3; text-decoration: none;">Pilar 2: CREA AUTORIDAD</a></li>
+            <li><a href="./sistema-de-contenidos.html" style="color: #A3A3A3; text-decoration: none;">Pilar 3: CREA DEMANDA</a></li>
             <li><a href="./dia-de-negocios-digitales.html" style="color: #A3A3A3; text-decoration: none;">Pilar 4: CREA Y LANZA TU PRODUCTO DIGITAL</a></li>
-            <li><a href="./ecosistema-digital.html" style="color: #f87171; text-decoration: none;">Pilar 5: Ecosistema Llave en Mano</a></li>
+            <li><a href="./ecosistema-digital.html" style="color: #f87171; text-decoration: none;">Pilar 5: CREA Y MONETIZA CON GOHIGHLEVEL</a></li>
           </ul>
         </div>
 
