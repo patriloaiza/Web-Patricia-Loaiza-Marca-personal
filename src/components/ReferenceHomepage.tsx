@@ -83,6 +83,54 @@ const METHOD_STAGES = [
   { number: '04', title: 'Offboarding', short: 'Transferencia y autonomía para continuar', image: ART.system }
 ];
 
+const PhaseCrystalIcon: React.FC<{ index: number }> = ({ index }) => {
+  const common = { stroke: '#B2030A', strokeWidth: 2.2, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
+  return (
+    <svg className="rh-phase-crystal-svg" viewBox="0 0 180 132" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="phaseGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".95"/><stop offset=".45" stopColor="#f4d9d2" stopOpacity=".55"/><stop offset="1" stopColor="#fff" stopOpacity=".85"/></linearGradient>
+        <linearGradient id="phaseRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ff7b7f"/><stop offset=".5" stopColor="#E40714"/><stop offset="1" stopColor="#8f0008"/></linearGradient>
+        <filter id="phaseShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+      </defs>
+      <ellipse cx="90" cy="119" rx="52" ry="6" fill="#7d2b2b" opacity=".12" filter="url(#phaseShadow)"/>
+      {index === 0 && <g>
+        <path d="M47 38h30v19h18V38h31v31h-18v18H90V69H77v18H47V69H29V50h18z" fill="url(#phaseGlass)" stroke="#d8aaa0" strokeWidth="2"/>
+        <path d="M105 22h29v18h17v29h-17v17h-29V69H88V40h17z" fill="url(#phaseRed)" opacity=".9" stroke="#a80c15" strokeWidth="2"/>
+        <path d="M54 43l17 0M112 28l15 0" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity=".9"/>
+      </g>}
+      {index === 1 && <g>
+        <circle cx="78" cy="58" r="35" fill="url(#phaseGlass)" stroke="#d5aaa1" strokeWidth="5"/>
+        <circle cx="78" cy="58" r="27" fill="none" stroke="#fff" strokeWidth="3" opacity=".9"/>
+        <path d="M103 84l31 29q7 6 12-1l-5-8-28-29" fill="url(#phaseRed)" stroke="#aa1017" strokeWidth="2"/>
+        <path d="M62 69V57h9v12m7 0V48h9v21m7 0V40h8v29" fill="none" {...common}/>
+      </g>}
+      {index === 2 && <g>
+        <circle cx="90" cy="64" r="43" fill="url(#phaseGlass)" stroke="#d8aaa0" strokeWidth="5"/>
+        <circle cx="90" cy="64" r="34" fill="none" stroke="#fff" strokeWidth="2"/>
+        <path d="M90 28l9 30-9 42-9-42z" fill="url(#phaseRed)" stroke="#9d0a12" strokeWidth="1.5"/>
+        <path d="M54 64l29-8 14 8-14 8z" fill="#fff" opacity=".8" stroke="#c89d94" strokeWidth="1"/>
+        <circle cx="90" cy="64" r="5" fill="#fff" stroke="#B2030A" strokeWidth="2"/>
+      </g>}
+      {index === 3 && <g>
+        <path d="M55 34l35-17 35 17v42l-35 18-35-18z" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="2"/>
+        <path d="M90 17l35 17-35 19-35-19z" fill="#fff" fillOpacity=".75" stroke="#d4aaa0" strokeWidth="2"/>
+        <path d="M90 53v41l35-18V34z" fill="url(#phaseRed)" opacity=".88" stroke="#a30b13" strokeWidth="2"/>
+        <path d="M55 34l35 19v41L55 76z" fill="#fff" fillOpacity=".42" stroke="#d4aaa0" strokeWidth="2"/>
+        <text x="90" y="69" textAnchor="middle" fontSize="19" fontWeight="900" fill="#fff">IA</text>
+        <circle cx="43" cy="45" r="5" fill="#E40714"/><circle cx="137" cy="45" r="5" fill="#E40714"/><path d="M48 45h7m70 0h7" stroke="#E40714" strokeWidth="2"/>
+      </g>}
+      {index === 4 && <g>
+        <path d="M43 31q24-12 47 5v65q-23-17-47-5z" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="2"/>
+        <path d="M137 31q-24-12-47 5v65q23-17 47-5z" fill="url(#phaseGlass)" stroke="#d4aaa0" strokeWidth="2"/>
+        <path d="M90 36v65" stroke="#B2030A" strokeWidth="2"/>
+        {[0,1,2].map(n=><g key={n} stroke="#d8aaa0" strokeWidth="2"><path d={`M53 ${48+n*14}h26M101 ${48+n*14}h26`}/></g>)}
+        <path d="M117 19l6 7 13-16" fill="none" stroke="#E40714" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/>
+      </g>}
+      <path d="M26 111q64 13 128 0" fill="none" stroke="#dcbab2" strokeWidth="2" opacity=".65"/>
+    </svg>
+  );
+};
+
 export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPilar }) => {
   const [faqMode, setFaqMode] = useState<'service' | 'strategic'>('service');
   const [activeFaqIndex, setActiveFaqIndex] = useState<number>(0);
@@ -223,6 +271,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             <div className="rh-method-process-grid">
               {PROCESS_5_STEPS.map((step, index) => (
                 <article className="rh-method-process-card" key={step.step}>
+                  <div className="rh-phase-art"><PhaseCrystalIcon index={index} /></div>
                   <div className="rh-method-process-top">
                     <span>FASE {step.step}</span>
                     <b>{METHOD_STAGES[index].title}</b>
