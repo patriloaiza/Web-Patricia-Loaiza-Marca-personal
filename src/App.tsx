@@ -2,6 +2,7 @@ import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { ActiveView } from './types/index.ts';
 import { Navbar } from './components/Navbar.tsx';
 import { Hero } from './components/Hero.tsx';
+import { VisualTransformationSection } from './components/VisualTransformationSection.tsx';
 import { TuExperienciaSection } from './components/TuExperienciaSection.tsx';
 import { Process5StepsSection } from './components/Process5StepsSection.tsx';
 import { ExpertiseSection } from './components/ExpertiseSection.tsx';
@@ -147,6 +148,7 @@ export default function App() {
           <>
             {/* 2. Hero Section: Promesa + Para Quién + CTA con microcopy de reducción de riesgo + Marco de foto */}
             <Hero onExploreServices={scrollToServices} />
+            <VisualTransformationSection />
 
             {/* 3. Problemas que resuelves (Puntos de partida con Resultado Deseado y Puente a Diagnóstico) */}
             <TuExperienciaSection />
