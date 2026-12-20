@@ -1041,7 +1041,7 @@ export const HITOS_ALCANZADOS: MilestoneItem[] = [
     id: "h1",
     num: "01",
     title: "Consultora Estratégica & Creadora del Método",
-    subtitle: "Metodología registrada CREA Y MONETIZA® para monetización y arquitectura de negocios de consultoría",
+    subtitle: "Metodología propia CREA Y MONETIZA® para monetización y arquitectura de negocios de consultoría",
     institution: "Crea y Monetiza Online",
     tag: "Dirección de Consultoría"
   },
