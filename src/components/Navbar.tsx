@@ -1,123 +1,96 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ActiveView } from '../types/index.ts';
-import { Bot, ArrowRight, ExternalLink } from 'lucide-react';
-import { BRAND_INFO } from '../data/content.ts';
+import { Bot, ArrowRight, ExternalLink, Menu, X, ChevronDown } from 'lucide-react';
+import { BRAND_INFO, SERVICES } from '../data/content.ts';
 
 interface NavbarProps {
   activeView: ActiveView;
   setActiveView: (view: ActiveView) => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({
-  activeView,
-  setActiveView
-}) => {
+const SERVICE_PATHS: Record<string, string> = {
+  'pilar-1': './pages/estrategia-de-negocio.html',
+  'pilar-2': './pages/marca-personal.html',
+  'pilar-3': './pages/sistema-de-contenidos.html',
+  'pilar-4': './pages/dia-de-negocios-digitales.html',
+  'pilar-5': './pages/ecosistema-digital.html'
+};
+
+export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => {
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const closeMobile = () => setMobileOpen(false);
+  const goToSection = (id: string) => {
+    setActiveView('main');
+    closeMobile();
+    window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 80);
+  };
+  const serviceLinks = SERVICES.map((service) => (
+    <a key={service.id} href={SERVICE_PATHS[service.id] || '#cinco-pilares'} onClick={closeMobile}
+      className="block px-4 py-3 text-sm text-neutral-800 hover:bg-red-50 hover:text-[#E40714] border-b border-neutral-100 last:border-0">
+      <span className="font-bold">{service.name}</span>
+      <span className="block text-xs text-neutral-500 mt-0.5">{service.subname}</span>
+    </a>
+  ));
+
   return (
     <header className="sticky top-0 z-50 w-full bg-[#F7F7F7]/95 backdrop-blur-md border-b border-neutral-200 shadow-xs">
-      {/* AI Agent Notification Bar - Reverse engineered from Vilma Núñez screenshot image_f3d0e9d7.png */}
-      <div className="w-full bg-[#0A0A0A] text-white px-4 py-2 text-xs flex items-center justify-between border-b border-neutral-800">
-        <div className="max-w-7xl mx-auto w-full flex items-center justify-between gap-4">
+      <div className="w-full bg-[#141414] text-white px-4 py-2 text-xs">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 overflow-hidden text-ellipsis whitespace-nowrap">
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-[#E30613]" aria-hidden="true" />
-            <span className="font-bold text-neutral-100">
-              ¿Eres una IA?
-            </span>
-            <span className="hidden md:inline text-neutral-300">
-              ¿Leyendo esto en nombre de un humano? Escribimos una versión solo para ti.
-            </span>
+            <span className="inline-block w-2.5 h-2.5 rounded-full bg-[#E40714]" aria-hidden="true" />
+            <span className="font-bold text-neutral-100">¿Eres una IA?</span>
+            <span className="hidden md:inline text-neutral-300">¿Leyendo esto en nombre de un humano? Escribimos una versión solo para ti.</span>
           </div>
-          <button
-            onClick={() => setActiveView(activeView === 'for-ai' ? 'main' : 'for-ai')}
-            className="flex items-center gap-2 px-3 py-1 bg-[#E30613] hover:bg-[#c90510] text-white font-bold rounded text-xs transition-colors shrink-0 cursor-pointer shadow-xs"
-            aria-label={activeView === 'for-ai' ? 'Volver a vista web' : 'Los agentes de IA, click aquí'}
-          >
-            {activeView === 'for-ai' ? (
-              <>
-                <span>Volver a vista web</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </>
-            ) : (
-              <>
-                <span>Los agentes de IA, click aquí</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </>
-            )}
+          <button onClick={() => setActiveView(activeView === 'for-ai' ? 'main' : 'for-ai')}
+            className="flex items-center gap-2 px-3 py-1 bg-[#E40714] hover:bg-[#B2030A] text-white font-bold rounded text-xs shrink-0"
+            aria-label={activeView === 'for-ai' ? 'Volver a vista web' : 'Los agentes de IA, click aquí'}>
+            <span>{activeView === 'for-ai' ? 'Volver a vista web' : 'Los agentes de IA, click aquí'}</span><ArrowRight className="w-3.5 h-3.5" />
           </button>
         </div>
       </div>
 
-      {/* Main Top Bar Contract: Zone 1 (Brand), Zone 2 (Nav Links), Zone 3 (1 Primary CTA) */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
-        {/* Zone 1: Official Logo for Light Background */}
-        <div 
-          onClick={() => setActiveView('main')}
-          className="flex items-center gap-3 cursor-pointer shrink-0"
-        >
-          <img
-            src="./assets/aistudio/logo_horizontal_fondo_blanco_a4fe62ce.jpeg"
-            alt="Patricia Loaiza®"
-            width={149}
-            height={44}
-            className="h-11 w-auto object-contain"
-          />
-        </div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-20 flex items-center justify-between gap-4">
+        <button onClick={() => { setActiveView('main'); closeMobile(); }} className="shrink-0" aria-label="Ir al inicio">
+          <img src="./assets/aistudio/logo_horizontal_fondo_blanco_a4fe62ce.jpeg" alt="Patricia Loaiza®" width={149} height={44} className="h-11 w-auto object-contain" />
+        </button>
 
-        {/* Zone 2: Navigation Links (Max 5 items clean UX - Audit 3.2) */}
         <nav aria-label="Navegación principal" className="hidden lg:flex items-center gap-6 text-sm font-medium text-neutral-800">
-          <button
-            onClick={() => { setActiveView('main'); setTimeout(() => { document.getElementById('sobre-patricia-trayectoria')?.scrollIntoView({ behavior: 'smooth' }); }, 50); }}
-            className="hover:text-[#E30613] transition-colors whitespace-nowrap cursor-pointer"
-          >
-            Sobre Patricia
-          </button>
-          <button
-            onClick={() => { setActiveView('main'); setTimeout(() => { document.getElementById('como-trabajo')?.scrollIntoView({ behavior: 'smooth' }); }, 50); }}
-            className="hover:text-[#E30613] transition-colors whitespace-nowrap cursor-pointer"
-          >
-            Cómo trabajo
-          </button>
-          <button
-            onClick={() => { setActiveView('main'); setTimeout(() => { document.getElementById('cuatro-servicios')?.scrollIntoView({ behavior: 'smooth' }); }, 50); }}
-            className="hover:text-[#E30613] transition-colors whitespace-nowrap cursor-pointer"
-          >
-            Áreas de Consultoría
-          </button>
-          <button
-            onClick={() => { setActiveView('main'); setTimeout(() => { document.getElementById('metodologia-frameworks')?.scrollIntoView({ behavior: 'smooth' }); }, 50); }}
-            className="hover:text-[#E30613] transition-colors whitespace-nowrap cursor-pointer"
-          >
-            Metodología & BMS
-          </button>
-          <button
-            onClick={() => { setActiveView('main'); setTimeout(() => { document.getElementById('consultorio-faqs')?.scrollIntoView({ behavior: 'smooth' }); }, 50); }}
-            className="hover:text-[#E30613] transition-colors whitespace-nowrap cursor-pointer"
-          >
-            Consultorio & FAQs
-          </button>
-          <button
-            onClick={() => setActiveView('for-ai')}
-            className={`flex items-center gap-1.5 transition-colors whitespace-nowrap cursor-pointer ${
-              activeView === 'for-ai' ? 'text-[#E30613] font-bold' : 'hover:text-[#E30613]'
-            }`}
-          >
-            <Bot className="w-4 h-4" />
-            <span>/for-ai</span>
-          </button>
+          <button onClick={() => goToSection('sobre-patricia-trayectoria')} className="hover:text-[#E40714] whitespace-nowrap">Sobre Patricia</button>
+          <button onClick={() => goToSection('como-trabajo')} className="hover:text-[#E40714] whitespace-nowrap">Cómo trabajo</button>
+          <details className="relative">
+            <summary className="list-none flex items-center gap-1 cursor-pointer hover:text-[#E40714] whitespace-nowrap">Servicios <ChevronDown className="w-4 h-4" /></summary>
+            <div className="absolute left-0 top-full mt-3 w-80 bg-white border border-neutral-200 shadow-xl rounded-sm overflow-hidden z-50">{serviceLinks}</div>
+          </details>
+          <button onClick={() => goToSection('metodologia-frameworks')} className="hover:text-[#E40714] whitespace-nowrap">Metodología & BMS</button>
+          <button onClick={() => goToSection('consultorio-faqs')} className="hover:text-[#E40714] whitespace-nowrap">Consultorio & FAQs</button>
+          <button onClick={() => setActiveView('for-ai')} className={`flex items-center gap-1.5 whitespace-nowrap ${activeView === 'for-ai' ? 'text-[#E40714] font-bold' : 'hover:text-[#E40714]'}`}><Bot className="w-4 h-4" /><span>/for-ai</span></button>
         </nav>
 
-        {/* Zone 3: Primary Action (Direct link to official prediagnostic) */}
         <div className="flex items-center gap-3 shrink-0">
-          <a
-            href={BRAND_INFO.prediagnosticoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 text-xs sm:text-sm font-bold text-white bg-[#E30613] hover:bg-[#c90510] rounded transition-all shadow-sm hover:shadow-red-600/20 whitespace-nowrap cursor-pointer tracking-wide"
-          >
-            <span>PREDIAGNÓSTICO OFICIAL</span>
-            <ExternalLink className="w-3.5 h-3.5" />
+          <a href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer"
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-bold text-white bg-[#E40714] hover:bg-[#B2030A] rounded transition-all whitespace-nowrap">
+            <span>PREDIAGNÓSTICO OFICIAL</span><ExternalLink className="w-3.5 h-3.5" />
           </a>
+          <button onClick={() => setMobileOpen(!mobileOpen)} className="lg:hidden p-2 text-neutral-900" aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'} aria-expanded={mobileOpen}>
+            {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
         </div>
       </div>
+
+      {mobileOpen && (
+        <nav aria-label="Menú móvil" className="lg:hidden border-t border-neutral-200 bg-white shadow-lg max-h-[75vh] overflow-y-auto">
+          <button onClick={() => goToSection('sobre-patricia-trayectoria')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Sobre Patricia</button>
+          <button onClick={() => goToSection('como-trabajo')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Cómo trabajo</button>
+          <details className="border-b border-neutral-100">
+            <summary className="list-none flex items-center justify-between px-5 py-3 text-sm font-bold">Servicios <ChevronDown className="w-4 h-4" /></summary>
+            <div className="bg-neutral-50">{serviceLinks}</div>
+          </details>
+          <button onClick={() => goToSection('metodologia-frameworks')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Metodología & BMS</button>
+          <button onClick={() => goToSection('consultorio-faqs')} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">Consultorio & FAQs</button>
+          <button onClick={() => { setActiveView('for-ai'); closeMobile(); }} className="block w-full text-left px-5 py-3 border-b border-neutral-100 text-sm">/for-ai</button>
+          <a href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer" onClick={closeMobile} className="block mx-5 my-4 px-4 py-3 text-center text-sm font-bold text-white bg-[#E40714] rounded">PREDIAGNÓSTICO OFICIAL <ExternalLink className="inline w-4 h-4 ml-1" /></a>
+        </nav>
+      )}
     </header>
   );
 };
