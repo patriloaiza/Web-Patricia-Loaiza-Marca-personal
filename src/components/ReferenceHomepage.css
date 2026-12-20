@@ -460,3 +460,107 @@
   .rh-avatar-mobile-copy h3{font:400 18px Georgia,serif;margin:4px 0}
   .rh-avatar-mobile-copy p{font-size:8px;line-height:1.45;color:#70655f;margin:0}
 }
+
+/* Desafío de profesionales: tres avatares humanos 3D, sin repetir el ajedrez. */
+.rh-avatar-evolution{
+  background:linear-gradient(180deg,#fbf7f4 0%,#f5ece7 100%);
+  padding:34px 0 28px;
+  border-top:1px solid #fff;
+  border-bottom:1px solid #e6d8d1;
+}
+.rh-avatar-heading{margin:0 0 20px}
+.rh-avatar-heading .rh-kicker{color:#B2030A;font-size:8px;letter-spacing:.19em}
+.rh-avatar-heading h2{
+  font-size:clamp(28px,3.4vw,43px);
+  line-height:1.06;
+  letter-spacing:-.035em;
+  font-weight:850;
+  color:#141414;
+  max-width:1140px;
+  margin:10px 0 9px;
+}
+.rh-avatar-heading p{font-size:13px;line-height:1.45;color:#605752;margin:0;max-width:900px}
+.rh-avatar-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rh-avatar-card{
+  display:grid;
+  grid-template-columns:43% 57%;
+  align-items:center;
+  min-width:0;
+  min-height:245px;
+  border:1px solid #eadbd4;
+  border-radius:13px;
+  overflow:hidden;
+  background:linear-gradient(135deg,#fffaf7,#f7ece7);
+  box-shadow:0 4px 14px #571f1608;
+}
+.rh-avatar-art{
+  width:100%;
+  height:238px;
+  background-image:url('https://soypatricialoaiza.com/wp-content/uploads/2026/12/tres-perfiles-profesionales-cristal-rojo.png');
+  background-repeat:no-repeat;
+  background-size:760% auto;
+  background-position-y:60%;
+  background-color:#f8f0ec;
+}
+.rh-avatar-expert{background-position-x:5%}
+.rh-avatar-saturated{background-position-x:43%}
+.rh-avatar-visionary{background-position-x:79%}
+.rh-avatar-copy{padding:15px 14px 15px 3px;min-width:0}
+.rh-avatar-level{
+  display:inline-block;
+  background:linear-gradient(180deg,#f31d2a,#b7000b);
+  color:#fff;
+  border-radius:18px;
+  padding:5px 12px 4px;
+  font-size:7px;
+  line-height:1;
+  font-weight:900;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.rh-avatar-copy h3{font-size:clamp(15px,1.2vw,18px);font-weight:850;line-height:1.16;margin:10px 0 10px;color:#171313}
+.rh-avatar-copy h3:after{content:"";display:block;width:34px;height:2px;background:#E40714;margin-top:9px}
+.rh-avatar-copy>b{display:block;font-size:10px;line-height:1.35;color:#211b19;margin:0 0 8px}
+.rh-avatar-copy p{font-size:9px;line-height:1.45;color:#675d57;margin:0}
+.rh-avatar-challenge{
+  display:grid;
+  grid-template-columns:48px 1fr;
+  align-items:center;
+  gap:14px;
+  margin-top:14px;
+  padding:14px 19px;
+  min-height:66px;
+  color:#fff;
+  background:linear-gradient(105deg,#111,#171313 74%,#2a0b0f);
+  border-right:5px solid #E40714;
+  border-radius:3px;
+  position:relative;
+  overflow:hidden;
+}
+.rh-avatar-challenge:after{content:"";position:absolute;right:-40px;top:-55px;width:220px;height:180px;border:1px solid #e4071438;border-radius:50%;box-shadow:0 0 25px #e407141c}
+.rh-avatar-challenge p{position:relative;z-index:1;margin:0;font-size:clamp(11px,1.15vw,15px);line-height:1.4;color:#f8f4f1}
+.rh-avatar-challenge p b{color:#fff}
+.rh-challenge-target{width:35px;height:35px;border:2px solid #f32634;border-radius:50%;display:grid;place-items:center;color:#ff2635;font-size:25px;line-height:1;box-shadow:0 0 12px #e4071466,inset 0 0 8px #e4071428}
+@media(max-width:980px){
+ .rh-avatar-cards{grid-template-columns:1fr 1fr}
+ .rh-avatar-card:last-child{grid-column:1/-1;max-width:100%}
+ .rh-avatar-card{min-height:220px}
+ .rh-avatar-art{height:220px}
+ .rh-avatar-copy h3{font-size:17px}
+}
+@media(max-width:700px){
+ .rh-avatar-evolution{padding:25px 0 22px}
+ .rh-avatar-heading{margin-bottom:14px}
+ .rh-avatar-heading h2{font-size:clamp(25px,7vw,34px);line-height:1.03}
+ .rh-avatar-heading p{font-size:10px}
+ .rh-avatar-cards{grid-template-columns:1fr;gap:9px}
+ .rh-avatar-card,.rh-avatar-card:last-child{grid-column:auto;grid-template-columns:39% 61%;min-height:195px}
+ .rh-avatar-art{height:190px;background-size:760% auto}
+ .rh-avatar-copy{padding:12px 12px 12px 0}
+ .rh-avatar-copy h3{font-size:17px;margin:7px 0 8px}
+ .rh-avatar-copy>b{font-size:9px}
+ .rh-avatar-copy p{font-size:8px}
+ .rh-avatar-challenge{grid-template-columns:34px 1fr;gap:9px;padding:12px 13px;margin-top:10px}
+ .rh-challenge-target{width:29px;height:29px;font-size:21px}
+ .rh-avatar-challenge p{font-size:10px}
+}
