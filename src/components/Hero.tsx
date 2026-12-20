@@ -8,7 +8,7 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onExploreServices }) => {
   // Fotografía oficial de Patricia Loaiza (Medio cuerpo)
-  const OFFICIAL_PHOTO = './assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp';
+  const OFFICIAL_PHOTO = 'https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp';
 
   return (
     <section id="sobre-patricia" className="relative pt-6 pb-16 bg-[#F7F7F7] border-b border-neutral-200">
