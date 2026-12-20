@@ -8,15 +8,7 @@ interface FooterProps {
   onOpenLegal?: (docId: 'politica-datos' | 'aviso-privacidad' | 'autorizacion-datos') => void;
 }
 
-const links = [
-  { label: 'CREA VALOR', id: 'pilar-1', href: './pages/estrategia-de-negocio.html' },
-  { label: 'CREA AUTORIDAD', id: 'pilar-2', href: './pages/marca-personal.html' },
-  { label: 'CREA DEMANDA', id: 'pilar-3', href: './pages/sistema-de-contenidos.html' },
-  { label: 'CREA Y LANZA TU PRODUCTO DIGITAL', id: 'pilar-4', href: './pages/dia-de-negocios-digitales.html' },
-  { label: 'CREA Y MONETIZA CON GOHIGHLEVEL', id: 'pilar-5', href: './pages/ecosistema-digital.html' }
-];
-
-export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, onOpenLegal }) => {
+export const Footer: React.FC<FooterProps> = ({ setActiveView, onOpenLegal }) => {
   const scroll = (id: string) => {
     setActiveView('main');
     window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 70);
@@ -37,12 +29,15 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, on
           <button onClick={() => scroll('consultorio-faqs')}>Preguntas</button>
           <button onClick={() => setActiveView('for-ai')}>Agentes de IA</button>
         </nav>
-        <div className="rh-footer-social">
-          <a href="https://www.instagram.com/patricialoaiza/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
-          <a href="https://www.linkedin.com/in/patricialoaiza/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
-          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
-        </div>
+        <div className="rh-footer-contact"><span>ESTRATEGIA · EXPERIENCIA · IMPACTO</span><a href="mailto:{BRAND_INFO.contactEmail}">Escríbeme →</a></div>
       </div>
+        <div className="rh-footer-services">
+          <a href="./pages/estrategia-de-negocio.html">01 · CREA VALOR</a>
+          <a href="./pages/marca-personal.html">02 · CREA AUTORIDAD</a>
+          <a href="./pages/sistema-de-contenidos.html">03 · CREA DEMANDA</a>
+          <a href="./pages/dia-de-negocios-digitales.html">04 · CREA Y LANZA TU PRODUCTO DIGITAL</a>
+          <a href="./pages/ecosistema-digital.html">05 · CREA Y MONETIZA CON GOHIGHLEVEL</a>
+        </div>
       <div className="rh-footer-lower">
         <span>© {new Date().getFullYear()} Patricia Loaiza Consultora · Todos los derechos reservados.</span>
         <div>
