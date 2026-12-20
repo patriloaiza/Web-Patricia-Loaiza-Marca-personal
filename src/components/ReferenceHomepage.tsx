@@ -3,7 +3,6 @@ import {
   BRAND_INFO,
   SERVICES,
   PROCESS_5_STEPS,
-  DELIVERABLES_BY_PILAR,
   CLIENT_DELIVERY_INFRASTRUCTURE,
   INCLUDED_NOT_INCLUDED,
   HITOS_EVOLUCION,
@@ -36,34 +35,6 @@ const ART = {
   ghl: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/implementacion-gohighlevel-embudo-crm.webp'
 };
 
-const PILLAR_SHORT: Record<string, { promise: string; micro: string; output: string }> = {
-  'pilar-1': {
-    promise: 'Una oferta que representa tu valor.',
-    micro: 'Modelo · propuesta de valor · precios',
-    output: 'De servicios dispersos a ofertas productizadas con alcance, entregables y una ruta comercial.'
-  },
-  'pilar-2': {
-    promise: 'Una marca que hace visible tu autoridad.',
-    micro: 'Identidad · narrativa · posicionamiento',
-    output: 'De mensajes genéricos a una marca diferenciada que comunica por qué tu experiencia importa.'
-  },
-  'pilar-3': {
-    promise: 'Contenido que trabaja conectado con tu oferta.',
-    micro: 'Voz · sistema editorial · IA',
-    output: 'De publicaciones aisladas a un sistema de contenidos con dirección y producción asistida por IA.'
-  },
-  'pilar-4': {
-    promise: 'Tu conocimiento convertido en un producto de pago.',
-    micro: 'MVP · oferta · venta y entrega',
-    output: 'Una jornada intensiva de 8 horas para coproducir un producto digital mínimo viable y preparar su recorrido comercial.'
-  },
-  'pilar-5': {
-    promise: 'Un ecosistema comercial conectado.',
-    micro: 'Páginas · embudos · CRM · automatización',
-    output: 'Implementación prediseñada en GoHighLevel, adaptada a tu marca y oferta, con transferencia para operarlo.'
-  }
-};
-
 const PILLAR_ART: Record<string, string> = {
   'pilar-1': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp',
   'pilar-2': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-marca-de-autoridad.webp',
@@ -80,6 +51,29 @@ const PILLAR_ART_ALT: Record<string, string> = {
   'pilar-5': 'Cubo rojo de cristal y paneles conectados de web, embudo, contactos y canales: ecosistema GoHighLevel'
 };
 
+const PILLAR_CARD_COPY: Record<string, { title: string; description: string }> = {
+  'pilar-1': {
+    title: 'Estrategia de negocio para profesionales',
+    description: 'Ordena tu modelo, convierte tu experiencia en una oferta clara y decide qué hacer primero'
+  },
+  'pilar-2': {
+    title: 'Marca personal de autoridad',
+    description: 'Haz visible tu criterio, fortalece tu posicionamiento y explica con claridad por qué elegirte'
+  },
+  'pilar-3': {
+    title: 'Sistema de contenidos con IA',
+    description: 'Crea contenido con tu voz y una estrategia alineada con tus objetivos comerciales'
+  },
+  'pilar-4': {
+    title: 'Un producto digital listo para lanzar',
+    description: 'En una jornada intensiva de 8 horas, convierte tu conocimiento en un producto de pago y prepara su recorrido de venta y entrega'
+  },
+  'pilar-5': {
+    title: 'Un ecosistema digital conectado',
+    description: 'Conecta tu web, embudos, CRM y automatizaciones en GoHighLevel para gestionar prospectos y clientes desde un solo sistema'
+  }
+};
+
 const METHOD_STAGES = [
   { number: '00', title: 'Comprender', short: 'Contexto y antecedentes', image: ART.strategy },
   { number: '01', title: 'Diagnosticar', short: 'Brechas y prioridades', image: ART.diagnosis },
@@ -89,26 +83,13 @@ const METHOD_STAGES = [
 ];
 
 export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPilar }) => {
-  const [selectedPilarId, setSelectedPilarId] = useState('pilar-1');
   const [faqMode, setFaqMode] = useState<'service' | 'strategic'>('service');
   const [activeFaqIndex, setActiveFaqIndex] = useState<number>(0);
-
-  const selectedService = SERVICES.find((item) => item.id === selectedPilarId) || SERVICES[0];
-  const selectedDeliverables = DELIVERABLES_BY_PILAR.find((item) => item.pilarNumber === selectedService.number);
-  const selectedCopy = PILLAR_SHORT[selectedPilarId];
 
   const shortServiceFaqs = PEOPLE_ALSO_ASK_FAQS.slice(0, 5);
   const strategicQuestions = STRATEGIC_QUESTIONS.slice(0, 10);
 
   const journey = useMemo(() => [...HITOS_EVOLUCION].reverse(), []);
-
-  const choosePilar = (id: string) => {
-    setSelectedPilarId(id);
-    const el = document.getElementById('pilar-detail-preview');
-    if (el && window.innerWidth < 720) {
-      window.setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 30);
-    }
-  };
 
   return (
     <div className="reference-home">
@@ -173,59 +154,42 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
-      <section className="rh-pillars" id="cinco-pilares">
+      <section className="rh-pillars rh-services-showcase" id="cinco-pilares">
         <div className="rh-wrap">
-          <div className="rh-centered-heading">
-            <span className="rh-kicker">Cinco pilares · Un mismo propósito</span>
-            <h2>El ecosistema que impulsa <em>tu negocio digital.</em></h2>
+          <div className="rh-services-heading">
+            <span className="rh-services-kicker">Servicios de consultoría</span>
+            <h2>Cinco servicios para estructurar, posicionar y hacer crecer tu negocio</h2>
+            <p>Descubre con el prediagnóstico qué atender primero y qué servicio te conviene</p>
           </div>
-          <div className="rh-pillar-row" role="tablist" aria-label="Cinco pilares de consultoría">
-            {SERVICES.map((service, index) => {
-              const shortName = service.name;
-              const subtitle = service.id === 'pilar-1' ? 'Estrategia de negocio' :
-                service.id === 'pilar-2' ? 'Marca de autoridad' :
-                service.id === 'pilar-3' ? 'Sistema de contenidos con IA' :
-                service.id === 'pilar-4' ? 'Producto digital · jornada de 8 horas' : 'Ecosistema digital · GoHighLevel';
+          <div className="rh-services-grid">
+            {SERVICES.map((service) => {
+              const copy = PILLAR_CARD_COPY[service.id];
               return (
-                <button
-                  type="button"
-                  className={'rh-pillar' + (selectedPilarId === service.id ? ' is-active' : '')}
-                  key={service.id}
-                  onClick={() => choosePilar(service.id)}
-                  role="tab"
-                  aria-selected={selectedPilarId === service.id}
-                >
-                  <span className="rh-pillar-art"><img src={PILLAR_ART[service.id]} alt={PILLAR_ART_ALT[service.id]} loading="lazy" width="1672" height="941" /></span>
-                  <b>{shortName}</b>
-                  <small>{subtitle}</small>
-                  <span className="rh-pillar-index">{service.number} · {service.id === 'pilar-5' ? 'Implementación técnica' : 'Consultoría'}</span>
-                </button>
+                <article className="rh-service-card" key={service.id}>
+                  <div className="rh-service-image">
+                    <img
+                      src={PILLAR_ART[service.id]}
+                      alt={PILLAR_ART_ALT[service.id]}
+                      loading="lazy"
+                      width="1672"
+                      height="941"
+                    />
+                  </div>
+                  <div className="rh-service-content">
+                    <span className="rh-service-tag">{service.number} · {service.name}</span>
+                    <h3>{copy.title}</h3>
+                    <p>{copy.description}</p>
+                    <button type="button" onClick={() => onSelectPilar(service.id)}>
+                      Conocer el servicio <span aria-hidden="true">→</span>
+                    </button>
+                  </div>
+                </article>
               );
             })}
           </div>
-          <div className="rh-pillar-detail" id="pilar-detail-preview">
-            <div className="rh-detail-intro">
-              <span className="rh-detail-label">{selectedService.number} · {selectedService.name}</span>
-              <h3>{selectedCopy.promise}</h3>
-              <p>{selectedCopy.output}</p>
-            </div>
-            <div className="rh-detail-work">
-              <span className="rh-detail-label">Lo que trabajamos</span>
-              <p>{selectedCopy.micro}</p>
-              <details className="rh-inline-details">
-                <summary>Ver alcance y entregables <b>＋</b></summary>
-                <div className="rh-detail-columns">
-                  <div><h4>Entregables</h4><ul>{(selectedDeliverables?.deliverables || selectedService.deliverablesTangibles || []).map((item, index) => <li key={index}>{item}</li>)}</ul></div>
-                  <div><h4>Espacio y transferencia</h4><ul>{(selectedDeliverables?.notionWorkspace || []).map((item, index) => <li key={index}>{item}</li>)}{(selectedDeliverables?.aiPlatform || []).slice(0, 2).map((item, index) => <li key={'ai-' + index}>{item}</li>)}</ul></div>
-                </div>
-                {selectedDeliverables?.modalityNote && <p className="rh-modal-note">{selectedDeliverables.modalityNote}</p>}
-              </details>
-            </div>
-            <div className="rh-detail-cta">
-              <button type="button" className="rh-button" onClick={() => onSelectPilar(selectedService.id)}>Conocer este servicio <span>→</span></button>
-            </div>
+          <div className="rh-services-footnote">
+            En los servicios estratégicos trabajamos juntos: analizamos, decidimos y construimos los entregables; la ejecución acordada corresponde al cliente. La implementación técnica llave en mano se aborda en CREA Y MONETIZA CON GOHIGHLEVEL.
           </div>
-          <p className="rh-pillar-footnote">Los pilares 01–04 se desarrollan en modalidad colaborativa. El pilar 05 corresponde a implementación tecnológica sobre GoHighLevel.</p>
         </div>
       </section>
 
