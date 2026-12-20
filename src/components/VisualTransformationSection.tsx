@@ -2,11 +2,11 @@ import React from 'react';
 import { Lightbulb, Gem, Megaphone, PackageCheck, Workflow, ArrowRight, Compass, Target, Layers, Sparkles } from 'lucide-react';
 
 const steps = [
-  { n: '01', title: 'CREA VALOR', text: 'Ordena tu conocimiento en una oferta clara.', icon: Gem, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp' },
-  { n: '02', title: 'CREA AUTORIDAD', text: 'Haz visible tu experiencia y diferenciación.', icon: Target, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png' },
-  { n: '03', title: 'CREA DEMANDA', text: 'Convierte tus ideas en conversaciones relevantes.', icon: Megaphone, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png' },
-  { n: '04', title: 'CREA Y LANZA', text: 'Lleva tu conocimiento a un producto digital.', icon: PackageCheck, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png' },
-  { n: '05', title: 'CREA Y MONETIZA', text: 'Conecta páginas, CRM y automatizaciones.', icon: Workflow, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-ecosistema-digital-llave-en-mano.png' },
+  { n: '01', title: 'CREA VALOR', text: 'Ordena tu conocimiento en una oferta clara.', icon: Gem, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp' },
+  { n: '02', title: 'CREA AUTORIDAD', text: 'Haz visible tu experiencia y diferenciación.', icon: Target, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png' },
+  { n: '03', title: 'CREA DEMANDA', text: 'Convierte tus ideas en conversaciones relevantes.', icon: Megaphone, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png' },
+  { n: '04', title: 'CREA Y LANZA', text: 'Lleva tu conocimiento a un producto digital.', icon: PackageCheck, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png' },
+  { n: '05', title: 'CREA Y MONETIZA', text: 'Conecta páginas, CRM y automatizaciones.', icon: Workflow, image: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-ecosistema-digital-llave-en-mano.png' },
 ];
 
 export const VisualTransformationSection: React.FC = () => (
