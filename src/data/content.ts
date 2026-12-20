@@ -802,13 +802,13 @@ export const SERVICES: ServiceItem[] = [
       after: "Un producto digital mínimo viable de pago desarrollado y montado en una plataforma de entrega, con su oferta y recorrido básico de venta, compra y seguimiento preparados."
     },
     benefits: [
-      "Inmersión estratégica profunda 1 a 1 de 9:00 a. m. a 5:00 p. m. dedicada en exclusiva a tu negocio",
-      "Estrategia AI-First personalizada: adopción de IA con criterio empresarial real",
-      "Productización de tus servicios y diseño de activos digitales escalables",
-      "Claridad total en herramientas, flujos de captación y copilotos operativos",
-      "Plan de acción estructurado a 30, 60 y 90 días para ejecutar sin dudas ni distracciones"
+      "Transformas conocimiento propio en un producto digital mínimo viable con un alcance concreto",
+      "Aprovechas la IA para acelerar la producción sin delegar las decisiones estratégicas ni la revisión de calidad",
+      "Conviertes el producto en una oferta comprensible con beneficios, condiciones y precio inicial",
+      "Conectas página de venta, pago, entrega y seguimiento en un recorrido comercial básico",
+      "Sales con el flujo probado y una lista clara de los siguientes pasos para comercializarlo"
     ],
-    strategicImpact: "Condensas meses de dudas e improvisación en una sola jornada de alto impacto, saliendo con tus sistemas digitales trazados y una hoja de ruta con ejecución inmediata."
+    strategicImpact: "Concentras en una jornada intensiva la conceptualización, coproducción y preparación comercial de un producto digital de pago, sin tener que aprender y conectar por separado cada herramienta."
   },
   {
     id: "pilar-5",
