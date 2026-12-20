@@ -10,11 +10,11 @@ interface ExpertiseSectionProps {
 export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPilar }) => {
   // Portadas editoriales 3D compartidas con las páginas de cada servicio.
   const serviceArtwork: Record<string, { src: string; alt: string }> = {
-    'pilar-1': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp', alt: 'Reina roja de cristal y piezas transparentes sobre un tablero de ajedrez: estrategia y dirección de negocio.' },
-    'pilar-2': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png', alt: 'Estrella roja de cristal facetado sobre un pedestal transparente: autoridad y reconocimiento profesional.' },
-    'pilar-3': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png', alt: 'Paneles transparentes de cristal y un prisma rojo: estrategia y sistema de contenidos con inteligencia artificial.' },
-    'pilar-4': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png', alt: 'Brújula transparente con aguja roja y una ruta luminosa: creación y lanzamiento de un producto digital mínimo viable.' },
-    'pilar-5': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/ecosistema-digital-embudo-crm.png', alt: 'Embudo de ventas transparente conectado con las etapas de un CRM: captación y gestión de oportunidades.' }
+    'pilar-1': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp', alt: 'Reina roja de cristal y piezas transparentes sobre un tablero de ajedrez: estrategia y dirección de negocio.' },
+    'pilar-2': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png', alt: 'Estrella roja de cristal facetado sobre un pedestal transparente: autoridad y reconocimiento profesional.' },
+    'pilar-3': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png', alt: 'Paneles transparentes de cristal y un prisma rojo: estrategia y sistema de contenidos con inteligencia artificial.' },
+    'pilar-4': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png', alt: 'Brújula transparente con aguja roja y una ruta luminosa: creación y lanzamiento de un producto digital mínimo viable.' },
+    'pilar-5': { src: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-ecosistema-digital-llave-en-mano.png', alt: 'Embudo de ventas transparente conectado con las etapas de un CRM: captación y gestión de oportunidades.' }
   };
 
   return (
@@ -33,8 +33,8 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
           Cinco pilares de servicio para estructurar, posicionar y desarrollar tu negocio.
         </h2>
 
-        <p className="text-base text-neutral-300 max-w-3xl mb-14 leading-relaxed">
-          Los pilares 1 al 4 son consultoría estratégica en modalidad colaborativa <span className="text-white font-semibold">«Lo hacemos juntos»</span> (la ejecución de las acciones acordadas es del cliente). El pilar 5 es implementación tecnológica <span className="text-white font-semibold">«Lo hago por ti»</span> (ecosistema digital llave en mano prediseñado y adaptado sobre GoHighLevel).
+        <p className="text-base text-neutral-300 max-w-3xl mb-10 leading-relaxed">
+          De la estrategia a la implementación: elige qué necesita avanzar hoy.
         </p>
 
         {/* Pilares 1 al 4: Lo hacemos juntos */}
@@ -80,60 +80,16 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
                     {srv.subname}
                   </p>
 
-                  {/* 1. Para quién es */}
-                  <div className="pt-3 border-t border-neutral-800/80 mb-3">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-neutral-300 block mb-1.5 font-mono flex items-center gap-1">
-                      <Target className="w-3 h-3 text-[#E30613]" />
-                      <span>PARA QUIÉN ES:</span>
-                    </span>
-                    <ul className="space-y-1">
-                      {srv.idealFor.slice(0, 2).map((item, idx) => (
-                        <li key={idx} className="text-xs text-neutral-300 leading-snug flex items-start gap-1.5">
-                          <span className="w-1 h-1 bg-[#E30613] mt-1.5 shrink-0" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* 2. Qué trabajamos */}
-                  <div className="pt-3 border-t border-neutral-800/80 mb-3">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-neutral-300 block mb-1.5 font-mono flex items-center gap-1">
-                      <Layers className="w-3 h-3 text-[#E30613]" />
-                      <span>QUÉ TRABAJAMOS:</span>
-                    </span>
-                    <ul className="space-y-1">
-                      {srv.whatWeWork.slice(0, 2).map((item, idx) => (
-                        <li key={idx} className="text-xs text-neutral-300 leading-snug flex items-start gap-1.5">
-                          <span className="w-1 h-1 bg-white mt-1.5 shrink-0" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* 3. Qué te llevas (Entregables) */}
-                  <div className="pt-3 border-t border-neutral-800/80 mb-4">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-neutral-300 block mb-1.5 font-mono flex items-center gap-1">
-                      <Package className="w-3 h-3 text-[#E30613]" />
-                      <span>QUÉ TE LLEVAS (ENTREGABLES):</span>
-                    </span>
-                    <ul className="space-y-1">
-                      {srv.deliverablesTangibles.slice(0, 2).map((item, idx) => (
-                        <li key={idx} className="text-xs text-neutral-200 font-medium leading-snug flex items-start gap-1.5">
-                          <span className="w-1.5 h-1.5 bg-[#E30613] mt-1 shrink-0" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                  <p className="text-sm text-neutral-300 leading-relaxed mb-5">
+                    {srv.focus || srv.subname}
+                  </p>
                 </div>
 
                 <div>
                   {/* Modalidad Badge */}
                   <div className="mb-4">
                     <span className="text-[10px] font-semibold text-neutral-300 bg-neutral-800 px-2 py-1 border border-neutral-700 block text-center">
-                      Modalidad: Lo hacemos juntos (ejecución del cliente)
+                      CONSULTORÍA COLABORATIVA
                     </span>
                   </div>
 
