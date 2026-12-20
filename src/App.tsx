@@ -1,18 +1,8 @@
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { ActiveView } from './types/index.ts';
 import { Navbar } from './components/Navbar.tsx';
-import { Hero } from './components/Hero.tsx';
-import { VisualTransformationSection } from './components/VisualTransformationSection.tsx';
-import { TuExperienciaSection } from './components/TuExperienciaSection.tsx';
-import { Process5StepsSection } from './components/Process5StepsSection.tsx';
-import { ExpertiseSection } from './components/ExpertiseSection.tsx';
-import { EntregablesTangiblesSection } from './components/EntregablesTangiblesSection.tsx';
-import { MetodologiaFrameworksSection } from './components/MetodologiaFrameworksSection.tsx';
-import { IncludedNotIncludedSection } from './components/IncludedNotIncludedSection.tsx';
-import { SobrePatriciaSection } from './components/SobrePatriciaSection.tsx';
-import { StrategicFAQ } from './components/StrategicFAQ.tsx';
-import { ContinuarExplorandoSection } from './components/ContinuarExplorandoSection.tsx';
 import { Footer } from './components/Footer.tsx';
+import { ReferenceHomepage } from './components/ReferenceHomepage.tsx';
 import { CookieConsentBanner } from './components/CookieConsentBanner.tsx';
 import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton.tsx';
 
@@ -78,7 +68,7 @@ export default function App() {
     setActiveView('main');
     window.history.pushState(null, '', window.location.pathname);
     setTimeout(() => {
-      const el = document.getElementById('cuatro-servicios');
+      const el = document.getElementById('cinco-pilares');
       if (el) el.scrollIntoView({ behavior: 'smooth' });
     }, 50);
   };
@@ -146,36 +136,7 @@ export default function App() {
           </Suspense>
         ) : (
           <>
-            {/* 2. Hero Section: Promesa + Para Quién + CTA con microcopy de reducción de riesgo + Marco de foto */}
-            <Hero onExploreServices={scrollToServices} />
-            <VisualTransformationSection />
-
-            {/* 3. Problemas que resuelves (Puntos de partida con Resultado Deseado y Puente a Diagnóstico) */}
-            <TuExperienciaSection />
-
-            {/* 4. Cómo trabajas en 5 pasos: Entender → Diagnosticar → Priorizar → Orientar/Transformar → Evolucionar */}
-            <Process5StepsSection />
-
-            {/* 5. Cuatro Áreas de Consultoría Productizada + Pilar 5 (Enlace directo a páginas de pilar) */}
-            <ExpertiseSection onSelectPilar={handleOpenPilar} />
-
-            {/* 6. Catálogo de Entregables Tangibles (Notion Portal + Plataforma IA + resumen con enlace a pilar) */}
-            <EntregablesTangiblesSection onSelectPilar={handleOpenPilar} />
-
-            {/* 7. Metodologías Propias y Créditos Explícitos (CREA Y MONETIZA® vs BMS Framework de Vilma Núñez) */}
-            <MetodologiaFrameworksSection />
-
-            {/* 8. Claridad de Encaje: ¿Es para ti? Qué incluye / Qué NO incluye */}
-            <IncludedNotIncludedSection />
-
-            {/* 9. Sobre Patricia: Autoridad, Postura, 4 Principios de Consultoría y Trayectoria Institucional unificada */}
-            <SobrePatriciaSection />
-
-            {/* 10. Consultorio Estratégico (10 Preguntas y Respuestas) + FAQs de Contratación (People Also Ask) */}
-            <StrategicFAQ />
-
-            {/* 11. Recursos y Continuar Explorando */}
-            <ContinuarExplorandoSection setActiveView={setActiveView} />
+            <ReferenceHomepage onSelectPilar={handleOpenPilar} />
           </>
         )}
       </main>
