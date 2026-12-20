@@ -154,14 +154,34 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
-      <section className="rh-pain-strip" id="problemas">
-        <div className="rh-wrap rh-pain-grid">
-          {PAIN_COPY.map((item, index) => (
-            <article className="rh-pain-item" key={item.title}>
-              <img src={item.art} alt={item.alt} loading="lazy" />
-              <div><b>{item.title}</b><p>{item.line}</p></div>
+      <section className="rh-avatar-evolution" id="problemas">
+        <div className="rh-wrap">
+          <figure className="rh-avatar-infographic">
+            <img
+              src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/a_clean_modern_infographic_landing_page_section_i.png"
+              alt="Tres perfiles de profesionales con trayectoria: Experto Invisible, que necesita hacer visible el valor de su oferta; Profesional Saturado, que necesita organizar su experiencia y dejar de depender de cada tarea; y Visionario del Legado, que busca un negocio sostenible y con autonomía. Tres puntos de partida para una misma transformación."
+              loading="lazy"
+              width="1954"
+              height="805"
+            />
+          </figure>
+          <div className="rh-avatar-mobile-copy" aria-label="Los tres perfiles de cliente">
+            <article>
+              <span>NIVEL 01</span>
+              <h3>Experto Invisible</h3>
+              <p>Sabes mucho, pero tu oferta no refleja todo tu valor. Necesitas claridad y diferenciación.</p>
             </article>
-          ))}
+            <article>
+              <span>NIVEL 02</span>
+              <h3>Profesional Saturado</h3>
+              <p>Tienes trayectoria, pero todo depende de ti. Necesitas estructura, procesos y foco.</p>
+            </article>
+            <article>
+              <span>NIVEL 03</span>
+              <h3>Visionario del Legado</h3>
+              <p>Quieres construir un negocio sostenible, con sistemas y autonomía para crecer.</p>
+            </article>
+          </div>
         </div>
       </section>
 
