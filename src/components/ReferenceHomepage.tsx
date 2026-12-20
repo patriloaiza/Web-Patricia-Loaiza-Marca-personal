@@ -281,7 +281,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                 <article className="rh-method-process-card" key={step.step}>
                   <div className="rh-phase-art"><PhaseCrystalIcon index={index} /></div>
                   <div className="rh-method-process-top">
-                    <span>FASE {step.step}</span>
+                    <span className="rh-phase-number">FASE {step.step}</span>
                     <b>{METHOD_STAGES[index].title}</b>
                   </div>
                   <p>{METHOD_STAGES[index].short}</p>
