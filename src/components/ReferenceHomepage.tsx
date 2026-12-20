@@ -247,23 +247,39 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
-      <section className="rh-value-band" id="que-te-llevas">
-        <div className="rh-wrap rh-value-grid">
-          <div className="rh-value-art"><img src={ART.strategy} alt="Portátil de cristal con gráfico ascendente: negocio estructurado y crecimiento" loading="lazy" /></div>
-          <div className="rh-value-list">
-            <ul>
-              <li>Oferta clara y diferenciada</li>
-              <li>Activos digitales y sistemas con IA</li>
-              <li>Procesos que puedes dirigir</li>
-              <li>Autonomía real para continuar</li>
-            </ul>
+      <section className="rh-value-band rh-transformation" id="que-te-llevas">
+        <div className="rh-wrap">
+          <div className="rh-transformation-heading">
+            <span className="rh-kicker">Lo que cambia después del proceso</span>
+            <h2>De tener experiencia a dirigir un <em>negocio con estructura.</em></h2>
+            <p>No te llevas más tareas sueltas. Te llevas decisiones claras, activos conectados y una ruta para avanzar.</p>
           </div>
-          <div className="rh-collab-art"><img src={ART.handshake} alt="Conversación comercial clara y colaboración con el cliente" loading="lazy" /></div>
-          <div className="rh-collab-copy">
-            <span className="rh-kicker">Pilares 01–04</span>
-            <h3>Lo hacemos juntos</h3>
-            <p>Consultoría estratégica. Construimos contigo la dirección y los activos; tú lideras la ejecución acordada.</p>
-            <a href="#fases">Cómo trabajamos →</a>
+          <div className="rh-transformation-grid">
+            <article className="rh-transformation-outcome">
+              <div className="rh-transformation-art">
+                <img src={ART.strategy} alt="Estructura digital representada por un portátil de cristal y un gráfico ascendente" loading="lazy" />
+              </div>
+              <div className="rh-transformation-copy">
+                <span className="rh-transformation-label">EL RESULTADO</span>
+                <h3>Una base que puedes dirigir</h3>
+                <ul>
+                  <li><b>Oferta definida</b><span>Sabes qué vendes, a quién y cómo explicarlo.</span></li>
+                  <li><b>Activos con propósito</b><span>Contenido y recursos alineados con tu estrategia.</span></li>
+                  <li><b>Procesos claros</b><span>Una ruta documentada para decidir y avanzar.</span></li>
+                </ul>
+              </div>
+            </article>
+            <article className="rh-transformation-collaboration">
+              <div className="rh-transformation-collab-art">
+                <img src={ART.handshake} alt="Símbolo visual de colaboración y trabajo conjunto" loading="lazy" />
+              </div>
+              <div className="rh-transformation-collab-copy">
+                <span className="rh-transformation-label">PILARES 01–04 · CONSULTORÍA</span>
+                <h3>Lo hacemos juntos.</h3>
+                <p>Yo aporto análisis, dirección estratégica y desarrollo de los entregables acordados. Tú lideras la implementación y las decisiones de tu negocio con una ruta clara.</p>
+                <a href="#fases">Conoce cómo trabajamos <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
