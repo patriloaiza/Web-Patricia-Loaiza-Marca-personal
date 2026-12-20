@@ -7,10 +7,10 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
   {
     id: "pilar-1",
     number: "01",
-    commercialName: "Estrategia de Negocio",
-    subname: "Oferta, precio y ruta de ventas estructurada para tu negocio",
-    referenceService: "Estrategia de Negocio",
-    shortNavName: "Estrategia de Negocio",
+    commercialName: "CREA VALOR",
+    subname: "Estrategia de negocio, propuesta de valor y productización de servicios.",
+    referenceService: "CREA VALOR · Estrategia de negocio para expertos",
+    shortNavName: "CREA VALOR",
     tagline: "Oferta, precio y ruta de ventas estructurada para tu negocio.",
     targetProfile: "Profesional Saturado: consultor, terapeuta, psicólogo o experto con años de experiencia y clientes activos, pero cuyo modelo depende por completo de su esfuerzo individual y venta de horas.",
     duration: "45 días estimados",
@@ -160,10 +160,10 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
   {
     id: "pilar-2",
     number: "02",
-    commercialName: "Marca de Autoridad",
-    subname: "Posicionamiento, mensaje y conexión con la monetización de alto valor",
-    referenceService: "Marca de Autoridad",
-    shortNavName: "Marca de Autoridad",
+    commercialName: "CREA AUTORIDAD",
+    subname: "Marca personal, posicionamiento y diferenciación profesional.",
+    referenceService: "CREA AUTORIDAD · Marca personal y posicionamiento",
+    shortNavName: "CREA AUTORIDAD",
     tagline: "Posicionamiento, mensaje y conexión con la monetización de alto valor.",
     targetProfile: "Experto Invisible: terapeutas, psicólogos, consultores y profesionales consolidados con más de 10 a 20 años de experiencia que son excelentes en lo que hacen, pero cuya reputación no se proyecta con claridad en canales digitales y cobran por debajo de su valor.",
     duration: "45 días estimados",
@@ -317,10 +317,10 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
   {
     id: "pilar-3",
     number: "03",
-    commercialName: "Sistema de Contenidos con IA",
-    subname: "Voz, estrategia y producción de contenidos asistida por IA con retorno comercial",
-    referenceService: "Sistema de Contenidos con IA",
-    shortNavName: "Sistema de Contenidos con IA",
+    commercialName: "CREA DEMANDA",
+    subname: "Sistema de contenidos estratégicos para atraer oportunidades comerciales.",
+    referenceService: "CREA DEMANDA · Estrategia de contenidos para expertos",
+    shortNavName: "CREA DEMANDA",
     tagline: "Voz, estrategia y producción de contenidos asistida por IA con retorno comercial.",
     targetProfile: "Experto sin tiempo: profesional con conocimiento valioso que publica de forma aislada, siente bloqueo frente a la hoja en blanco o pierde horas redactando sin ver retorno comercial en clientes.",
     duration: "45 días estimados (ciclo inicial de 8 semanas de producción)",
@@ -512,22 +512,22 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
   {
     id: "pilar-4",
     number: "04",
-    commercialName: "Día de Negocios Digitales",
-    subname: "Jornada intensiva 1 a 1 de estructuración, activos de IA y plan 30-60-90",
-    referenceService: "Día de Negocios Digitales",
-    shortNavName: "Día de Negocios Digitales",
-    tagline: "Un día para redefinir el negocio con inteligencia artificial. Jornada intensiva de 10:00 a. m. a 5:00 p. m.",
-    targetProfile: "Profesional o experto interesado en la creación, aceleración o evolución de productos y negocios digitales con IA sin perder semanas ni meses en ensayo y error.",
-    duration: "1 jornada intensiva de 7 horas (10:00 a. m. a 5:00 p. m. Online o Presencial) + Diagnóstico previo + Plan 30-60-90",
+    commercialName: "CREA Y LANZA TU PRODUCTO DIGITAL",
+    subname: "Coproducción de un producto digital mínimo viable de pago y su sistema comercial.",
+    referenceService: "CREA Y LANZA TU PRODUCTO DIGITAL",
+    shortNavName: "CREA Y LANZA TU PRODUCTO",
+    tagline: "Convierte tu conocimiento en un producto digital mínimo viable de pago, con su oferta, venta, entrega y seguimiento comercial preparados en una jornada intensiva.",
+    targetProfile: "Profesional o experto que desea convertir su conocimiento en un producto digital de pago y necesita coproducirlo y preparar su sistema comercial en una jornada intensiva.",
+    duration: "1 jornada intensiva de 8 horas totales, incluyendo pausas, con preparación previa obligatoria y alcance delimitado.",
     modality: "Modalidad colaborativa intensiva «Lo hacemos juntos»",
     modalityBadge: "LO HACEMOS JUNTOS",
-    modalityNote: "Jornada intensiva 1 a 1 de 10:00 a. m. a 5:00 p. m. con trabajo estratégico mano a mano; el cliente ejecuta el plan posterior con sus recursos.",
-    methodologyNote: "Metodología AI-First y Plan de Acción táctico 30-60-90 días.",
-    objective: "Analizar y orientar la evolución de un negocio hacia un modelo digital más estructurado, identificando oportunidades de monetización, productización, marketing, ventas e integración de inteligencia artificial en una jornada de alto rendimiento.",
-    needSolved: "El profesional tiene una idea de producto digital, una oferta que desea escalar o un negocio que necesita evolucionar, pero requiere claridad sobre el modelo, las oportunidades comerciales, la aplicación real de IA y las decisiones prioritarias.",
+    modalityNote: "Jornada de coproducción 1 a 1. Patricia guía y trabaja junto al cliente para desarrollar un producto digital mínimo viable de pago y preparar su recorrido comercial. Requiere briefing, materiales y accesos previos; el alcance se limita a un producto, una oferta y una plataforma de entrega.",
+    methodologyNote: "Coproducción asistida por IA, con decisiones estratégicas humanas y alcance previamente delimitado.",
+    objective: "Transformar el conocimiento del cliente en un producto digital mínimo viable de pago y preparar los componentes esenciales para presentarlo, venderlo, entregarlo y dar seguimiento comercial desde un recorrido digital integrado.",
+    needSolved: "El profesional tiene conocimiento valioso o una metodología propia, pero todavía no cuenta con un producto digital de pago claramente definido, desarrollado y conectado con un sistema básico de comercialización y entrega.",
     transformation: {
-      before: "Ideas digitales dispersas, parálisis por exceso de herramientas, dudas sobre cómo aplicar IA y semanas postergando la digitalización de tu negocio.",
-      after: "Una jornada intensiva donde sales con tu modelo digital definido, arquitectura técnica clara, copilotos de IA configurados y un plan de acción de 30-60-90 días listo para ejecutar."
+      before: "Conocimiento valioso todavía disperso, una idea de producto sin concretar y dudas sobre cómo empaquetarlo, venderlo y entregarlo digitalmente.",
+      after: "Un producto digital mínimo viable de pago desarrollado y montado en una plataforma de entrega, con su oferta y recorrido básico de venta, compra y seguimiento preparados.",
     },
     keyComponents: [
       "Frente 01: Estrategia AI-First (IA como ventaja competitiva real)",
@@ -539,121 +539,58 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
     ],
     phases: [
       {
-        number: "00",
-        name: "Toma de radiografía previa y análisis del modelo",
-        subtitle: "Radiografía estratégica y análisis previo antes de la jornada",
-        exercisesCount: "1 ejercicio",
-        realDeliverable: "Briefing estratégico previo a la jornada (Radiografía completa del negocio).",
-        summary: "Antes de la jornada se realiza la toma de radiografía y el análisis previo del negocio para que Patricia llegue con el diagnóstico preliminar listo y se aprovechen al máximo las 7 horas en decisiones y construcción.",
-        bullets: [
-          "Toma de radiografía previa sobre modelo de negocio, márgenes, procesos y oferta actual",
-          "Análisis preliminar de cuellos de botella e insumo base para las decisiones estratégicas del día intensivo"
-        ]
-      },
-      {
         number: "01",
-        name: "Auditoría del modelo de negocio",
-        subtitle: "Diagnóstico previo de negocio y growth marketing",
-        exercisesCount: "10 ejercicios",
-        realDeliverable: "Auditoría del modelo de negocio + Portafolio y pricing ordenados.",
-        summary: "Se lee dónde está el negocio hoy, cuál es el cuello de botella real y dónde está la oportunidad mayor. Se construyen los avatares, se ordena el portafolio y se definen precios.",
-        bullets: [
-          "Análisis del cuello de botella comercial actual",
-          "Construcción y validación de avatares de cliente de alto valor",
-          "Reordenamiento del portafolio y corrección de política de precios"
-        ]
+        name: "Conceptualización del producto",
+        subtitle: "Definir qué se va a vender y a quién",
+        exercisesCount: "Trabajo previo + bloque de jornada",
+        realDeliverable: "Ficha estratégica del producto y definición de su alcance mínimo viable.",
+        summary: "Se concreta el público, el problema específico, el resultado que ofrece el producto, su formato y los límites de la primera versión.",
+        bullets: ["Definición del comprador y problema prioritario", "Promesa y transformación concreta", "Selección del formato y alcance del MVP", "Criterios de precio inicial y viabilidad"]
       },
       {
         number: "02",
-        name: "Estrategia AI-First",
-        subtitle: "Frente 01: Integrar la IA como ventaja competitiva",
-        exercisesCount: "3 ejercicios",
-        realDeliverable: "Estrategia AI-First Priorizada.",
-        summary: "Se define el enfoque AI-First del negocio: dónde se aplica la IA, con qué criterio y con qué prioridad. No es una capa cosmética, sino una ventaja competitiva real.",
-        bullets: [
-          "Mapa de procesos del negocio: qué automatizar, qué asistir y qué dejar 100% humano",
-          "Matriz de impacto vs. esfuerzo en la adopción de herramientas de IA",
-          "Priorización de la arquitectura técnica digital"
-        ]
+        name: "Coproducción del producto con IA",
+        subtitle: "Desarrollar y revisar el contenido esencial",
+        exercisesCount: "Bloque de jornada",
+        realDeliverable: "Producto digital mínimo viable de pago desarrollado.",
+        summary: "Patricia y el cliente trabajan con IA y materiales de base para estructurar, producir y revisar la primera versión comercializable del producto.",
+        bullets: ["Arquitectura y secuencia del contenido", "Producción asistida por IA con prompts y plantillas", "Revisión de coherencia, utilidad y calidad", "Preparación de archivos y recursos de entrega"]
       },
       {
         number: "03",
-        name: "Estrategia de marketing y ventas con IA",
-        subtitle: "Frente 02: Adquisición con tracción medible",
-        exercisesCount: "9 ejercicios",
-        realDeliverable: "Growth Marketing Plan + Business Marketing Plan aterrizado + Campaña diseñada.",
-        summary: "Se diseña el plan de adquisición con benchmark real de industria (ROAS de 3 a 5 escalando). Se aterriza el Business Marketing Plan con campañas claras.",
-        bullets: [
-          "Diseño del funnel de adquisición de prospectos asistido por IA",
-          "Estructuración de la campaña de captación con mensajes y ángulos",
-          "Métricas clave y benchmark de conversión para seguimiento"
-        ]
+        name: "Diseño de la oferta comercial",
+        subtitle: "Convertir el producto en una propuesta comprensible",
+        exercisesCount: "Bloque de jornada",
+        realDeliverable: "Ficha de oferta y mensajes comerciales principales.",
+        summary: "Se define cómo se presenta el producto, qué incluye, para quién es, cuál es su precio inicial y qué argumentos ayudan a tomar la decisión de compra.",
+        bullets: ["Nombre y presentación de la oferta", "Beneficios, contenido y condiciones", "Precio y estructura de la oferta", "Mensajes y argumentos comerciales"]
       },
       {
         number: "04",
-        name: "Ventas & Comercial",
-        subtitle: "Frente 03: Recorrido comercial y maximización del ticket",
-        exercisesCount: "7 ejercicios",
-        realDeliverable: "Estructura comercial y recorrido del cliente definidos.",
-        summary: "Con el portafolio y pricing definidos, aquí se diseña el recorrido comercial completo: desde el lead magnet hasta la maximización del ticket medio.",
-        bullets: [
-          "Mapa paso a paso del viaje del cliente (customer journey)",
-          "Estrategia de ascensión de clientes desde ofertas iniciales a High Ticket",
-          "Guión consultivo para calificación y cierre de prospectos"
-        ]
+        name: "Montaje del recorrido de venta y entrega",
+        subtitle: "Preparar el entorno digital del producto",
+        exercisesCount: "Bloque de jornada",
+        realDeliverable: "Página de venta, checkout, confirmación y producto montado en la plataforma acordada, según accesos y compatibilidad.",
+        summary: "Se configura el recorrido esencial para presentar la oferta, recibir el pago y facilitar el acceso al producto en una plataforma de entrega seleccionada.",
+        bullets: ["Página de venta y llamada a la acción", "Checkout y página de confirmación", "Montaje del producto en una plataforma acordada", "Configuración básica de acceso y entrega"]
       },
       {
         number: "05",
-        name: "Visión y Liderazgo",
-        subtitle: "Frente 06: Alinear visión, prioridades y liderazgo del fundador",
-        exercisesCount: "3 ejercicios",
-        realDeliverable: "Visión a 10 años + Tablero de KPIs y North Star Metric.",
-        summary: "Se alinea la visión a 10 años con las decisiones del día a día. El negocio y su líder quedan apuntando al mismo lugar con indicadores claros.",
-        bullets: [
-          "Definición de la North Star Metric del negocio",
-          "Tablero de control de KPIs prioritarios para evitar la dispersión",
-          "Plan de gobierno del tiempo del fundador para proteger su foco"
-        ]
+        name: "CRM y seguimiento comercial",
+        subtitle: "Organizar contactos y comunicaciones esenciales",
+        exercisesCount: "Bloque de jornada",
+        realDeliverable: "Seguimiento comercial básico y registro de contactos/compradores configurado en la herramienta acordada.",
+        summary: "Se prepara el seguimiento esencial asociado al producto, delimitado al recorrido comercial definido para esta jornada y a las herramientas disponibles.",
+        bullets: ["Registro de prospectos y compradores", "Etapas básicas de seguimiento", "Comunicación de confirmación y entrega", "Automatización básica de seguimiento cuando la plataforma lo permita"]
       },
       {
         number: "06",
-        name: "Productización y los 3 Agentes de IA",
-        subtitle: "Frentes 04 y 05: Productizar la entrega y automatizarla con IA",
-        exercisesCount: "3 ejercicios",
-        realDeliverable: "Servicio Productizado Completo + Los 3 Agentes de IA metodológicos operativos.",
-        summary: "Primero se diseña el servicio productizado completo: nombre, promesa, oferta, objeciones, pricing y pitch. Después se configuran los 3 agentes de IA metodológicos para operar o delegar con autonomía.",
-        bullets: [
-          "Ficha maestra del servicio productizado con alcance y precio",
-          "Agente de IA 1: Calificador de prospectos y diagnóstico inicial",
-          "Agente de IA 2: Generador de borradores y propuestas comerciales",
-          "Agente de IA 3: Asistente de soporte y entrega de contenidos al cliente"
-        ]
-      },
-      {
-        number: "07",
-        name: "Plan 30-60-90",
-        subtitle: "Después de la jornada: cristalizar todo en la guía de crecimiento",
-        exercisesCount: "2 ejercicios",
-        realDeliverable: "Plan de Acción 30-60-90 + Documento Master del Negocio.",
-        summary: "El entregable principal, construido al final porque necesita todo lo anterior: hallazgos, plan de marketing, estrategia de contenidos, plan de ventas y cronograma.",
-        bullets: [
-          "Mes 1 (Días 1–30): Ajuste de oferta, validación y lanzamiento de campaña",
-          "Mes 2 (Días 31–60): Optimización de captación y primeros clientes productizados",
-          "Mes 3 (Días 61–90): Consolidación de sistemas, métricas y delegación con IA"
-        ]
-      },
-      {
-        number: "08",
-        name: "Cierre y Offboarding",
-        subtitle: "Entrega formal, ecosistema, prueba de resultado y acompañamiento",
-        exercisesCount: "3 ejercicios",
-        realDeliverable: "Plan de Offboarding + Grabación íntegra de 7 horas + Repositorio en Notion con entregables.",
-        summary: "Cierre profesional: se entrega el documento maestro, la grabación completa de 7 horas, los 3 agentes de IA configurados y la prueba de resultado.",
-        bullets: [
-          "Grabación en video de alta definición de las 7 horas de la jornada",
-          "Espacio de trabajo en Notion con todos los tableros y documentos aprobados",
-          "Prueba de resultado y protocolos para resolver dudas post-jornada"
-        ]
+        name: "Prueba y entrega",
+        subtitle: "Verificar el recorrido de principio a fin",
+        exercisesCount: "Cierre de jornada",
+        realDeliverable: "Recorrido probado y checklist de salida al mercado.",
+        summary: "Se revisa el flujo desde la página de venta hasta el pago, acceso y comunicación posterior. Se documentan pendientes que dependan de terceros o de accesos externos.",
+        bullets: ["Prueba del recorrido de compra", "Verificación de acceso y entrega", "Registro de ajustes pendientes y dependencias", "Checklist para comenzar la comercialización"]
       }
     ],
     deliverablesTangibles: [
@@ -712,11 +649,11 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
   {
     id: "pilar-5",
     number: "05",
-    commercialName: "Ecosistema Digital Llave en Mano",
-    subname: "Presencia digital, captación y gestión comercial en un solo sistema",
-    referenceService: "Ecosistema Digital Llave en Mano",
-    shortNavName: "Ecosistema Digital",
-    tagline: "Página web de marca personal, embudo de venta, CRM y automatizaciones sincronizadas en GoHighLevel.",
+    commercialName: "CREA Y MONETIZA CON GOHIGHLEVEL",
+    subname: "Implementación llave en mano de tu ecosistema digital en GoHighLevel.",
+    referenceService: "CREA Y MONETIZA CON GOHIGHLEVEL · Implementación de GoHighLevel",
+    shortNavName: "CREA Y MONETIZA CON GOHIGHLEVEL",
+    tagline: "Implementamos tu ecosistema digital en GoHighLevel: páginas, embudos, CRM, automatizaciones y comunicaciones integradas.",
     targetProfile: "Profesional o negocio que necesita un ecosistema de ventas configurado y listo para operar sin asumir la curva técnica ni el desgaste de conectar herramientas dispersas.",
     duration: "3 semanas estimadas a partir de la recepción formal de insumos",
     modality: "Modalidad de implementación técnica «Lo hago por ti»",
