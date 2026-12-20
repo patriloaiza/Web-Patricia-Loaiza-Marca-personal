@@ -13,7 +13,7 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
     'pilar-1': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp', alt: 'Reina roja de cristal y piezas transparentes sobre un tablero de ajedrez: estrategia y dirección de negocio.' },
     'pilar-2': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-marca-de-autoridad.png', alt: 'Estrella roja de cristal facetado sobre un pedestal transparente: autoridad y reconocimiento profesional.' },
     'pilar-3': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png', alt: 'Paneles transparentes de cristal y un prisma rojo: estrategia y sistema de contenidos con inteligencia artificial.' },
-    'pilar-4': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png', alt: 'Brújula transparente con aguja roja y una ruta luminosa: dirección y planificación del negocio digital.' },
+    'pilar-4': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png', alt: 'Brújula transparente con aguja roja y una ruta luminosa: creación y lanzamiento de un producto digital mínimo viable.' },
     'pilar-5': { src: 'https://blog.soypatricialoaiza.com/wp-content/uploads/2026/12/ecosistema-digital-embudo-crm.png', alt: 'Embudo de ventas transparente conectado con las etapas de un CRM: captación y gestión de oportunidades.' }
   };
 
