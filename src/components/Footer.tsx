@@ -170,7 +170,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, on
                   href="./pages/estrategia-de-negocio.html"
                   className="hover:text-white transition-colors text-left block"
                 >
-                  Pilar 1: Estrategia de Negocio
+                  Pilar 1: CREA VALOR
                 </a>
               </li>
               <li>
@@ -178,7 +178,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, on
                   href="./pages/marca-personal.html"
                   className="hover:text-white transition-colors text-left block"
                 >
-                  Pilar 2: Marca de Autoridad
+                  Pilar 2: CREA AUTORIDAD
                 </a>
               </li>
               <li>
@@ -186,7 +186,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, on
                   href="./pages/sistema-de-contenidos.html"
                   className="hover:text-white transition-colors text-left block"
                 >
-                  Pilar 3: Sistema de Contenidos con IA
+                  Pilar 3: CREA DEMANDA
                 </a>
               </li>
               <li>
@@ -194,7 +194,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, on
                   href="./pages/dia-de-negocios-digitales.html"
                   className="hover:text-white transition-colors text-left block"
                 >
-                  Pilar 4: Día de Negocios Digitales
+                  Pilar 4: CREA Y LANZA TU PRODUCTO DIGITAL
                 </a>
               </li>
               <li>
@@ -202,7 +202,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView, onSelectPilar, on
                   href="./pages/ecosistema-digital.html"
                   className="hover:text-white transition-colors text-left block text-red-400"
                 >
-                  Pilar 5: Ecosistema Digital Llave en Mano
+                  Pilar 5: CREA Y MONETIZA CON GOHIGHLEVEL
                 </a>
               </li>
             </ul>
