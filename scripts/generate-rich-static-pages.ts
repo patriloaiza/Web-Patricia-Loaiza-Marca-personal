@@ -1116,7 +1116,7 @@ const sobrePatriciaHtml = `<!doctype html>
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
-  <meta name="twitter:description" content="Más de 30 años de experiencia acumulada conectando rigor corporativo, dirección de proyectos territoriales y consultoría de negocios." />
+  <meta name="twitter:description" content="Trayectoria en gestión corporativa, cooperación internacional y desarrollo territorial; más de 9 años de consultoría independiente en marketing y negocios." />
   <meta name="twitter:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
   <style>${COMMON_CSS}</style>
 </head>
