@@ -65,11 +65,19 @@ const PILLAR_SHORT: Record<string, { promise: string; micro: string; output: str
 };
 
 const PILLAR_ART: Record<string, string> = {
-  'pilar-1': ART.strategy,
-  'pilar-2': ART.authority,
-  'pilar-3': ART.demand,
-  'pilar-4': ART.product,
-  'pilar-5': ART.system
+  'pilar-1': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp',
+  'pilar-2': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-marca-de-autoridad.webp',
+  'pilar-3': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-sistema-de-contenidos-ia.png',
+  'pilar-4': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png',
+  'pilar-5': 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-ecosistema-digital-llave-en-mano.png'
+};
+
+const PILLAR_ART_ALT: Record<string, string> = {
+  'pilar-1': 'Reina roja de cristal y piezas transparentes sobre un tablero: estrategia y dirección de negocio',
+  'pilar-2': 'Estrella roja de cristal sobre tablero oscuro: autoridad y diferenciación profesional',
+  'pilar-3': 'Paneles transparentes con símbolos de ideas, objetivos, video y calendario: sistema de contenidos con IA',
+  'pilar-4': 'Brújula roja de cristal sobre una ruta luminosa: dirección para crear y lanzar un producto digital',
+  'pilar-5': 'Cubo rojo de cristal y paneles conectados de web, embudo, contactos y canales: ecosistema GoHighLevel'
 };
 
 const METHOD_STAGES = [
@@ -173,11 +181,11 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
           </div>
           <div className="rh-pillar-row" role="tablist" aria-label="Cinco pilares de consultoría">
             {SERVICES.map((service, index) => {
-              const shortName = service.id === 'pilar-4' ? 'CREA Y LANZA' : service.id === 'pilar-5' ? 'CREA Y MONETIZA' : service.name;
+              const shortName = service.name;
               const subtitle = service.id === 'pilar-1' ? 'Estrategia de negocio' :
                 service.id === 'pilar-2' ? 'Marca de autoridad' :
-                service.id === 'pilar-3' ? 'Sistema de contenidos' :
-                service.id === 'pilar-4' ? 'Producto digital · 8 horas' : 'Ecosistema GoHighLevel';
+                service.id === 'pilar-3' ? 'Sistema de contenidos con IA' :
+                service.id === 'pilar-4' ? 'Producto digital · jornada de 8 horas' : 'Ecosistema digital · GoHighLevel';
               return (
                 <button
                   type="button"
@@ -187,7 +195,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                   role="tab"
                   aria-selected={selectedPilarId === service.id}
                 >
-                  <span className="rh-pillar-art"><img src={PILLAR_ART[service.id]} alt="" loading="lazy" /></span>
+                  <span className="rh-pillar-art"><img src={PILLAR_ART[service.id]} alt={PILLAR_ART_ALT[service.id]} loading="lazy" width="1672" height="941" /></span>
                   <b>{shortName}</b>
                   <small>{subtitle}</small>
                   <span className="rh-pillar-index">{service.number} · {service.id === 'pilar-5' ? 'Implementación técnica' : 'Consultoría'}</span>
