@@ -28,6 +28,7 @@ const ART = {
   system: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/Pilar-5-Ecosistema-Digital-Llave-en-Mano-set-8.jpg',
   diagnosis: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-prediagnostico-consultoria-sin-logo.png',
   method: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-metodologia-crea-y-monetiza.webp',
+  methodInfographic: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/infografia-metodologia-crea-y-monetiza-cinco-pilares.webp',
   compass: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png',
   handshake: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/01-portada-como-vender-sin-presionar-al-cliente-v2.png',
   contentSystem: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/sistema-de-contenidos-con-ia-estrategia-editorial.webp',
@@ -75,11 +76,11 @@ const PILLAR_CARD_COPY: Record<string, { title: string; description: string }> =
 };
 
 const METHOD_STAGES = [
-  { number: '00', title: 'Comprender', short: 'Contexto y antecedentes', image: ART.strategy },
-  { number: '01', title: 'Diagnosticar', short: 'Brechas y prioridades', image: ART.diagnosis },
-  { number: '02', title: 'Decidir', short: 'Estrategia y oferta', image: ART.diagnosis },
-  { number: '03', title: 'Construir', short: 'Activos y sistemas con IA', image: ART.contentSystem },
-  { number: '04', title: 'Transferir', short: 'Autonomía para continuar', image: ART.system }
+  { number: '00', title: 'Onboarding', short: 'Contexto, expectativas y acuerdos', image: ART.handshake },
+  { number: '01', title: 'Diagnóstico inicial', short: 'Brechas, prioridades y oportunidades', image: ART.diagnosis },
+  { number: '02', title: 'Estrategia y consultoría', short: 'Investigación y decisiones de negocio', image: ART.chess },
+  { number: '03', title: 'Activos de IA', short: 'Herramientas y recursos con criterio', image: ART.contentSystem },
+  { number: '04', title: 'Offboarding', short: 'Transferencia y autonomía para continuar', image: ART.system }
 ];
 
 export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPilar }) => {
@@ -193,24 +194,57 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         </div>
       </section>
 
-      <section className="rh-method-band" id="metodologia-frameworks">
-        <div className="rh-wrap rh-method-grid">
-          <div className="rh-method-brand">
-            <span>Metodología propia</span>
-            <strong>CREA Y<br /><em>MONETIZA®</em></strong>
-            <small>Un proceso con dirección para convertir experiencia en estructura.</small>
+      <section className="rh-method-visual" id="metodologia-frameworks">
+        <div className="rh-wrap">
+          <div className="rh-method-intro">
+            <div className="rh-method-copy">
+              <span className="rh-kicker">Metodología propia</span>
+              <h2>CREA Y MONETIZA®: comprende, decide, construye y transfiere</h2>
+              <p>Una metodología de consultoría que conecta el diagnóstico de tu negocio con una estrategia, cinco pilares de intervención y activos que te permiten continuar con autonomía</p>
+              <a href="./pages/crea-y-monetiza.html">Explorar la metodología completa <span>→</span></a>
+              <small>CREA Y MONETIZA® es una metodología propia de Patricia Loaiza. Integra herramientas y marcos de referencia con atribución explícita</small>
+            </div>
+            <figure className="rh-method-infographic">
+              <img
+                src={ART.methodInfographic}
+                alt="Infografía circular CREA Y MONETIZA®: cinco pilares conectados —estrategia de negocio, marca de autoridad, sistema de contenidos con IA, jornada de negocio digital y ecosistema digital llave en mano— con una reina roja de cristal"
+                width="768"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>Los cinco pilares que articulan la transformación de tu negocio</figcaption>
+            </figure>
           </div>
-          <div className="rh-method-stages">
-            {METHOD_STAGES.map((stage, index) => (
-              <article className="rh-method-stage" key={stage.number}>
-                <div className="rh-method-stage-art"><img src={stage.image} alt="" loading="lazy" /></div>
-                <b>{stage.number}. {stage.title}</b>
-                <small>{stage.short}</small>
-              </article>
-            ))}
+          <div className="rh-method-process">
+            <div className="rh-method-process-heading">
+              <span className="rh-kicker">Cómo trabajamos contigo</span>
+              <h3>Cinco fases para pasar de la claridad a la autonomía</h3>
+            </div>
+            <div className="rh-method-process-grid">
+              {PROCESS_5_STEPS.map((step, index) => (
+                <article className="rh-method-process-card" key={step.step}>
+                  <div className="rh-method-process-top">
+                    <span>FASE {step.step}</span>
+                    <b>{METHOD_STAGES[index].title}</b>
+                  </div>
+                  <p>{METHOD_STAGES[index].short}</p>
+                  <details>
+                    <summary>Ver qué ocurre <b>＋</b></summary>
+                    <div>
+                      <p><strong>Trabajo:</strong> {step.action}</p>
+                      <p><strong>Resultado:</strong> {step.output}</p>
+                    </div>
+                  </details>
+                </article>
+              ))}
+            </div>
+          </div>
+          <div className="rh-method-credit">
+            <span>Metodología propia de Patricia Loaiza</span>
+            <i aria-hidden="true"></i>
+            <span>Marcos BMS de {METHODOLOGY_CREDITS.bmsFramework.authors}, adaptados con atribución explícita</span>
           </div>
         </div>
-        <div className="rh-method-credit">{METHODOLOGY_CREDITS.creaYMonetiza.author} · Metodología propia CREA Y MONETIZA® · Referencias BMS de {METHODOLOGY_CREDITS.bmsFramework.authors}, adaptadas con atribución explícita.</div>
       </section>
 
       <section className="rh-value-band" id="que-te-llevas">
