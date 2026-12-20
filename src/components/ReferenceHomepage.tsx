@@ -20,7 +20,7 @@ interface ReferenceHomepageProps {
 }
 
 const ART = {
-  hero: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-blog-patricia-loaiza-ajedrez-3d.png',
+  hero: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp',
   chess: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp',
   strategy: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-01-estrategia-3d.png',
   authority: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-02-autoridad-3d.png',
@@ -137,7 +137,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             </div>
           </div>
           <div className="rh-hero-image">
-            <img src={ART.hero} alt="Patricia Loaiza junto a piezas de ajedrez tridimensionales transparentes y rojas; una pieza roja protagonista representa estrategia y visión de negocio" fetchPriority="high" />
+            <img src={ART.hero} alt="Patricia Loaiza con blazer rojo frente a un tablero de ajedrez, acompañada de piezas de cristal transparente y una reina roja protagonista" fetchPriority="high" />
             <div className="rh-hero-signature"><span>Patricia Loaiza</span><small>Consultora de marketing<br />y negocios digitales</small></div>
           </div>
         </div>
