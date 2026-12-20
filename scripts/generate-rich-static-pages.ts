@@ -19,7 +19,7 @@ if (!fs.existsSync(targetDir)) {
 }
 
 const BASE_URL = 'https://soypatricialoaiza.com';
-const PREDIAGNOSTICO_BASE = 'https://test.creaymonetiza.online/diagnostico_p1-page';
+const PREDIAGNOSTICO_BASE = 'https://app.soypatricialoaiza.com';
 const GA4_MEASUREMENT_ID = 'G-L9YTEC9F7F';
 
 const GA4_HEAD_SNIPPET = `
