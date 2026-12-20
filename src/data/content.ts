@@ -1111,7 +1111,7 @@ export const HITOS_EVOLUCION: EvolutionItem[] = [
     period: "jun. 2017 a la actualidad · 9 años en marketing digital y consultoría independiente de marketing y negocios",
     tag: "Consultoría de Dirección & Monetización",
     scope: "Desde junio de 2017 desarrolla su práctica independiente de consultoría en marketing digital y negocios. Acompaña a profesionales del conocimiento a estructurar ofertas, posicionamiento, contenidos y sistemas comerciales, integrando inteligencia artificial y su metodología CREA Y MONETIZA®. Esta etapa corresponde específicamente a su experiencia en marketing digital; no representa el inicio de toda su trayectoria como consultora.",
-    highlight: "Metodología Registrada CREA Y MONETIZA®"
+    highlight: "Metodología propia CREA Y MONETIZA®"
   },
   {
     id: "evo-2",
