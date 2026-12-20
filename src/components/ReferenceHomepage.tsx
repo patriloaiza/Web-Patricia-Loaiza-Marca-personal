@@ -83,9 +83,30 @@ const METHOD_STAGES = [
   { number: '04', title: 'Offboarding', short: 'Transferencia y autonomía para continuar', image: ART.system }
 ];
 
-const PhaseCrystalIcon: React.FC<{ index: number }> = ({ index }) => (
-  <div className={`rh-phase-crystal-image rh-phase-crystal-image-${index}`} aria-hidden="true" />
-);
+const PhaseCrystalIcon: React.FC<{ index: number }> = ({ index }) => {
+  const id = `phase-glass-${index}`;
+  return (
+    <div className="rh-phase-crystal-art" aria-hidden="true">
+      <svg viewBox="0 0 240 170" role="presentation">
+        <defs>
+          <linearGradient id={id+"-glass"} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#fff" stopOpacity=".96"/><stop offset=".42" stopColor="#f8dedd" stopOpacity=".56"/><stop offset=".72" stopColor="#fff" stopOpacity=".88"/><stop offset="1" stopColor="#d98b8b" stopOpacity=".35"/></linearGradient>
+          <linearGradient id={id+"-red"} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#ff7777"/><stop offset=".45" stopColor="#e40714"/><stop offset="1" stopColor="#8e0008"/></linearGradient>
+          <linearGradient id={id+"-shine"} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#fff" stopOpacity=".9"/><stop offset="1" stopColor="#fff" stopOpacity="0"/></linearGradient>
+          <filter id={id+"-shadow"} x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <ellipse cx="120" cy="147" rx="72" ry="9" fill="#a84b4b" opacity=".10"/>
+        <g filter={`url(#${id}-shadow)`} stroke="#c77c7c" strokeOpacity=".55" strokeWidth="2">
+          {index===0 && <><circle cx="91" cy="60" r="31" fill={`url(#${id}-glass)`}/><circle cx="145" cy="64" r="28" fill={`url(#${id}-red)`}/><path d="M48 126c2-29 18-44 43-44s41 15 43 44z" fill={`url(#${id}-glass)`}/><path d="M117 126c2-25 13-38 28-38 17 0 30 13 32 38z" fill={`url(#${id}-red)`}/><circle cx="166" cy="117" r="21" fill={`url(#${id}-glass)`}/><path d="m156 117 7 7 14-16" fill="none" stroke="#c9000c" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/></>}
+          {index===1 && <><circle cx="105" cy="76" r="48" fill={`url(#${id}-glass)`} strokeWidth="5"/><circle cx="105" cy="76" r="35" fill="none" stroke="#fff" strokeWidth="5" opacity=".8"/><path d="m140 111 39 37" stroke={`url(#${id}-red)`} strokeWidth="17" strokeLinecap="round"/><path d="M82 93V78h13V63h13V50h13" fill="none" stroke={`url(#${id}-red)`} strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/></>}
+          {index===2 && <><circle cx="120" cy="83" r="57" fill={`url(#${id}-glass)`} strokeWidth="4"/><circle cx="120" cy="83" r="43" fill="none" stroke="#fff" strokeWidth="2" opacity=".9"/><path d="m120 35 10 44-10 52-10-52z" fill={`url(#${id}-red)`} stroke="#a60009"/><path d="m72 83 44-9 52 9-52 9z" fill={`url(#${id}-glass)`} stroke="#c77c7c"/><circle cx="120" cy="83" r="7" fill="#a60009"/></>}
+          {index===3 && <><rect x="56" y="72" width="48" height="48" rx="7" fill={`url(#${id}-glass)`}/><rect x="96" y="38" width="54" height="82" rx="7" fill={`url(#${id}-red)`}/><rect x="145" y="72" width="42" height="48" rx="7" fill={`url(#${id}-glass)`}/><rect x="82" y="22" width="48" height="30" rx="6" fill={`url(#${id}-glass)`}/><text x="123" y="91" textAnchor="middle" fontSize="26" fontWeight="800" fill="#fff" stroke="none">IA</text></>}
+          {index===4 && <><rect x="39" y="49" width="124" height="83" rx="8" fill={`url(#${id}-glass)`} strokeWidth="3"/><path d="M62 111 87 93l21 8 32-37" fill="none" stroke={`url(#${id}-red)`} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round"/><path d="m128 64 14 0-1 14" fill="none" stroke="#c9000c" strokeWidth="6" strokeLinecap="round"/><path d="M177 20v91" stroke="#a50008" strokeWidth="5"/><path d="M181 22h39v48h-39z" fill={`url(#${id}-red)`} stroke="#b00008"/><path d="M181 22h19v24h-19zm19 24h20v24h-20z" fill="#fff" opacity=".9"/></>}
+        </g>
+        <path d="M64 42q20-24 42-19M139 27q15 4 23 18" fill="none" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity=".75"/>
+      </svg>
+    </div>
+  );
+};
 
 export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPilar }) => {
   const [faqMode, setFaqMode] = useState<'service' | 'strategic'>('service');
