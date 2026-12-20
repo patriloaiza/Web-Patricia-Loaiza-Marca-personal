@@ -770,3 +770,78 @@
    background:linear-gradient(125deg,#FFF4F0 0%,#FCEBE5 52%,#F8E4DD 100%) !important;
  }
 }
+
+/* Cinco pilares: portadas editoriales 16:9 completas, con imágenes alineadas a cada promesa. */
+.rh-pillar{
+  padding:0 9px 11px;
+  min-width:0;
+}
+.rh-pillar-art{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  background:#0c0b0b;
+  border:1px solid #2a1b1b;
+  margin:0;
+}
+.rh-pillar-art img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center center;
+  mix-blend-mode:normal;
+  background:#0c0b0b;
+  transform:none !important;
+  transition:filter .25s ease;
+}
+.rh-pillar:hover .rh-pillar-art img,
+.rh-pillar.is-active .rh-pillar-art img{
+  transform:none !important;
+  filter:brightness(1.06);
+}
+.rh-pillar>b{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  max-width:none;
+  min-height:2.35em;
+  margin:9px 0 3px;
+  padding:0 3px;
+  font-size:clamp(8px,.78vw,10px);
+  line-height:1.18;
+  letter-spacing:.015em;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.rh-pillar>small{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  min-height:2.5em;
+  padding:0 3px;
+  font-size:7.5px;
+  line-height:1.3;
+  text-align:center;
+  color:#655a54;
+}
+.rh-pillar-index{
+  display:block;
+  margin-top:6px;
+  font-size:6.5px;
+}
+@media(max-width:980px) and (min-width:701px){
+  .rh-pillar-art{aspect-ratio:16 / 9;height:auto}
+  .rh-pillar>b{font-size:8px;min-height:2.5em}
+  .rh-pillar>small{font-size:7px}
+}
+@media(max-width:700px){
+  .rh-pillar{padding:6px 7px 9px}
+  .rh-pillar-art{aspect-ratio:16 / 9;height:auto}
+  .rh-pillar>b{font-size:8px;line-height:1.15;min-height:2.6em}
+  .rh-pillar>small{font-size:7px;min-height:2.5em}
+  .rh-pillar-index{font-size:5.5px}
+}
