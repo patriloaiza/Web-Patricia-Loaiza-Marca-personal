@@ -72,27 +72,6 @@ const PILLAR_ART: Record<string, string> = {
   'pilar-5': ART.system
 };
 
-const PAIN_COPY = [
-  {
-    title: 'Sabes mucho, pero tu oferta no lo refleja.',
-    line: 'Servicios difíciles de explicar y de contratar.',
-    art: ART.strategy,
-    alt: 'Portátil de cristal con gráfico de crecimiento: propuesta y negocio.'
-  },
-  {
-    title: 'Tienes trayectoria, pero aún no te ven como referente.',
-    line: 'Tu marca no expresa todo el valor de tu experiencia.',
-    art: ART.authority,
-    alt: 'Rey y figuras de cristal: autoridad y reconocimiento profesional.'
-  },
-  {
-    title: 'El negocio depende demasiado de ti.',
-    line: 'Procesos dispersos, seguimiento manual y poco espacio para dirigir.',
-    art: ART.system,
-    alt: 'Sistema digital en cristal: procesos conectados.'
-  }
-];
-
 const METHOD_STAGES = [
   { number: '00', title: 'Comprender', short: 'Contexto y antecedentes', image: ART.strategy },
   { number: '01', title: 'Diagnosticar', short: 'Brechas y prioridades', image: ART.diagnosis },
