@@ -2,7 +2,6 @@ import React, { useMemo, useState } from 'react';
 import {
   BRAND_INFO,
   SERVICES,
-  PAIN_POINTS,
   PROCESS_5_STEPS,
   DELIVERABLES_BY_PILAR,
   CLIENT_DELIVERY_INFRASTRUCTURE,
@@ -345,12 +344,9 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
           <div className="rh-credibility-detail" id="trayectoria-completa">
             <div className="rh-career-photo"><img src={ART.hero} alt="Patricia Loaiza, consultora" loading="lazy" /></div>
             <div className="rh-career-timeline">
-              <article><span>1996–2006</span><b>Nestlé S.A.</b><small>Gestión administrativa y financiera.</small></article>
-              <article><span>2009–2010</span><b>Fundación Internacional María Luisa de Moreno</b><small>Formación empresarial y gestión de proyectos.</small></article>
-              <article><span>2014–2016</span><b>Red Adelco</b><small>Consultoría de negocios y desarrollo territorial.</small></article>
-              <article><span>2016–2017</span><b>CISP</b><small>Coordinación de emprendimientos y abastecimiento; coautoría de Cultivar y Alimentar.</small></article>
-              <article><span>2017–2018</span><b>FAO · Naciones Unidas</b><small>Capital social, participación y asociatividad territorial.</small></article>
-              <article><span>Desde junio de 2017</span><b>Consultoría independiente</b><small>Marketing digital y negocios.</small></article>
+              {journey.map((item) => (
+                <article key={item.id}><span>{item.period.split(' · ')[0]}</span><b>{item.organization}</b><small>{item.tag}</small></article>
+              ))}
             </div>
           </div>
           <div className="rh-credentials">
