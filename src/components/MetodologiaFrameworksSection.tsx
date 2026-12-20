@@ -13,46 +13,108 @@ export const MetodologiaFrameworksSection: React.FC = () => {
   return (
     <section id="metodologia-frameworks" className="py-24 bg-[#F7F7F7] border-b border-neutral-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Kicker */}
-        <div className="flex items-center gap-2 mb-3">
-          <span className="w-2.5 h-2.5 bg-[#E30613]" />
-          <span className="text-xs font-bold uppercase tracking-widest text-neutral-800 font-mono">
-            RIGOR METODOLÓGICO Y ATRIBUCIÓN
-          </span>
-        </div>
+        {/* Presentación editorial de CREA Y MONETIZA */}
+        <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-14 items-center mb-14">
+          <div className="max-w-xl">
+            <div className="flex items-center gap-2 mb-4">
+              <span className="w-2.5 h-2.5 bg-[#E40714]" />
+              <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#B2030A] font-mono">
+                METODOLOGÍA PROPIA
+              </span>
+            </div>
 
-        {/* Headline */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-          <div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-tight mb-4">
-              Metodología propia y marcos de referencia adaptados
+            <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] font-black text-[#141414] tracking-tight leading-[1.08] mb-5">
+              CREA Y MONETIZA: transforma tu experiencia en un negocio digital estructurado.
             </h2>
-            <p className="text-base sm:text-lg text-neutral-600 max-w-2xl leading-relaxed">
-              Transparencia metodológica: Crea y Monetiza es una metodología propia de consultoría desarrollada por Patricia Loaiza. También se reconoce explícitamente la autoría de los marcos de referencia BMS que se adaptan en la consultoría.
+
+            <p className="text-base sm:text-lg text-neutral-700 leading-relaxed mb-5">
+              Tu conocimiento y experiencia tienen valor. Mi metodología te ayuda a convertirlos en una propuesta de negocio clara, una marca que comunica autoridad, un sistema de contenidos y un ecosistema digital que conecta las piezas necesarias para avanzar.
+            </p>
+
+            <p className="text-sm sm:text-base text-neutral-600 leading-relaxed mb-7">
+              No se trata de sumar herramientas o acciones aisladas. Se trata de construir una estructura en la que cada componente cumple una función y trabaja en conjunto con los demás.
+            </p>
+
+            <button
+              type="button"
+              onClick={() => setActiveTab('metodologia')}
+              className="inline-flex items-center gap-3 text-sm font-bold text-[#B2030A] hover:text-[#E40714] transition-colors border-b-2 border-[#E40714] pb-2"
+            >
+              Explorar las fases de la metodología
+              <ArrowRight className="w-4 h-4" />
+            </button>
+
+            <p className="mt-5 text-xs text-neutral-500">
+              CREA Y MONETIZA es una metodología propia desarrollada por Patricia Loaiza.
             </p>
           </div>
 
-          {/* Navigation Tabs (Solo 2 Pestañas Oficiales) */}
-          <div className="flex items-center gap-1.5 bg-neutral-200/80 p-1.5 rounded-none border border-neutral-300 shrink-0">
+          <div className="relative">
+            <div className="absolute -inset-3 sm:-inset-5 bg-[#F3F3F3] border border-neutral-200" />
+            <figure className="relative bg-white p-2 sm:p-4 border border-neutral-200 shadow-sm">
+              <img
+                src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/infografia-metodologia-crea-y-monetiza.webp"
+                alt="Infografía de la metodología CREA Y MONETIZA: cinco piezas integradas para estructurar un negocio digital."
+                className="block w-full h-auto object-contain"
+                width="768"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption className="px-2 pt-3 pb-1 text-center text-xs sm:text-sm text-neutral-500">
+                Cinco componentes que se integran para construir un negocio digital estructurado.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-5 items-center bg-[#141414] text-white px-6 sm:px-8 py-7 mb-14 border-l-4 border-[#E40714]">
+          <div>
+            <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-red-300 mb-2">
+              LA TRANSFORMACIÓN
+            </span>
+            <h3 className="text-xl sm:text-2xl font-bold leading-snug mb-2">
+              De conocimientos y servicios dispersos a un negocio con dirección y estructura.
+            </h3>
+            <p className="text-sm text-neutral-300 leading-relaxed max-w-3xl">
+              Avanzas con una oferta definida, una marca posicionada, un sistema de comunicación estratégico y procesos digitales conectados. El objetivo es que puedas gestionar tu negocio con mayor claridad y continuar desarrollándolo con autonomía.
+            </p>
+          </div>
+          <div className="hidden md:flex items-center justify-center w-14 h-14 border border-neutral-600">
+            <ArrowRight className="w-6 h-6 text-[#E40714]" />
+          </div>
+        </div>
+
+        {/* Navigation Tabs */}
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+          <div>
+            <span className="text-xs font-bold uppercase tracking-widest text-neutral-700 font-mono">
+              CONOCE EL MÉTODO EN PROFUNDIDAD
+            </span>
+            <p className="text-sm text-neutral-600 mt-1">
+              Explora sus fundamentos y las fases que dan estructura al acompañamiento.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5 bg-neutral-200/80 p-1.5 border border-neutral-300 shrink-0">
             <button
               onClick={() => setActiveTab('creditos')}
-              className={`px-4 py-2 text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
+              className={`px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
                 activeTab === 'creditos'
                   ? 'bg-black text-white shadow-xs'
                   : 'text-neutral-700 hover:text-black'
               }`}
             >
-              Metodologías & Créditos (BMS)
+              Metodología y créditos
             </button>
             <button
               onClick={() => setActiveTab('metodologia')}
-              className={`px-4 py-2 text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
+              className={`px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
                 activeTab === 'metodologia'
                   ? 'bg-black text-white shadow-xs'
                   : 'text-neutral-700 hover:text-black'
               }`}
             >
-              Fases Crea y Monetiza®
+              Fases CREA Y MONETIZA
             </button>
           </div>
         </div>
