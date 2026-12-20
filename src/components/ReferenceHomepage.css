@@ -1047,3 +1047,215 @@
   .rh-service-card,.rh-service-image img,.rh-service-content button{transition:none}
   .rh-service-card:hover,.rh-service-card:hover .rh-service-image img{transform:none}
 }
+
+/* Metodología CREA Y MONETIZA: infografía de los cinco pilares + fases reales del proceso. */
+.rh-method-visual{
+  background:linear-gradient(115deg,#FBF4F0 0%,#F6EAE4 48%,#FCFAF8 100%);
+  color:#171313;
+  padding:52px 0 38px;
+  border-top:1px solid #eadbd4;
+  border-bottom:1px solid #e5d5ce;
+}
+.rh-method-visual .rh-wrap{width:min(1200px,calc(100% - 56px))}
+.rh-method-intro{
+  display:grid;
+  grid-template-columns:.86fr 1.14fr;
+  gap:34px;
+  align-items:center;
+}
+.rh-method-copy{padding:8px 0}
+.rh-method-copy .rh-kicker{font-size:9px;letter-spacing:.18em;color:#B2030A}
+.rh-method-copy h2{
+  font:800 clamp(30px,3.35vw,45px)/1.04 Inter,Arial,sans-serif;
+  letter-spacing:-.04em;
+  margin:13px 0 15px;
+  max-width:600px;
+}
+.rh-method-copy>p{
+  font-size:15px;
+  line-height:1.58;
+  color:#625852;
+  margin:0 0 18px;
+  max-width:570px;
+}
+.rh-method-copy>a{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+  line-height:1.4;
+  font-weight:850;
+  color:#B2030A;
+  border-bottom:1px solid #d5aaa4;
+  padding:0 0 5px;
+}
+.rh-method-copy>a span{font-size:19px}
+.rh-method-copy>small{
+  display:block;
+  font-size:10px;
+  line-height:1.45;
+  color:#897d76;
+  max-width:480px;
+  margin-top:17px;
+}
+.rh-method-infographic{
+  margin:0;
+  background:#fff;
+  border:1px solid #eadbd4;
+  border-radius:13px;
+  padding:12px;
+  box-shadow:0 14px 35px #5f2c200e;
+  overflow:hidden;
+}
+.rh-method-infographic img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3 / 2;
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+}
+.rh-method-infographic figcaption{
+  margin:3px 4px 1px;
+  padding-top:9px;
+  border-top:1px solid #eee3de;
+  font-size:10px;
+  line-height:1.4;
+  letter-spacing:.035em;
+  color:#776b65;
+  text-align:center;
+}
+.rh-method-process{
+  margin-top:34px;
+}
+.rh-method-process-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:22px;
+  margin-bottom:15px;
+}
+.rh-method-process-heading .rh-kicker{font-size:8px}
+.rh-method-process-heading h3{
+  font:400 clamp(20px,2.1vw,27px)/1.12 Georgia,serif;
+  margin:7px 0 0;
+  max-width:620px;
+}
+.rh-method-process-grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:10px;
+}
+.rh-method-process-card{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  padding:15px 14px 13px;
+  background:rgba(255,255,255,.88);
+  border:1px solid #eadbd4;
+  border-top:3px solid #E40714;
+  border-radius:7px;
+  box-shadow:0 5px 16px #6b352008;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.rh-method-process-card:hover{
+  transform:translateY(-3px);
+  border-color:#d6b1a8;
+  border-top-color:#B2030A;
+  box-shadow:0 11px 22px #6b352014;
+}
+.rh-method-process-top>span{
+  display:block;
+  color:#B2030A;
+  font-size:8px;
+  font-weight:900;
+  letter-spacing:.14em;
+  margin-bottom:7px;
+}
+.rh-method-process-top>b{
+  display:block;
+  font-size:14px;
+  line-height:1.23;
+  color:#171313;
+}
+.rh-method-process-card>p{
+  font-size:11px;
+  line-height:1.45;
+  color:#726760;
+  margin:9px 0 12px;
+  min-height:3em;
+}
+.rh-method-process-card details{
+  border-top:1px solid #eadbd4;
+  padding-top:8px;
+  margin-top:auto;
+}
+.rh-method-process-card summary{
+  list-style:none;
+  cursor:pointer;
+  color:#B2030A;
+  font-size:10px;
+  font-weight:850;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.rh-method-process-card summary::-webkit-details-marker{display:none}
+.rh-method-process-card summary b{font-size:14px}
+.rh-method-process-card details>div{padding-top:8px}
+.rh-method-process-card details p{
+  font-size:10px;
+  line-height:1.48;
+  color:#6c625d;
+  margin:0 0 8px;
+}
+.rh-method-process-card details strong{color:#211b18}
+.rh-method-credit{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  border-top:1px solid #e6d7d0;
+  margin-top:21px;
+  padding-top:13px;
+  font-size:9px;
+  line-height:1.4;
+  letter-spacing:.035em;
+  color:#847872;
+  text-align:center;
+}
+.rh-method-credit i{display:block;width:4px;height:4px;border-radius:50%;background:#E40714}
+@media(max-width:980px){
+ .rh-method-intro{grid-template-columns:1fr 1fr;gap:20px}
+ .rh-method-process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .rh-method-process-card:nth-child(4){grid-column:1}
+ .rh-method-process-card:nth-child(5){grid-column:2}
+}
+@media(max-width:700px){
+ .rh-method-visual{padding:32px 0 27px}
+ .rh-method-visual .rh-wrap{width:calc(100% - 30px)}
+ .rh-method-intro{grid-template-columns:1fr;gap:18px}
+ .rh-method-copy h2{font-size:clamp(27px,7.4vw,35px);margin:10px 0}
+ .rh-method-copy>p{font-size:12px;line-height:1.5;margin-bottom:13px}
+ .rh-method-copy>a{font-size:12px}
+ .rh-method-copy>small{font-size:9px;margin-top:12px}
+ .rh-method-infographic{padding:7px;border-radius:9px}
+ .rh-method-infographic figcaption{font-size:8px;padding-top:7px}
+ .rh-method-process{margin-top:24px}
+ .rh-method-process-heading{display:block;margin-bottom:12px}
+ .rh-method-process-heading h3{font-size:21px}
+ .rh-method-process-grid{grid-template-columns:1fr 1fr;gap:8px}
+ .rh-method-process-card,.rh-method-process-card:nth-child(4),.rh-method-process-card:nth-child(5){grid-column:auto;padding:11px 10px}
+ .rh-method-process-top>span{font-size:7px}
+ .rh-method-process-top>b{font-size:12px}
+ .rh-method-process-card>p{font-size:9px;min-height:0;margin:6px 0 9px}
+ .rh-method-process-card summary{font-size:9px}
+ .rh-method-process-card details p{font-size:9px}
+ .rh-method-credit{gap:7px;font-size:8px;margin-top:15px;padding-top:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .rh-method-process-card{transition:none}
+ .rh-method-process-card:hover{transform:none}
+}
