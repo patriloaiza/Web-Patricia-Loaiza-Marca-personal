@@ -18,7 +18,7 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
   };
 
   return (
-    <section id="cuatro-servicios" className="py-24 bg-[#0A0A0A] text-white border-b border-neutral-900">
+    <section id="cinco-pilares" className="py-24 bg-[#0A0A0A] text-white border-b border-neutral-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Kicker */}
         <div className="flex items-center gap-2 mb-4">
@@ -37,7 +37,7 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
           Los pilares 1 al 4 son consultoría estratégica en modalidad colaborativa <span className="text-white font-semibold">«Lo hacemos juntos»</span> (la ejecución de las acciones acordadas es del cliente). El pilar 5 es implementación tecnológica <span className="text-white font-semibold">«Lo hago por ti»</span> (ecosistema digital llave en mano prediseñado y adaptado sobre GoHighLevel).
         </p>
 
-        {/* 4 Strategic Consulting Cards (Pilares 1 al 4: Lo hacemos juntos) */}
+        {/* Pilares 1 al 4: Lo hacemos juntos */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 border-t border-neutral-800 pt-12">
           {SERVICES.slice(0, 4).map((srv) => {
             const staticPages: Record<string, string> = {
@@ -150,7 +150,7 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
           })}
         </div>
 
-        {/* Featured Card: Pilar 5 · Ecosistema Digital Llave en Mano (Lo hago por ti) */}
+        {/* Pilar 5 · CREA Y MONETIZA CON GOHIGHLEVEL (Lo hago por ti) */}
         {SERVICES[4] && (
           <div 
             className="mt-8 p-6 sm:p-8 bg-neutral-900/90 hover:bg-neutral-900 border-2 border-neutral-800 hover:border-neutral-600 transition-all rounded-xs group flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6"
@@ -195,7 +195,7 @@ export const ExpertiseSection: React.FC<ExpertiseSectionProps> = ({ onSelectPila
                 href="./pages/ecosistema-digital.html"
                 className="w-full lg:w-auto px-5 py-3 bg-[#E30613] hover:bg-[#c90510] text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
               >
-                <span>Ver alcance y entregables: Ecosistema Digital</span>
+                <span>Ver implementación en GoHighLevel</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
             </div>
