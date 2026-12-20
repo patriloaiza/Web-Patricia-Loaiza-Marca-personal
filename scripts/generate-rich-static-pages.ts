@@ -1613,6 +1613,8 @@ const llmsFullContent = `# Base de Conocimiento Completa para LLMs · Patricia L
 ### Formación y Trayectoria Demostrable
 ${FORMACION_ACADEMICA.map((f) => `- **${f.title}** — ${f.institution}${f.year ? ` (${f.year})` : ''}${f.status ? ` · ${f.status}` : ''}`).join('\n')}
 
+**Resumen de trayectoria:** 30 años de trayectoria profesional desde 1996. Experiencia como consultora en desarrollo territorial y negocios para Red Adelco (dos proyectos consecutivos entre 2014 y 2016), CISP (2016–2017) y FAO (2017–2018). Desde junio de 2017, 9 años de consultoría independiente especializada en marketing digital y negocios. Esta última cifra corresponde a esa especialidad y no al inicio de su trayectoria profesional ni de su experiencia previa como consultora.
+
 ${HITOS_EVOLUCION.map((h) => `- **${h.organization}**${h.period ? ` (${h.period})` : ''}: ${h.role}. ${h.scope}`).join('\n')}
 
 ## 2. Metodología Propia CREA Y MONETIZA® (5 Pasos)
