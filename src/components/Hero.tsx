@@ -54,7 +54,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices }) => {
 
             {/* Core Value Proposition headline */}
             <p className="text-2xl sm:text-3xl font-black text-neutral-900 leading-tight mb-8 max-w-2xl tracking-tight">
-              Ayudo a profesionales +40 a convertir su experiencia en un negocio rentable mediante estrategia, marca personal e inteligencia artificial.
+              Convierte tu conocimiento en un negocio con valor comercial. Te acompaño a estructurar tus ofertas, construir autoridad, generar demanda y desarrollar sistemas comerciales para monetizar tu experiencia.
             </p>
 
             {/* Action Buttons: Primary Prediagnostic + Secondary Areas */}
