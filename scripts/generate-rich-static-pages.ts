@@ -538,14 +538,14 @@ PILARES_FULL_DETAIL.forEach((pilar, index) => {
   <meta property="og:url" content="${BASE_URL}/pages/${fileName}" />
   <meta property="og:title" content="${pilar.commercialName} | Patricia Loaiza" />
   <meta property="og:description" content="${pilar.subname}. ${pilar.tagline}" />
-  <meta property="og:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
+  <meta property="og:image" content="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" />
   <meta property="og:site_name" content="Patricia Loaiza · Consultora de Marketing y Negocios" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${pilar.commercialName} | Patricia Loaiza" />
   <meta name="twitter:description" content="${pilar.subname}. ${pilar.tagline}" />
-  <meta name="twitter:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
+  <meta name="twitter:image" content="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" />
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -1110,14 +1110,14 @@ const sobrePatriciaHtml = `<!doctype html>
   <meta property="og:url" content="${BASE_URL}/pages/sobre-patricia.html" />
   <meta property="og:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
   <meta property="og:description" content="30 años de trayectoria profesional; consultoría en desarrollo territorial y negocios para Red Adelco, CISP y FAO; 9 años de consultoría independiente en marketing digital y negocios." />
-  <meta property="og:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
+  <meta property="og:image" content="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" />
   <meta property="og:site_name" content="Patricia Loaiza · Consultora de Marketing y Negocios" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
   <meta name="twitter:description" content="30 años de trayectoria profesional desde 1996; consultoría en desarrollo territorial y negocios para Red Adelco, CISP y FAO; 9 años en marketing digital y consultoría independiente desde junio de 2017." />
-  <meta name="twitter:image" content="${BASE_URL}/assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" />
+  <meta name="twitter:image" content="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" />
   <style>${COMMON_CSS}</style>
 </head>
 <body>
