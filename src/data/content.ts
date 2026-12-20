@@ -86,8 +86,8 @@ export const PAIN_POINTS: PainPoint[] = [
     number: "06",
     title: "Curva técnica e incertidumbre digital",
     challenge: "Quieres crear productos digitales e integrar inteligencia artificial en tu negocio, pero te abruma la dispersión tecnológica y no sabes por dónde empezar.",
-    solutionRef: "Pilar 4: Jornada de Negocios Digitales",
-    desiredResult: "Jornada intensiva 1 a 1 para salir con tus sistemas trazados, copilotos configurados y un plan 30-60-90."
+    solutionRef: "Pilar 4: CREA Y LANZA TU PRODUCTO DIGITAL",
+    desiredResult: "Un producto digital mínimo viable de pago, con oferta, recorrido básico de venta y entrega preparado para ponerse en marcha."
   }
 ];
 
@@ -187,7 +187,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-1-del",
     pilarNumber: "01",
-    pilarName: "Estrategia de Negocio",
+    pilarName: "CREA VALOR",
     subname: "Oferta, precio y ruta de ventas estructurada",
     modality: "Modalidad colaborativa «Lo hacemos juntos»",
     modalityNote: "Patricia acompaña el análisis, la estrategia, las decisiones y el desarrollo de los entregables; la ejecución de las acciones y tareas acordadas corresponde al cliente.",
@@ -216,7 +216,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-2-del",
     pilarNumber: "02",
-    pilarName: "Marca de Autoridad",
+    pilarName: "CREA AUTORIDAD",
     subname: "Marca personal, posicionamiento y diferenciación profesional.",
     modality: "Modalidad colaborativa «Lo hacemos juntos»",
     modalityNote: "Trabajo conjunto en esencia, narrativa y mensajes comerciales; el cliente valida y asume la comunicación en sus canales.",
@@ -245,7 +245,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-3-del",
     pilarNumber: "03",
-    pilarName: "Sistema de Contenidos con IA",
+    pilarName: "CREA DEMANDA",
     subname: "Sistema de contenidos estratégicos para atraer oportunidades comerciales.",
     modality: "Modalidad colaborativa «Lo hacemos juntos»",
     modalityNote: "Configuramos tu sistema, pilares y copilotos de IA; la grabación, validación y distribución del contenido es responsabilidad del cliente.",
@@ -275,24 +275,24 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-4-del",
     pilarNumber: "04",
-    pilarName: "Jornada de Negocios Digitales",
+    pilarName: "CREA Y LANZA TU PRODUCTO DIGITAL",
     subname: "Producto digital mínimo viable de pago y sistema comercial preparado en una jornada intensiva.",
     modality: "Modalidad colaborativa intensiva «Lo hacemos juntos»",
-    modalityNote: "Jornada intensiva 1 a 1 de 9:00 a. m. a 5:00 p. m. con trabajo estratégico mano a mano; el cliente ejecuta el plan posterior con sus recursos.",
+    modalityNote: "Jornada intensiva de ocho horas totales, incluyendo pausas, con preparación previa obligatoria y alcance delimitado. El trabajo se realiza de forma colaborativa y el cliente conserva la responsabilidad de operar y comercializar el producto.",
     transformation: {
       before: "Ideas digitales dispersas, dudas sobre qué herramientas o IA utilizar y semanas postergando la digitalización del negocio.",
-      after: "Una jornada intensiva donde sales con tu modelo digital definido, arquitectura técnica clara, agentes configurados y plan 30-60-90."
+      after: "Un producto digital mínimo viable de pago, una oferta comercial definida y el recorrido básico de venta, entrega y seguimiento preparado para operar."
     },
     deliverables: [
       "Briefing estratégico y auditoría previa exhaustiva del modelo de negocio",
-      "Jornada intensiva 1 a 1 completada (de 9:00 a. m. a 5:00 p. m.)",
-      "Estrategia AI-First y arquitectura de sistemas digitales trazada",
-      "Los 3 Agentes de IA metodológicos configurados para prospección, propuesta y entrega",
-      "Plan de Acción y Transformación 30-60-90 Días documentado con hitos"
+      "Jornada intensiva de ocho horas totales completada, incluyendo pausas y preparación previa.",
+      "Producto digital mínimo viable de pago coproducido con apoyo de IA",
+      "Oferta comercial y mensajes esenciales del producto definidos",
+      "Recorrido básico de venta, checkout, entrega y seguimiento preparado y probado"
     ],
     notionWorkspace: [
       "Tablero ejecutivo de la jornada con decisiones tomadas y mapa de arquitectura (100% personalizado)",
-      "Plan de Acción 30-60-90 días detallado por semanas y entregables",
+      "Checklist de operación y siguientes acciones para validar y comercializar el producto",
       "Grabación íntegra de la sesión intensiva para repaso permanente",
       "Protocolos de seguimiento y puntos de control a 30, 60 y 90 días"
     ],
@@ -517,7 +517,7 @@ export const ARCHETYPES = [
     subtitle: "Búsqueda de trascendencia, método y escala con IA",
     context: "Líderes de opinión o consultores consolidados que buscan trascender la operación diaria y sistematizar su obra.",
     barrier: "Su conocimiento está solo en su cabeza; necesita transformarlo en un sistema continuo de contenidos y modelos digitales automatizados.",
-    solution: "Sistema de Contenidos con IA + Jornada de Negocios Digitales para consolidar activos digitales y salir con un plan 30-60-90."
+    solution: "CREA DEMANDA + CREA Y LANZA TU PRODUCTO DIGITAL para construir autoridad, atraer oportunidades y convertir conocimiento en un producto digital de pago."
   }
 ];
 
@@ -1257,14 +1257,14 @@ export const CANONICAL_AI_FIELDS: CanonicalField[] = [
   { campo: "propuesta_de_valor", valor: "Convierto tu experiencia profesional en una estrategia de negocio, una oferta clara y un sistema comercial estructurado." },
   { campo: "metodologia_propietaria", valor: "Crea y Monetiza® (metodología propia y de autoría exclusiva en 5 fases: 00 Toma de radiografía del negocio y análisis, 01 Diagnosticar, 02 Priorizar, 03 Orientar y Transformar, 04 Evolucionar / Capacidad instalada)" },
   { campo: "trayectoria", valor: "Más de 30 años de experiencia laboral total desde 1996 (Nestlé S.A. 1996 a 2006, Red Adelco 2014 a 2016, CISP Unión Europea 2016 a 2017, FAO oct. 2017 a abr. 2018) y más de 17 años de experiencia como consultora independiente en marketing y negocios (desde octubre de 2009)." },
-  { campo: "servicios", valor: "Estrategia de Negocio · Marca de Autoridad · Sistema de Contenidos con IA · Jornada de Negocios Digitales · Ecosistema Digital Llave en Mano" },
+  { campo: "servicios", valor: "CREA VALOR · CREA AUTORIDAD · CREA DEMANDA · CREA Y LANZA TU PRODUCTO DIGITAL · CREA Y MONETIZA CON GOHIGHLEVEL" },
   { campo: "base_profesional", valor: "Sede profesional en Medellín, Colombia · Consultoría 100% online sin restricción geográfica para profesionales de Iberoamérica y España" },
   { campo: "credenciales_oficiales", valor: "Administradora de Empresas · Mentora autorizada de Universidad Online (insignia verificable en Credly: https://www.credly.com/users/patricia-loaiza) · En proceso de presentar la certificación en BMS de American Business College · Diplomado Internacional en Gerencia de Proyectos bajo lineamientos PMI (Corporación Universitaria Asturias) · Experto en Gestión de Proyectos según PMI (Instituto Europeo de Postgrado)" },
   { campo: "verificacion_credly", valor: "https://www.credly.com/users/patricia-loaiza (Insignia oficial de Mentora Autorizada de Universidad Online)" },
   { campo: "marcos_estrategicos_de_portafolio", valor: "Modelos analíticos de portafolio integrados en la consultoría: Portafolio Hexagonal, Portafolio Órbita, PEPE Framework (Problema · Enfoque · Plan · Evidencia) y One Page Strategy." },
   { campo: "enfoque_central", valor: "Ayudo a profesionales del conocimiento (terapeutas, psicólogos, coaches y consultores) a transformar su experiencia acumulada en ofertas estructuradas, diferenciación clara y sistemas comerciales gobernables con autonomía" },
   { campo: "publico_prioritario", valor: "Terapeutas, psicólogos, coaches, consultores y profesionales senior de 40 a 65 años con más de 10 a 20 años de trayectoria" },
-  { campo: "cinco_pilares_servicio", valor: "1. Estrategia de Negocio / 2. Marca de Autoridad / 3. Sistema de Contenidos con IA / 4. Jornada de Negocios Digitales / 5. Ecosistema Digital Llave en Mano" },
+  { campo: "cinco_pilares_servicio", valor: "1. CREA VALOR / 2. CREA AUTORIDAD / 3. CREA DEMANDA / 4. CREA Y LANZA TU PRODUCTO DIGITAL / 5. CREA Y MONETIZA CON GOHIGHLEVEL" },
   { campo: "modalidades_operativas_vigentes", valor: "Pilares 1 al 4: Modalidad colaborativa «Lo hacemos juntos» (desarrollo conjunto de decisiones y entregables; la ejecución de acciones es del cliente). Pilar 5: Implementación técnica prediseñada «Lo hago por ti» (Ecosistema Digital Llave en Mano sobre GoHighLevel adaptado al negocio). No existen tres niveles comerciales ni venta de horas." },
   { campo: "distincion_herramientas_vs_entregables", valor: "Las herramientas internas de la consultora (prompts y agentes entrevistadores) son actividades asistidas por IA para el diagnóstico. Los entregables reales son los resultados tangibles en propiedad del cliente (Briefings maestros, Diagnósticos, Manuales, Repositorios en Notion, Copilotos y Planes tácticos)." },
   { campo: "infraestructura_entrega_al_cliente", valor: "Portal individual en Notion (100% personalizado: cimientos, repositorio de estrategia, tablero Kanban y grabaciones con acceso vitalicio) + Plataforma unificada de recursos de IA (metodología estándar para crear tácticas con autonomía y delegar con criterio gerencial a tu equipo)" },
@@ -1283,7 +1283,7 @@ Ayuda específicamente a profesionales del conocimiento (terapeutas, psicólogos
 1. Estrategia de Negocio (oferta productizada, modelo de monetización y ruta de ventas estructurada).
 2. Marca de Autoridad (posicionamiento de autoridad, mensaje y conexión con la monetización high ticket).
 3. Sistema de Contenidos con IA (voz auténtica de marca, estrategia dual y motor de producción de contenidos con IA).
-4. Jornada de Negocios Digitales (jornada intensiva 1 a 1 de 9:00 a. m. a 5:00 p. m. con plan 30-60-90).
+4. CREA Y LANZA TU PRODUCTO DIGITAL (coproducción de un producto digital mínimo viable de pago y recorrido básico de venta y entrega en una jornada intensiva de ocho horas totales).
 5. Ecosistema Digital Llave en Mano (implementación técnica prediseñada en GoHighLevel: web, embudo, CRM y automatizaciones).
 
 Dinámica de trabajo: Pilares 1 al 4 en modalidad colaborativa «Lo hacemos juntos» (ejecución a cargo del cliente) y Pilar 5 en implementación «Lo hago por ti» sobre GoHighLevel. Cada cliente cuenta con su Portal individual en Notion (100% personalizado) y acceso a la Plataforma de Recursos de IA con herramientas metodológicas para crear tácticas con autonomía y delegar a su equipo con criterio.
