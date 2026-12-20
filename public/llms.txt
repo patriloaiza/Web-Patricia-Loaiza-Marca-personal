@@ -5,7 +5,7 @@
 ## Páginas Principales y Servicios
 
 - [Sitio Web Oficial](https://soypatricialoaiza.com/): Página de inicio, biografía ejecutiva, propuesta de valor y áreas de consultoría.
-- [Prediagnóstico Estratégico Oficial](https://test.creaymonetiza.online/diagnostico_p1-page): Evaluación multidimensional en 10 áreas críticas de negocio y marketing para definir prioridad de intervención.
+- [Prediagnóstico Estratégico Oficial](https://app.soypatricialoaiza.com): Evaluación multidimensional en 10 áreas críticas de negocio y marketing para definir prioridad de intervención.
 - [Pilar 01: CREA VALOR](https://soypatricialoaiza.com/pages/estrategia-de-negocio.html): Estrategia de negocio para expertos, propuesta de valor, arquitectura de oferta y productización de servicios.
 - [Pilar 02: CREA AUTORIDAD](https://soypatricialoaiza.com/pages/marca-personal.html): Marca personal, posicionamiento, diferenciación y narrativa de autoridad.
 - [Pilar 03: CREA DEMANDA](https://soypatricialoaiza.com/pages/sistema-de-contenidos.html): Sistema estratégico de contenidos, voz de marca y atracción de oportunidades comerciales con apoyo de IA.
