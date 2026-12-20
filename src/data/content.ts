@@ -34,8 +34,8 @@ export const BRAND_INFO = {
   whatsappContact: "+573003043250",
   whatsappDisplay: "+57 300 304 3250",
   whatsappUrl: "https://wa.me/573003043250?text=Patricia%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tu%20servicio%20de%20consultor%C3%ADa.",
-  primaryColor: "#E30613",
-  blackColor: "#0A0A0A",
+  primaryColor: "#E40714",
+  blackColor: "#141414",
   whiteColor: "#FFFFFF",
   grayColor: "#666666"
 };
