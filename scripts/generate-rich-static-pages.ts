@@ -7,7 +7,7 @@ import {
   CONSULTING_PRINCIPLES, 
   HITOS_EVOLUCION, 
   FORMACION_ACADEMICA,
-  PROCESS_5_STEPS
+  METHODOLOGY_CREA_Y_MONETIZA
 } from '../src/data/content.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -1300,7 +1300,7 @@ const creaYMonetizaHtml = `<!doctype html>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   ${GA4_HEAD_SNIPPET}
-  <title>Metodología Crea y Monetiza® · 5 Fases Propietarias</title>
+  <title>Metodología CREA Y MONETIZA® | 5 fases de consultoría estratégica</title>
   <meta name="description" content="Conoce la Metodología Crea y Monetiza®: un sistema estructurado en 5 fases propietarias para transformar conocimiento senior en ofertas productizadas y sistemas comerciales gobernables con IA." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -1318,8 +1318,8 @@ const creaYMonetizaHtml = `<!doctype html>
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Metodología Crea y Monetiza® · 5 Fases Propietarias" />
-  <meta name="twitter:description" content="Sistema estructurado en 5 fases propietarias para transformar conocimiento senior en ofertas productizadas y sistemas comerciales gobernables con IA." />
+  <meta name="twitter:title" content="Metodología CREA Y MONETIZA® | 5 fases" />
+  <meta name="twitter:description" content="Onboarding, diagnóstico, estrategia y consultoría, activos de IA y offboarding: conoce el proceso de trabajo de CREA Y MONETIZA®." />
   <meta name="twitter:image" content="${BASE_URL}/assets/aistudio/logo_horizontal_fondo_blanco_a4fe62ce.jpeg" />
   <style>${COMMON_CSS}</style>
 </head>
@@ -1336,23 +1336,23 @@ const creaYMonetizaHtml = `<!doctype html>
         </span>
       </div>
       <h1 style="font-size: clamp(32px, 5vw, 48px); font-weight: 900; color: #0A0A0A; line-height: 1.15; margin: 0 0 16px; max-width: 900px;">
-        Metodología CREA Y MONETIZA®: La Ruta de 5 Pasos.
+        Metodología CREA Y MONETIZA®: cinco fases de trabajo.
       </h1>
       <p style="font-size: 16px; color: #525252; max-width: 800px; line-height: 1.6; margin: 0 0 48px;">
-        Un proceso sistemático desarrollado para evitar que la consultoría sea una rueda de esfuerzo reactivo. De la radiografía profunda del modelo a la entrega llave en mano del ecosistema comercial.
+        Un proceso de consultoría en cinco fases, desde el onboarding y el diagnóstico hasta la estrategia, el desarrollo de activos de IA y el cierre con transferencia de capacidades. Las fases describen cómo trabajamos; los cinco pilares representan las áreas de intervención que se recomiendan según el diagnóstico.
       </p>
 
-      <!-- 5 Steps List -->
+      <!-- 5 Fases del proceso -->
       <div style="display: flex; flex-direction: column; gap: 24px; margin-bottom: 60px;">
-        ${PROCESS_5_STEPS.map((st) => `
+        ${METHODOLOGY_CREA_Y_MONETIZA.map((st) => `
         <div style="background-color: #FFF; border: 2px solid #0A0A0A; padding: 28px; box-shadow: 4px 4px 0px 0px #0A0A0A;">
           <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 12px;">
             <span style="width: 42px; height: 42px; background-color: #E30613; color: #FFF; font-family: 'JetBrains Mono', monospace; font-weight: 900; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-              ${st.step}
+              ${st.number}
             </span>
             <div>
               <span style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 700; text-transform: uppercase; color: #737373;">
-                PASO ${st.step} · ${st.subtitle}
+                ${st.phase} · ${st.subtitle}
               </span>
               <h3 style="font-size: 20px; font-weight: 900; color: #0A0A0A; margin: 0;">
                 ${st.title}
@@ -1360,13 +1360,13 @@ const creaYMonetizaHtml = `<!doctype html>
             </div>
           </div>
           <p style="font-size: 13px; color: #404040; line-height: 1.6; margin: 0 0 16px;">
-            ${st.action}
+            ${st.description}
           </p>
           <div style="background-color: #FAFAFA; border-left: 4px solid #E30613; padding: 12px 16px; font-size: 12px; color: #0A0A0A;">
             <strong style="font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; color: #E30613; display: block; margin-bottom: 2px;">
-              Entregable tangible de esta etapa:
+              Resultados y entregables de esta fase:
             </strong>
-            ${st.output}
+            ${st.deliverables.join(" · ")}
           </div>
         </div>
         `).join('')}
