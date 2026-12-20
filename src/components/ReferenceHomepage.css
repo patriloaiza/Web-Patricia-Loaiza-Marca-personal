@@ -1426,3 +1426,10 @@
 .rh-phase-crystal-image-4{background-position:100% 50%}
 @media(max-width:980px){.rh-phase-crystal-image{height:145px}}
 @media(max-width:700px){.rh-phase-crystal-image{height:115px;max-width:165px}}
+
+/* Ilustraciones de cristal 3D para cada fase: SVG integrado, sin dependencias externas */
+.rh-phase-crystal-art{width:100%;height:174px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;overflow:visible}
+.rh-phase-crystal-art svg{display:block;width:min(100%,235px);height:100%;overflow:visible;filter:drop-shadow(0 9px 9px rgba(120,35,35,.13))}
+.rh-phase-crystal-art svg text{font-family:Arial,sans-serif}
+@media(max-width:980px){.rh-phase-crystal-art{height:150px}}
+@media(max-width:700px){.rh-phase-crystal-art{height:128px}.rh-phase-crystal-art svg{width:min(100%,190px)}}
