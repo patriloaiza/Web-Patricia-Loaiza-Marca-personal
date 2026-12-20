@@ -594,7 +594,7 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
         bullets: ["Prueba del recorrido de compra", "Verificación de acceso y entrega", "Registro de ajustes pendientes y dependencias", "Checklist para comenzar la comercialización"]
       }
     ],
-    deliverablesTangibles:     deliverablesTangibles: [
+    deliverablesTangibles: [
       "Ficha estratégica del producto: público, problema, promesa, formato y alcance del MVP",
       "Producto digital mínimo viable de pago desarrollado y revisado",
       "Oferta comercial definida: nombre, beneficios, contenido, condiciones y precio inicial",
@@ -603,17 +603,17 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
       "Seguimiento comercial básico y registro de contactos/compradores configurados",
       "Recorrido de compra y entrega probado, con checklist de salida al mercado"
     ],
-    notionWorkspace:     notionWorkspace: [
+    notionWorkspace: [
       "Ficha maestra del producto y decisiones de alcance",
       "Registro de acuerdos, materiales de entrada y checklist de preparación",
       "Checklist de prueba y pendientes para la salida al mercado"
     ],
-    aiPlatform:     aiPlatform: [
+    aiPlatform: [
       "Prompts y plantillas de IA para estructurar y producir el producto mínimo viable",
       "Guía de revisión humana de coherencia, calidad y utilidad del contenido",
       "Recursos de IA utilizados durante la jornada para que el cliente pueda actualizar el producto"
     ],
-    scopeLimits:     scopeLimits: {
+    scopeLimits: {
       included: [
         "Preparación previa y briefing obligatorio con información, materiales y accesos",
         "Una jornada intensiva 1 a 1 de ocho horas totales, incluyendo pausas",
