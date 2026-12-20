@@ -64,15 +64,6 @@ export default function App() {
     setIsLegalModalOpen(true);
   };
 
-  const scrollToServices = () => {
-    setActiveView('main');
-    window.history.pushState(null, '', window.location.pathname);
-    setTimeout(() => {
-      const el = document.getElementById('cinco-pilares');
-      if (el) el.scrollIntoView({ behavior: 'smooth' });
-    }, 50);
-  };
-
   const handleOpenPilar = (pilarId: string) => {
     setSelectedPilarId(pilarId);
     setActiveView('pilar-detail');
