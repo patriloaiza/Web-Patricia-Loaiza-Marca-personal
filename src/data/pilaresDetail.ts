@@ -629,7 +629,7 @@ export const PILARES_FULL_DETAIL: PilarFullDetail[] = [
         "Costos de licencias, dominios, pasarelas o plataformas externas"
       ]
     },
-    faqs:     faqs: [
+    faqs: [
       {
         question: "¿Qué tipo de producto digital puedo desarrollar?",
         answer: "La jornada está pensada para un producto digital mínimo viable de pago, como una guía, workbook, kit de herramientas, metodología aplicada o minicurso breve. El formato se elige según el problema del comprador y el alcance que pueda producirse y revisarse durante la jornada."
