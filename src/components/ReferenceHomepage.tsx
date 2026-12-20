@@ -20,7 +20,7 @@ interface ReferenceHomepageProps {
 }
 
 const ART = {
-  hero: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-sobre-mi-metodologia.webp',
+  hero: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-blog-patricia-loaiza-ajedrez-3d.png',
   chess: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp',
   strategy: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-01-estrategia-3d.png',
   authority: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-02-autoridad-3d.png',
@@ -137,7 +137,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             </div>
           </div>
           <div className="rh-hero-image">
-            <img src={ART.hero} alt="Patricia Loaiza en su espacio de trabajo, consultora de marketing y negocios" fetchPriority="high" />
+            <img src={ART.hero} alt="Patricia Loaiza junto a piezas de ajedrez tridimensionales transparentes y rojas; una pieza roja protagonista representa estrategia y visión de negocio" fetchPriority="high" />
             <div className="rh-hero-signature"><span>Patricia Loaiza</span><small>Consultora de marketing<br />y negocios digitales</small></div>
           </div>
         </div>
@@ -363,7 +363,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             <div><b>2</b><span>Publicaciones<br />coautoría CISP</span></div>
           </div>
           <div className="rh-credibility-detail" id="trayectoria-completa">
-            <div className="rh-career-photo"><img src={ART.hero} alt="Patricia Loaiza, consultora" loading="lazy" /></div>
+            <div className="rh-career-photo"><img src={ART.hero} alt="Patricia Loaiza junto a piezas de ajedrez de cristal transparentes y rojas" loading="lazy" /></div>
             <div className="rh-career-timeline">
               {journey.map((item) => (
                 <article key={item.id}><span>{item.period.split(' · ')[0]}</span><b>{item.organization}</b><small>{item.tag}</small></article>
