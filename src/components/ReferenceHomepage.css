@@ -1414,7 +1414,7 @@
 /* Ilustraciones 3D reales aprobadas para las cinco fases */
 .rh-phase-crystal-image{
   width:100%;max-width:235px;height:166px;
-  background-image:url('/assets/phases-sprite.jpg');
+  background-image:url('/assets/phases-sprite.webp');
   background-repeat:no-repeat;background-size:500% 100%;
   background-position:0% 50%;
   filter:drop-shadow(0 7px 8px rgba(96,40,35,.12));
