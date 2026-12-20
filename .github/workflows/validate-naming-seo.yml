@@ -24,3 +24,13 @@ jobs:
         run: npm run lint
       - name: Production build
         run: npm run build
+      - name: Package preview build
+        run: |
+          cd dist
+          zip -r ../preview-dist.zip .
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-dist
+          path: preview-dist.zip
+          retention-days: 3
