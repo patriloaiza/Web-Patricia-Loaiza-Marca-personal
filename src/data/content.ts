@@ -22,9 +22,9 @@ export const BRAND_INFO = {
   slogan: "Convierto tu experiencia profesional en una estrategia de negocio, una oferta clara y un sistema comercial estructurado.",
   title: "Consultora de marketing y negocios",
   methodology: "Crea y Monetiza®",
-  valueProposition: "Ayudo a profesionales +40 a convertir su experiencia en un negocio rentable mediante estrategia, marca personal e inteligencia artificial.",
+  valueProposition: "Ayudo a terapeutas, psicólogos, coaches y consultores con trayectoria a convertir su experiencia en una oferta clara, una marca de autoridad y un sistema comercial estructurado.",
   coreQuote: "No vendo lo que la persona cree que necesita. Le muestro, a partir de lo que encontramos en su diagnóstico, qué necesita resolver primero y cómo puedo ayudarla a hacerlo.",
-  heroSummary: "Ayudo a profesionales +40 a convertir su experiencia en un negocio rentable mediante estrategia, marca personal e inteligencia artificial.",
+  heroSummary: "Ayudo a terapeutas, psicólogos, coaches y consultores con trayectoria a convertir su experiencia en una oferta clara, una marca de autoridad y un sistema comercial estructurado.",
   baseLocation: "Medellín, Colombia · Atención Global en Iberoamérica y España",
   targetAudience: "Terapeutas, psicólogos, coaches, consultores y profesionales senior (40 a 65 años) con más de 10 a 20 años de experiencia",
   domain: "soypatricialoaiza.com",
@@ -86,7 +86,7 @@ export const PAIN_POINTS: PainPoint[] = [
     number: "06",
     title: "Curva técnica e incertidumbre digital",
     challenge: "Quieres crear productos digitales e integrar inteligencia artificial en tu negocio, pero te abruma la dispersión tecnológica y no sabes por dónde empezar.",
-    solutionRef: "Pilar 4: CREA Y LANZA TU PRODUCTO DIGITAL",
+    solutionRef: "Pilar 4: JORNADA DE NEGOCIO DIGITAL",
     desiredResult: "Un producto digital mínimo viable de pago, con oferta, recorrido básico de venta y entrega preparado para ponerse en marcha."
   }
 ];
@@ -275,7 +275,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-4-del",
     pilarNumber: "04",
-    pilarName: "CREA Y LANZA TU PRODUCTO DIGITAL",
+    pilarName: "JORNADA DE NEGOCIO DIGITAL",
     subname: "Producto digital mínimo viable de pago y sistema comercial preparado en una jornada intensiva.",
     modality: "Modalidad colaborativa intensiva «Lo hacemos juntos»",
     modalityNote: "Jornada intensiva de ocho horas totales, incluyendo pausas, con preparación previa obligatoria y alcance delimitado. El trabajo se realiza de forma colaborativa y el cliente conserva la responsabilidad de operar y comercializar el producto.",
@@ -306,7 +306,7 @@ export const DELIVERABLES_BY_PILAR: PilarDeliverableItem[] = [
   {
     id: "pilar-5-del",
     pilarNumber: "05",
-    pilarName: "CREA Y MONETIZA CON GOHIGHLEVEL",
+    pilarName: "ECOSISTEMA DIGITAL LLAVE EN MANO",
     subname: "Implementación llave en mano de tu ecosistema digital en GoHighLevel.",
     modality: "Modalidad de implementación «Lo hago por ti»",
     modalityNote: "Implementación técnica prediseñada llave en mano que se adapta a la marca, oferta y necesidades del cliente sobre GoHighLevel (GHL). Salvedad: no es un desarrollo desde cero ni diseño a medida sin límites.",
