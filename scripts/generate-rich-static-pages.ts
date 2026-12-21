@@ -1129,10 +1129,9 @@ const sobrePatriciaHtml = `<!doctype html>
       <div class="about-hero-image">
         <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-banner-horizontal-1.webp" alt="Patricia Loaiza, consultora de marketing y negocios, junto a piezas de ajedrez" fetchpriority="high" />
       </div>
-      <div class="about-hero-copy"><img class="about-section-visual about-strategy-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/estrategia-1.png" alt="Ilustración 3D de estrategia y crecimiento empresarial" loading="lazy" />
-        <span class="about-kicker">CONSULTORA DE NEGOCIOS · MEDELLÍN, COLOMBIA</span>
+      <div class="about-hero-copy">
+        <div class="about-section-heading about-hero-heading"><img class="about-section-visual about-strategy-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/estrategia-1.png" alt="Ilustración 3D de estrategia y crecimiento empresarial" loading="lazy" /><div><span class="about-kicker">CONSULTORA DE NEGOCIOS · MEDELLÍN, COLOMBIA</span><h1>Patricia Loaiza, consultora de marketing y negocios</h1></div></div>
         <div class="about-tags"><span>ESTRATEGIA</span><span>TRAYECTORIA</span><span>PRINCIPIOS</span><span>TECNOLOGÍA</span></div>
-        <h1>Patricia Loaiza, consultora de marketing y negocios</h1>
         <p class="about-lead">Más de 30 años entre empresa, cooperación internacional y consultoría me permiten ayudarte a convertir lo que sabes en un negocio con estrategia, estructura y dirección.</p>
         <h2>¿Quién es Patricia Loaiza consultora?</h2>
         <p>Soy administradora de empresas y consultora de marketing y negocios en Medellín. Como Patricia Loaiza consultora, creé la metodología CREA Y MONETIZA para profesionales que saben mucho y necesitan una oferta clara, autoridad visible y un negocio ordenado. Mi trabajo une estrategia, posicionamiento y tecnología para que cada decisión responda a una prioridad real del negocio.</p>
@@ -1151,8 +1150,7 @@ const sobrePatriciaHtml = `<!doctype html>
     </section>
 
     <section class="about-section">
-      <img class="about-section-visual about-trajectory-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/trayectoria-profesional.png" alt="Ilustración 3D de trayectoria y evolución profesional" loading="lazy" /><span class="about-kicker">TRAYECTORIA INSTITUCIONAL Y DE DIRECCIÓN</span>
-      <h2>Trayectoria de Patricia Loaiza como consultora</h2>
+      <div class="about-section-heading"><img class="about-section-visual about-trajectory-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/trayectoria-profesional.png" alt="Ilustración 3D de trayectoria y evolución profesional" loading="lazy" /><div><span class="about-kicker">TRAYECTORIA INSTITUCIONAL Y DE DIRECCIÓN</span><h2>Trayectoria de Patricia Loaiza como consultora</h2></div></div>
       <p class="about-section-intro">Una carrera construida en distintos entornos profesionales: empresa, cooperación internacional, desarrollo territorial y consultoría de marketing y negocios.</p>
       <div class="about-milestones">
         ${HITOS_EVOLUCION.map((h) => `
@@ -1171,8 +1169,7 @@ const sobrePatriciaHtml = `<!doctype html>
         <div class="about-sign"><img src="../assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" alt="Patricia Loaiza" /><div><strong>PATRICIA LOAIZA</strong><span>CONSULTORA DE NEGOCIOS</span></div></div>
       </div>
       <div class="about-principles">
-        <img class="about-section-visual about-principles-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/principios-profesionales.png" alt="Ilustración 3D de principios profesionales de consultoría" loading="lazy" />
-        <span class="about-kicker">CUATRO PRINCIPIOS DE MI CONSULTORÍA</span>
+        <div class="about-section-heading"><img class="about-section-visual about-principles-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/principios-profesionales.png" alt="Ilustración 3D de principios profesionales de consultoría" loading="lazy" /><div><span class="about-kicker">CUATRO PRINCIPIOS DE MI CONSULTORÍA</span></div></div>
         <div class="about-principle-grid">
           ${CONSULTING_PRINCIPLES.map((pr) => `
           <article><span>${pr.number} · ${pr.tagline || 'PRINCIPIO'}</span><h3>${pr.title}</h3><p>${pr.description}</p><em>“${pr.quote}”</em></article>`).join('')}
@@ -1181,9 +1178,7 @@ const sobrePatriciaHtml = `<!doctype html>
     </section>
 
     <section class="about-section about-services">
-      <img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilares-de-consultoria.png" alt="Ilustración 3D de los cinco pilares de consultoría" loading="lazy" />
-      <span class="about-kicker">SERVICIOS DE CONSULTORÍA</span>
-      <h2>Cómo puedo ayudarte</h2>
+      <div class="about-section-heading"><img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilares-de-consultoria.png" alt="Ilustración 3D de los cinco pilares de consultoría" loading="lazy" /><div><span class="about-kicker">SERVICIOS DE CONSULTORÍA</span><h2>Cómo puedo ayudarte</h2></div></div>
       <p class="about-section-intro">Como Patricia Loaiza consultora de marketing y negocios en Medellín, acompaño a profesionales y negocios de servicios a tomar decisiones y construir una estructura coherente. Puedes conocer cada servicio y elegir el acompañamiento que responda a tu prioridad.</p>
       <div class="about-service-grid">
         ${PILARES_FULL_DETAIL.map((p) => {
@@ -1194,9 +1189,7 @@ const sobrePatriciaHtml = `<!doctype html>
     </section>
 
     <section class="about-section about-education">
-      <img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/formacion-academica.png" alt="Ilustración 3D de formación académica y credenciales" loading="lazy" />
-      <span class="about-kicker">FORMACIÓN ACADÉMICA Y CREDENCIALES OFICIALES</span>
-      <h2>Formación y credenciales de Patricia Loaiza</h2>
+      <div class="about-section-heading"><img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/formacion-academica.png" alt="Ilustración 3D de formación académica y credenciales" loading="lazy" /><div><span class="about-kicker">FORMACIÓN ACADÉMICA Y CREDENCIALES OFICIALES</span><h2>Formación y credenciales de Patricia Loaiza</h2></div></div>
       <div class="about-education-grid">
         ${FORMACION_ACADEMICA.map((fa) => `
         <article><span>${fa.year || 'FORMACIÓN'}</span><h3>${fa.title}</h3><p>${fa.institution}</p>${fa.status ? `<small>${fa.status}</small>` : ''}${fa.credentialUrl ? `<a href="${fa.credentialUrl}" target="_blank" rel="noopener noreferrer">Verificar credencial ↗</a>` : ''}</article>`).join('')}
@@ -1214,10 +1207,10 @@ const sobrePatriciaHtml = `<!doctype html>
       <details><summary>¿Cómo empieza una consultoría con Patricia Loaiza?</summary><p>El primer paso es completar el prediagnóstico oficial. Sus respuestas permiten identificar prioridades antes de conversar sobre el acompañamiento adecuado.</p></details>
     </section>
 
-    <section class="about-final-cta"><img class="about-section-visual about-diagnosis-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/diagnostico-y-transformacion.png" alt="Ilustración 3D de diagnóstico y transformación empresarial" loading="lazy" /><h2>¿Tu experiencia necesita estructura?</h2><p>Patricia Loaiza · Consultora de marketing y negocios · Medellín, Colombia.</p><a class="about-cta" href="${PREDIAGNOSTICO_BASE}?utm_source=about&utm_medium=footer&utm_campaign=sobre-patricia" target="_blank" rel="noopener noreferrer">INICIAR EL PREDIAGNÓSTICO ↗</a></section>
+    <section class="about-final-cta"><div class="about-section-heading"><img class="about-section-visual about-diagnosis-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/diagnostico-y-transformacion.png" alt="Ilustración 3D de diagnóstico y transformación empresarial" loading="lazy" /><div><h2>¿Tu experiencia necesita estructura?</h2></div></div><p>Patricia Loaiza · Consultora de marketing y negocios · Medellín, Colombia.</p><a class="about-cta" href="${PREDIAGNOSTICO_BASE}?utm_source=about&utm_medium=footer&utm_campaign=sobre-patricia" target="_blank" rel="noopener noreferrer">INICIAR EL PREDIAGNÓSTICO ↗</a></section>
   </main>
   <style>
-    .about-section-visual{display:block;width:min(100%,320px);height:225px;object-fit:contain;object-position:center;margin:0 auto 18px;background:transparent;border:0!important;outline:0;box-shadow:none!important;border-radius:0!important;mix-blend-mode:normal;filter:none}.about-strategy-visual{width:300px;height:220px;float:left;margin:2px 30px 12px 0}.about-trajectory-visual{width:300px;height:215px;float:left;margin:0 28px 14px 0}.about-principles-visual{width:250px;height:180px;float:left;margin:0 28px 14px 0}.about-services>.about-section-visual,.about-education>.about-section-visual{width:285px;height:205px;float:left;margin:0 28px 14px 0}.about-services:after,.about-education:after{content:'';display:block;clear:both}.about-services .about-section-intro,.about-education .about-section-intro{max-width:760px}.about-diagnosis-visual{width:260px;height:185px;float:left;margin:0 28px 12px 0}.about-final-cta{display:flow-root}.about-milestone{padding:20px!important}.about-principle-grid article{padding:16px!important}.about-page{padding:36px 0 0;background:#f7f7f7}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{max-width:1180px;margin:0 auto 54px;padding-left:28px;padding-right:28px}
+    .about-section-heading{display:flex;align-items:center;gap:24px;margin:0 0 24px;max-width:100%}.about-section-heading>div{min-width:0;flex:1}.about-section-heading h1,.about-section-heading h2{margin:0 0 8px}.about-section-visual{display:block;flex:0 0 auto;width:285px;height:205px;object-fit:contain;object-position:center;margin:0;background:transparent;border:0!important;outline:0;box-shadow:none!important;border-radius:0!important;mix-blend-mode:normal;filter:none}.about-strategy-visual{width:300px;height:220px}.about-trajectory-visual{width:300px;height:215px}.about-principles-visual{width:250px;height:180px}.about-diagnosis-visual{width:260px;height:185px}.about-services .about-section-intro,.about-education .about-section-intro{max-width:760px}.about-milestone{padding:20px!important}.about-principle-grid article{padding:16px!important}.about-page{padding:36px 0 0;background:#f7f7f7}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{max-width:1180px;margin:0 auto 54px;padding-left:28px;padding-right:28px}
     .about-hero{background:#fff;padding-top:24px;padding-bottom:30px}.about-hero-image{width:100%;aspect-ratio:3/1;height:auto;max-height:390px;max-width:100%;overflow:hidden;border:1px solid #bdb5b1;border-right:4px solid #E40714;border-bottom:4px solid #E40714;background:#f2e9e6;display:block}.about-hero-image img{width:100%;height:100%;max-width:100%;display:block;object-fit:cover;object-position:center 48%;background:#f2e9e6}
     .about-hero-copy{max-width:920px;margin:22px auto 26px}.about-kicker,.about-card-kicker{display:flex;align-items:center;gap:8px;font:800 10px 'JetBrains Mono',monospace;letter-spacing:.09em;color:#B2030A;text-transform:uppercase;margin-bottom:10px}.about-kicker:before{content:'✦';display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px;border-radius:50%;background:#E40714;color:#fff;font:700 11px Arial;letter-spacing:0}.about-card-kicker:before{content:'◆';color:#E40714;font-size:9px}
     .about-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.about-tags span{font:700 9px 'JetBrains Mono',monospace;color:#555;border:1px solid #ddd;padding:5px 8px}
