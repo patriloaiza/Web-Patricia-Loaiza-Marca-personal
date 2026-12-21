@@ -29,7 +29,7 @@ export const BRAND_INFO = {
   targetAudience: "Terapeutas, psicólogos, coaches, consultores y profesionales senior (40 a 65 años) con más de 10 a 20 años de experiencia",
   domain: "soypatricialoaiza.com",
   canonicalUrl: "https://soypatricialoaiza.com",
-  prediagnosticoUrl: "https://app.soypatricialoaiza.com",
+  prediagnosticoUrl: "https://test.creaymonetiza.online/diagnostico_p1-page",
   contactEmail: "hola@soypatricialoaiza.com",
   whatsappContact: "+573003043250",
   whatsappDisplay: "+57 300 304 3250",
