@@ -1171,7 +1171,6 @@ const sobrePatriciaHtml = `<!doctype html>
         <div class="about-sign"><img src="../assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" alt="Patricia Loaiza" /><div><strong>PATRICIA LOAIZA</strong><span>CONSULTORA DE NEGOCIOS</span></div></div>
       </div>
       <div class="about-principles">
-        <span class="about-kicker">CUATRO PRINCIPIOS DE MI CONSULTORÍA</span>
         <img class="about-section-visual about-principles-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/principios-profesionales.png" alt="Ilustración 3D de principios profesionales de consultoría" loading="lazy" />
         <div class="about-principle-grid">
           ${CONSULTING_PRINCIPLES.map((pr) => `
@@ -1181,9 +1180,10 @@ const sobrePatriciaHtml = `<!doctype html>
     </section>
 
     <section class="about-section about-services">
+      <img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilares-de-consultoria.png" alt="Ilustración 3D de los cinco pilares de consultoría" loading="lazy" />
       <span class="about-kicker">SERVICIOS DE CONSULTORÍA</span>
       <h2>Cómo puedo ayudarte</h2>
-      <p class="about-section-intro">Como Patricia Loaiza consultora de marketing y negocios en Medellín, acompaño a profesionales y negocios de servicios a tomar decisiones y construir una estructura coherente. Puedes conocer cada servicio y elegir el acompañamiento que responda a tu prioridad.</p><img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilares-de-consultoria.png" alt="Ilustración 3D de los cinco pilares de consultoría" loading="lazy" />
+      <p class="about-section-intro">Como Patricia Loaiza consultora de marketing y negocios en Medellín, acompaño a profesionales y negocios de servicios a tomar decisiones y construir una estructura coherente. Puedes conocer cada servicio y elegir el acompañamiento que responda a tu prioridad.</p>
       <div class="about-service-grid">
         ${PILARES_FULL_DETAIL.map((p) => {
           const url = ({'pilar-1':'estrategia-de-negocio.html','pilar-2':'marca-personal.html','pilar-3':'sistema-de-contenidos.html','pilar-4':'dia-de-negocios-digitales.html','pilar-5':'ecosistema-digital.html'} as Record<string,string>)[p.id];
@@ -1193,8 +1193,9 @@ const sobrePatriciaHtml = `<!doctype html>
     </section>
 
     <section class="about-section about-education">
+      <img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/formacion-academica.png" alt="Ilustración 3D de formación académica y credenciales" loading="lazy" />
       <span class="about-kicker">FORMACIÓN ACADÉMICA Y CREDENCIALES OFICIALES</span>
-      <h2>Formación y credenciales de Patricia Loaiza</h2><img class="about-section-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/formacion-academica.png" alt="Ilustración 3D de formación académica y credenciales" loading="lazy" />
+      <h2>Formación y credenciales de Patricia Loaiza</h2>
       <div class="about-education-grid">
         ${FORMACION_ACADEMICA.map((fa) => `
         <article><span>${fa.year || 'FORMACIÓN'}</span><h3>${fa.title}</h3><p>${fa.institution}</p>${fa.status ? `<small>${fa.status}</small>` : ''}${fa.credentialUrl ? `<a href="${fa.credentialUrl}" target="_blank" rel="noopener noreferrer">Verificar credencial ↗</a>` : ''}</article>`).join('')}
@@ -1215,7 +1216,7 @@ const sobrePatriciaHtml = `<!doctype html>
     <section class="about-final-cta"><img class="about-section-visual about-diagnosis-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/diagnostico-y-transformacion.png" alt="Ilustración 3D de diagnóstico y transformación empresarial" loading="lazy" /><h2>¿Tu experiencia necesita estructura?</h2><p>Patricia Loaiza · Consultora de marketing y negocios · Medellín, Colombia.</p><a class="about-cta" href="${PREDIAGNOSTICO_BASE}?utm_source=about&utm_medium=footer&utm_campaign=sobre-patricia" target="_blank" rel="noopener noreferrer">INICIAR EL PREDIAGNÓSTICO ↗</a></section>
   </main>
   <style>
-    .about-section-visual{display:block;width:min(100%,320px);height:225px;object-fit:contain;object-position:center;margin:0 auto 18px;background:transparent;border:0!important;outline:0;box-shadow:none!important;border-radius:0!important;mix-blend-mode:normal;filter:none}.about-strategy-visual{width:300px;height:220px;float:right;margin:2px 0 12px 30px}.about-trajectory-visual{width:300px;height:215px;float:right;margin:0 0 14px 28px}.about-principles-visual{width:250px;height:180px;margin:8px auto 16px}.about-services>.about-section-visual,.about-education>.about-section-visual{width:285px;height:205px;float:right;margin:0 0 14px 28px}.about-services:after,.about-education:after{content:'';display:block;clear:both}.about-services .about-section-intro,.about-education .about-section-intro{max-width:760px}.about-diagnosis-visual{width:260px;height:185px;margin:0 0 10px auto}.about-final-cta{display:flow-root}.about-milestone{padding:20px!important}.about-principle-grid article{padding:16px!important}.about-page{padding:36px 0 0;background:#f7f7f7}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{max-width:1180px;margin:0 auto 54px;padding-left:28px;padding-right:28px}
+    .about-section-visual{display:block;width:min(100%,320px);height:225px;object-fit:contain;object-position:center;margin:0 auto 18px;background:transparent;border:0!important;outline:0;box-shadow:none!important;border-radius:0!important;mix-blend-mode:normal;filter:none}.about-strategy-visual{width:300px;height:220px;float:right;margin:2px 0 12px 30px}.about-trajectory-visual{width:300px;height:215px;float:right;margin:0 0 14px 28px}.about-principles-visual{width:250px;height:180px;float:right;margin:0 0 14px 28px}.about-services>.about-section-visual,.about-education>.about-section-visual{width:285px;height:205px;float:right;margin:0 0 14px 28px}.about-services:after,.about-education:after{content:'';display:block;clear:both}.about-services .about-section-intro,.about-education .about-section-intro{max-width:760px}.about-diagnosis-visual{width:260px;height:185px;float:right;margin:0 0 12px 28px}.about-final-cta{display:flow-root}.about-milestone{padding:20px!important}.about-principle-grid article{padding:16px!important}.about-page{padding:36px 0 0;background:#f7f7f7}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{max-width:1180px;margin:0 auto 54px;padding-left:28px;padding-right:28px}
     .about-hero{background:#fff;padding-top:24px;padding-bottom:30px}.about-hero-image{width:100%;aspect-ratio:3/1;height:auto;max-height:390px;max-width:100%;overflow:hidden;border:1px solid #bdb5b1;border-right:4px solid #E40714;border-bottom:4px solid #E40714;background:#f2e9e6;display:block}.about-hero-image img{width:100%;height:100%;max-width:100%;display:block;object-fit:cover;object-position:center 48%;background:#f2e9e6}
     .about-hero-copy{max-width:920px;margin:22px auto 26px}.about-kicker,.about-card-kicker{display:flex;align-items:center;gap:8px;font:800 10px 'JetBrains Mono',monospace;letter-spacing:.09em;color:#B2030A;text-transform:uppercase;margin-bottom:10px}.about-kicker:before{content:'✦';display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px;border-radius:50%;background:#E40714;color:#fff;font:700 11px Arial;letter-spacing:0}.about-card-kicker:before{content:'◆';color:#E40714;font-size:9px}
     .about-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.about-tags span{font:700 9px 'JetBrains Mono',monospace;color:#555;border:1px solid #ddd;padding:5px 8px}
