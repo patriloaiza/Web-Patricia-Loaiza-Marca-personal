@@ -1172,6 +1172,7 @@ const sobrePatriciaHtml = `<!doctype html>
       </div>
       <div class="about-principles">
         <img class="about-section-visual about-principles-visual" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/principios-profesionales.png" alt="Ilustración 3D de principios profesionales de consultoría" loading="lazy" />
+        <span class="about-kicker">CUATRO PRINCIPIOS DE MI CONSULTORÍA</span>
         <div class="about-principle-grid">
           ${CONSULTING_PRINCIPLES.map((pr) => `
           <article><span>${pr.number} · ${pr.tagline || 'PRINCIPIO'}</span><h3>${pr.title}</h3><p>${pr.description}</p><em>“${pr.quote}”</em></article>`).join('')}
