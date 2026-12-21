@@ -1303,7 +1303,7 @@
   overflow:hidden;
 }
 .rh-transformation-consulting-heading{display:flex;align-items:center;gap:13px;margin:0 0 18px;font:800 13px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.12em;color:#fff}
-.rh-transformation-redline{display:inline-block;flex:0 0 26px;width:26px;height:3px;background:#E40714}
+.rh-transformation-redline{display:none}
 .rh-transformation-products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .rh-transformation-products article{
   min-width:0;
@@ -1394,13 +1394,7 @@
   letter-spacing:.1em;
   color:#171313;
 }
-.rh-transformation-implementation-kicker::before{
-  content:"";
-  display:block;
-  width:24px;
-  height:3px;
-  background:#E40714;
-}
+.rh-transformation-implementation-kicker::before{display:none;content:none}
 .rh-transformation-implementation-art{
   order:1;
   display:flex;
