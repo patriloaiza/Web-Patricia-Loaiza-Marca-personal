@@ -28,6 +28,18 @@ export const SobrePatriciaSection: React.FC = () => {
           Más de 30 años de experiencia conectando el rigor administrativo corporativo, la coordinación de proyectos territoriales en organismos multilaterales y la consultoría estratégica para profesionales del conocimiento.
         </p>
 
+        {/* Recursos visuales de trayectoria y criterio tecnológico */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-12">
+          <figure className="relative min-h-[230px] md:min-h-[285px] overflow-hidden bg-white border border-neutral-200 shadow-sm">
+            <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/16-persona.png" alt="Figura 3D que representa la experiencia y el liderazgo profesional" loading="lazy" className="w-full h-full min-h-[230px] md:min-h-[285px] object-contain object-center p-3" />
+            <figcaption className="absolute bottom-0 left-0 right-0 px-5 py-3 bg-white/90 border-t border-neutral-200 text-xs font-bold uppercase tracking-wider text-neutral-800">Experiencia y liderazgo profesional</figcaption>
+          </figure>
+          <figure className="relative min-h-[230px] md:min-h-[285px] overflow-hidden bg-white border border-neutral-200 shadow-sm">
+            <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/17-portatil-grafico.png" alt="Portátil con gráfico que representa el criterio estratégico y tecnológico" loading="lazy" className="w-full h-full min-h-[230px] md:min-h-[285px] object-contain object-center p-3" />
+            <figcaption className="absolute bottom-0 left-0 right-0 px-5 py-3 bg-white/90 border-t border-neutral-200 text-xs font-bold uppercase tracking-wider text-neutral-800">Estrategia aplicada y criterio tecnológico</figcaption>
+          </figure>
+        </div>
+
         {/* Cuadro de Datos Rápidos · Auditoría Verificada */}
         <div className="mb-14 p-6 sm:p-8 bg-neutral-950 text-neutral-100 border-2 border-black shadow-[6px_6px_0px_0px_#E30613]">
           <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-neutral-800">
