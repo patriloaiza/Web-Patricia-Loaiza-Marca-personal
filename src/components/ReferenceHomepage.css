@@ -1130,10 +1130,8 @@
   margin-top:34px;
 }
 .rh-method-process-heading{
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  gap:22px;
+  display:block;
+  text-align:left;
   margin-bottom:15px;
 }
 .rh-method-process-heading .rh-kicker{font-size:8px}
