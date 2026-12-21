@@ -1336,6 +1336,9 @@
 .rh-transformation-products h3:after{
   content:"";
   position:absolute;
+  left:50%;
+  bottom:-11px;
+  transform:translateX(-50%);
   width:24px;
   height:2px;
   background:#E40714;
