@@ -1124,194 +1124,110 @@ const sobrePatriciaHtml = `<!doctype html>
   ${renderHeader()}
   ${renderSubNavbar('')}
 
-  <main style="padding: 60px 0;">
-    <div class="max-w-7xl px-4">
-      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
-        <span style="width: 10px; height: 10px; background-color: #E40714;"></span>
-        <span style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 700; text-transform: uppercase; color: #737373;">
-          AUTORIDAD, POSTURA Y TRAYECTORIA
-        </span>
+  <main class="about-page">
+    <section class="about-hero">
+      <div class="about-hero-image">
+        <img src="https://files.leadconnectorhq.com/file/6b2808e44654d871790dbfee/patricia-loaiza-consultora-portada.webp" alt="Patricia Loaiza, consultora de marketing y negocios, junto a piezas de ajedrez" fetchpriority="high" />
       </div>
-      <h1 style="font-size: clamp(32px, 5vw, 48px); font-weight: 900; color: #141414; line-height: 1.15; margin: 0 0 16px; max-width: 900px;">
-        Estrategia, experiencia institucional y criterio tecnológico.
-      </h1>
-      <p style="font-size: 16px; color: #525252; max-width: 800px; line-height: 1.6; margin: 0 0 36px;">
-        30 años de trayectoria profesional desde 1996, incluyendo consultoría en desarrollo territorial y negocios para Red Adelco (2014–2016), CISP (2016–2017) y FAO (2017–2018), además de 9 años en marketing digital y consultoría independiente desde junio de 2017.
-      </p>
+      <div class="about-hero-copy">
+        <span class="about-kicker">CONSULTORA DE NEGOCIOS · MEDELLÍN, COLOMBIA</span>
+        <div class="about-tags"><span>ESTRATEGIA</span><span>TRAYECTORIA</span><span>PRINCIPIOS</span><span>TECNOLOGÍA</span></div>
+        <h1>Patricia Loaiza, consultora de marketing y negocios</h1>
+        <p class="about-lead">Más de 30 años entre empresa, cooperación internacional y consultoría me permiten ayudarte a convertir lo que sabes en un negocio con estrategia, estructura y dirección.</p>
+        <h2>¿Quién es Patricia Loaiza consultora?</h2>
+        <p>Soy administradora de empresas y consultora de marketing y negocios en Medellín. Como Patricia Loaiza consultora, creé la metodología CREA Y MONETIZA para profesionales que saben mucho y necesitan una oferta clara, autoridad visible y un negocio ordenado. Mi trabajo une estrategia, posicionamiento y tecnología para que cada decisión responda a una prioridad real del negocio.</p>
+        <a class="about-cta" href="${PREDIAGNOSTICO_BASE}?utm_source=about&utm_medium=hero&utm_campaign=sobre-patricia" target="_blank" rel="noopener noreferrer">INICIAR EL PREDIAGNÓSTICO ↗</a>
+      </div>
+      <div class="about-quick">
+        <div><span>BASE PROFESIONAL</span><strong>Medellín, Colombia.</strong><p>Consultoría estratégica online para Iberoamérica y España.</p></div>
+        <div><span>CREDENCIALES Y FORMACIÓN</span><ul>
+          <li><strong>Administradora de Empresas</strong> · Universidad Cooperativa de Colombia (2001).</li>
+          <li><strong>Certificación BMS</strong> · En proceso de presentar la certificación en American Business College.</li>
+          <li><strong>Gerencia de proyectos bajo lineamientos PMI</strong> · Diplomado Internacional y formación especializada.</li>
+          <li><strong>Mentora autorizada de Universidad Online</strong> · <a href="https://www.credly.com/users/patricia-loaiza" target="_blank" rel="noopener noreferrer">Insignia verificable en Credly ↗</a>.</li>
+        </ul></div>
+        <div class="about-years"><strong>30 AÑOS</strong><span>DE TRAYECTORIA PROFESIONAL</span><strong>9 AÑOS</strong><span>EN MARKETING DIGITAL Y CONSULTORÍA INDEPENDIENTE</span></div>
+      </div>
+    </section>
 
-      <!-- BLOQUE VISUAL: EXPERIENCIA Y CRITERIO TECNOLÓGICO -->
-      <section aria-label="Experiencia y enfoque de consultoría" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; align-items:stretch; margin:0 0 52px;">
-        <article style="position:relative; min-height:330px; background:#FFFFFF; border:1px solid #D4D4D4; padding:22px 24px 24px; box-shadow:6px 6px 0 #141414; overflow:hidden;">
-          <div style="position:absolute; left:0; top:0; bottom:0; width:6px; background:#E40714;"></div>
-          <div style="display:flex; align-items:center; gap:10px; margin:0 0 10px 4px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace; letter-spacing:.08em; color:#E40714;">01 / EXPERIENCIA</span>
-            <span style="height:1px; background:#E5E5E5; flex:1;"></span>
-          </div>
-          <h2 style="font-size:21px; line-height:1.25; font-weight:900; color:#141414; margin:0 0 8px 4px;">Experiencia y liderazgo profesional</h2>
-          <p style="font-size:13px; line-height:1.55; color:#525252; margin:0 0 12px 4px;">Una trayectoria que integra gestión corporativa, coordinación de proyectos y trabajo con organizaciones y territorios.</p>
-          <div style="height:190px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#F7F7F7 0%,#FFFFFF 70%); overflow:hidden;">
-            <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/16-persona.png" alt="Ilustración 3D que representa experiencia y liderazgo profesional" loading="lazy" style="display:block; width:100%; height:100%; object-fit:contain; object-position:center; padding:5px;" />
-          </div>
-        </article>
-        <article style="position:relative; min-height:330px; background:#141414; border:1px solid #141414; padding:22px 24px 24px; box-shadow:6px 6px 0 #E40714; overflow:hidden; color:#FFFFFF;">
-          <div style="display:flex; align-items:center; gap:10px; margin:0 0 10px 4px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace; letter-spacing:.08em; color:#F87171;">02 / ESTRATEGIA</span>
-            <span style="height:1px; background:#404040; flex:1;"></span>
-          </div>
-          <h2 style="font-size:21px; line-height:1.25; font-weight:900; color:#FFFFFF; margin:0 0 8px 4px;">Estrategia aplicada y criterio tecnológico</h2>
-          <p style="font-size:13px; line-height:1.55; color:#D4D4D4; margin:0 0 12px 4px;">La tecnología y la inteligencia artificial se incorporan como herramientas al servicio de decisiones de negocio bien fundamentadas.</p>
-          <div style="height:190px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#202020 0%,#303030 100%); overflow:hidden;">
-            <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/17-portatil-grafico.png" alt="Ilustración 3D de portátil con gráfico, representando estrategia y tecnología" loading="lazy" style="display:block; width:100%; height:100%; object-fit:contain; object-position:center; padding:5px;" />
-          </div>
-        </article>
-      </section>
-      <style>
-        @media (max-width:760px) {
-          main section[aria-label="Experiencia y enfoque de consultoría"] { grid-template-columns:1fr !important; gap:22px !important; }
-          main section[aria-label="Experiencia y enfoque de consultoría"] article { min-height:0 !important; }
-          main section[aria-label="Experiencia y enfoque de consultoría"] article > div:last-child { height:205px !important; }
-        }
-      </style>
+    <section class="about-section">
+      <span class="about-kicker">TRAYECTORIA INSTITUCIONAL Y DE DIRECCIÓN</span>
+      <h2>Trayectoria de Patricia Loaiza como consultora</h2>
+      <p class="about-section-intro">Una carrera construida en distintos entornos profesionales: empresa, cooperación internacional, desarrollo territorial y consultoría de marketing y negocios.</p>
+      <div class="about-milestones">
+        ${HITOS_EVOLUCION.map((h) => `
+        <article class="about-milestone">
+          <span class="about-card-kicker">${h.organization}${h.period ? ` · ${h.period}` : ''}</span>
+          <h3>${h.role}</h3>
+          <p>${h.scope}</p>
+        </article>`).join('')}
+      </div>
+    </section>
 
-      <!-- Cuadro de Datos Rápidos -->
-      <div style="background-color: #141414; color: #F5F5F5; border: 2px solid #000; padding: 28px; box-shadow: 6px 6px 0px 0px #E40714; margin-bottom: 48px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #262626; padding-bottom: 12px; margin-bottom: 16px;">
-          <span style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 800; color: #f87171; text-transform: uppercase; letter-spacing: 0.05em;">
-            CUADRO DE DATOS RÁPIDOS · PERFIL AUDITADO
-          </span>
-          <span style="font-size: 10px; font-family: 'JetBrains Mono', monospace; color: #A3A3A3;">
-            VERIFICACIÓN DISPONIBLE
-          </span>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; font-size: 13px;">
-          <div>
-            <strong style="color: #A3A3A3; font-size: 11px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; display: block; margin-bottom: 4px;">BASE PROFESIONAL</strong>
-            <p style="margin: 0; font-weight: 700; color: #FFF;">Medellín, Colombia.</p>
-            <span style="font-size: 11px; color: #A3A3A3;">Atención y consultoría estratégica en Iberoamérica y España.</span>
-          </div>
-          <div style="grid-column: span 2;">
-            <strong style="color: #A3A3A3; font-size: 11px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; display: block; margin-bottom: 6px;">CREDENCIALES Y FORMACIÓN</strong>
-            <ul style="list-style: none; padding: 0; margin: 0; font-size: 12px; line-height: 1.6; color: #E5E5E5;">
-              <li style="margin-bottom: 6px; display: flex; align-items: flex-start; gap: 8px;">
-                <span style="width: 5px; height: 5px; background-color: #E40714; margin-top: 6px; flex-shrink: 0;"></span>
-                <span><strong style="color: #FFF;">Administradora de Empresas</strong> <span style="color: #A3A3A3; font-size: 11px;">· Graduada en 2001 (Universidad Cooperativa de Colombia)</span></span>
-              </li>
-              <li style="margin-bottom: 6px; display: flex; align-items: flex-start; gap: 8px;">
-                <span style="width: 5px; height: 5px; background-color: #E40714; margin-top: 6px; flex-shrink: 0;"></span>
-                <span><strong style="color: #FFF;">Certificación BMS (Business Marketing Strategy)</strong> <span style="color: #D4D4D4; font-size: 11px;">· En proceso de presentar la certificación en American Business College (<em style="color: #FBBF24;">En proceso</em>)</span></span>
-              </li>
-              <li style="margin-bottom: 6px; display: flex; align-items: flex-start; gap: 8px;">
-                <span style="width: 5px; height: 5px; background-color: #E40714; margin-top: 6px; flex-shrink: 0;"></span>
-                <span><strong style="color: #FFF;">Gerencia de proyectos bajo lineamientos PMI</strong> <span style="color: #D4D4D4; font-size: 11px;">· Diplomado Internacional (Asturias) y Experto en Gestión de Proyectos (IEP)</span></span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 8px;">
-                <span style="width: 5px; height: 5px; background-color: #E40714; margin-top: 6px; flex-shrink: 0;"></span>
-                <span><strong style="color: #FFF;">Mentora autorizada de Universidad Online</strong> <a href="https://www.credly.com/users/patricia-loaiza" target="_blank" rel="noopener noreferrer" style="color: #f87171; text-decoration: underline; font-weight: 700; font-family: 'JetBrains Mono', monospace; font-size: 11px;">[Verificar insignia en Credly ↗]</a></span>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div style="margin-top: 16px; pt-2; border-top: 1px solid #262626; display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-family: 'JetBrains Mono', monospace; padding-top: 12px;">
-          <span style="color: #D4D4D4;"><strong>TRAYECTORIA:</strong> Trayectoria profesional desde 1996; consultoría territorial y de negocios para Red Adelco, CISP y FAO; desde junio de 2017, consultoría independiente en marketing digital y negocios.</span>
-          <strong style="color: #f87171;">30 AÑOS DE TRAYECTORIA · 9 EN MARKETING DIGITAL</strong>
+    <section class="about-values-band">
+      <div class="about-quote">
+        <span class="about-kicker">POSTURA PROFESIONAL</span>
+        <blockquote>“No vendo lo que la persona cree que necesita. Le muestro, a partir de lo que encontramos en su diagnóstico, qué necesita resolver primero y cómo puedo ayudarla a hacerlo.”</blockquote>
+        <div class="about-sign"><img src="../assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" alt="Patricia Loaiza" /><div><strong>PATRICIA LOAIZA</strong><span>CONSULTORA DE NEGOCIOS</span></div></div>
+      </div>
+      <div class="about-principles">
+        <span class="about-kicker">CUATRO PRINCIPIOS DE MI CONSULTORÍA</span>
+        <div class="about-principle-grid">
+          ${CONSULTING_PRINCIPLES.map((pr) => `
+          <article><span>${pr.number} · ${pr.tagline || 'PRINCIPIO'}</span><h3>${pr.title}</h3><p>${pr.description}</p><em>“${pr.quote}”</em></article>`).join('')}
         </div>
       </div>
+    </section>
 
-      <!-- Postura Quote & Principles -->
-      <div style="display: grid; grid-template-columns: 1fr; gap: 32px; margin-bottom: 50px;" class="grid-2-col">
-        <div style="background-color: #FFF; border: 2px solid #141414; padding: 32px; box-shadow: 6px 6px 0px 0px #141414;">
-          <span style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 700; text-transform: uppercase; color: #404040; display: block; margin-bottom: 12px;">
-            POSTURA OFICIAL
-          </span>
-          <blockquote style="font-size: 20px; font-weight: 800; color: #141414; line-height: 1.4; margin: 0 0 24px; font-style: italic;">
-            “No vendo lo que la persona cree que necesita. Le muestro, a partir de lo que encontramos en su diagnóstico, qué necesita resolver primero y cómo puedo ayudarla a hacerlo.”
-          </blockquote>
-          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #E5E5E5; padding-top: 16px;">
-            <img src="../assets/aistudio/Patri_Medio_cuerpo_web_745a0efc.webp" alt="Patricia Loaiza" width="48" height="48" loading="lazy" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid #E40714;" />
-            <div>
-              <strong style="font-size: 13px; font-family: 'JetBrains Mono', monospace; font-weight: 900; display: block; color: #141414;">PATRICIA LOAIZA</strong>
-              <span style="font-size: 11px; color: #404040; font-family: 'JetBrains Mono', monospace; font-weight: 600;">CONSULTORA DE NEGOCIOS</span>
-            </div>
-          </div>
-        </div>
-
-        <div style="background-color: #FFF; border: 1px solid #D4D4D4; padding: 28px;">
-          <strong style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 900; text-transform: uppercase; color: #141414; display: block; margin-bottom: 16px;">
-            CUATRO PRINCIPIOS INQUEBRANTABLES DE CONSULTORÍA:
-          </strong>
-          <div style="display: flex; flex-direction: column; gap: 16px;">
-            ${CONSULTING_PRINCIPLES.map((pr) => `
-            <div style="background-color: #FAFAFA; border: 1px solid #E5E5E5; padding: 14px;">
-              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
-                <span style="font-family: 'JetBrains Mono', monospace; font-weight: 900; color: #E40714; font-size: 12px;">${pr.number}</span>
-                <strong style="font-size: 12px; color: #141414;">${pr.title}</strong>
-              </div>
-              <p style="font-size: 11px; color: #525252; margin: 0 0 6px; line-height: 1.4;">${pr.description}</p>
-              <em style="font-size: 10px; font-family: 'JetBrains Mono', monospace; color: #737373;">"${pr.quote}"</em>
-            </div>
-            `).join('')}
-          </div>
-        </div>
+    <section class="about-section about-services">
+      <span class="about-kicker">SERVICIOS DE CONSULTORÍA</span>
+      <h2>Cómo puedo ayudarte</h2>
+      <p class="about-section-intro">Como Patricia Loaiza consultora de marketing y negocios en Medellín, acompaño a profesionales y negocios de servicios a tomar decisiones y construir una estructura coherente. Puedes conocer cada servicio y elegir el acompañamiento que responda a tu prioridad.</p>
+      <div class="about-service-grid">
+        ${PILARES_FULL_DETAIL.map((p) => {
+          const url = ({'pilar-1':'estrategia-de-negocio.html','pilar-2':'marca-personal.html','pilar-3':'sistema-de-contenidos.html','pilar-4':'dia-de-negocios-digitales.html','pilar-5':'ecosistema-digital.html'} as Record<string,string>)[p.id];
+          return `<a class="about-service" href="./${url}"><span>PILAR ${p.number} · ${p.commercialName}</span><h3>${p.subname}</h3><p>${p.tagline}</p><b>Conocer el servicio ↗</b></a>`;
+        }).join('')}
       </div>
+    </section>
 
-      <!-- Trayectoria Institucional -->
-      <div style="background-color: #FFF; border: 1px solid #D4D4D4; padding: 36px; margin-bottom: 50px;">
-        <span style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 700; text-transform: uppercase; color: #737373; display: block; margin-bottom: 8px;">
-          TRAYECTORIA INSTITUCIONAL Y DE DIRECCIÓN
-        </span>
-        <h3 style="font-size: 24px; font-weight: 900; color: #141414; margin: 0 0 24px;">
-          Envergadura y roles de liderazgo comprobados
-        </h3>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-          ${HITOS_EVOLUCION.map((h) => `
-          <div style="background-color: #FAFAFA; border: 1px solid #E5E5E5; padding: 20px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-              <span style="font-size: 10px; font-family: 'JetBrains Mono', monospace; font-weight: 800; color: #991B1B; text-transform: uppercase;">
-                ${h.organization}
-              </span>
-            </div>
-            <strong style="font-size: 13px; color: #141414; display: block; margin-bottom: 6px;">
-              ${h.role}
-            </strong>
-            <p style="font-size: 11px; color: #525252; line-height: 1.5; margin: 0; white-space: pre-line;">
-              ${h.scope}
-            </p>
-          </div>
-          `).join('')}
-        </div>
+    <section class="about-section about-education">
+      <span class="about-kicker">FORMACIÓN ACADÉMICA Y CREDENCIALES OFICIALES</span>
+      <h2>Formación y credenciales de Patricia Loaiza</h2>
+      <div class="about-education-grid">
+        ${FORMACION_ACADEMICA.map((fa) => `
+        <article><span>${fa.year || 'FORMACIÓN'}</span><h3>${fa.title}</h3><p>${fa.institution}</p>${fa.status ? `<small>${fa.status}</small>` : ''}${fa.credentialUrl ? `<a href="${fa.credentialUrl}" target="_blank" rel="noopener noreferrer">Verificar credencial ↗</a>` : ''}</article>`).join('')}
       </div>
+      <p class="about-note">Las credenciales se presentan según su estado: títulos obtenidos, formación complementaria y certificaciones en proceso.</p>
+    </section>
 
-      <!-- Formación Académica -->
-      <div style="background-color: #FFF; border: 1px solid #D4D4D4; padding: 36px; margin-bottom: 50px;">
-        <span style="font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 700; text-transform: uppercase; color: #737373; display: block; margin-bottom: 8px;">
-          FORMACIÓN ACADÉMICA Y CREDENCIALES
-        </span>
-        <h3 style="font-size: 20px; font-weight: 900; color: #141414; margin: 0 0 20px;">
-          Rigor académico y acreditaciones oficiales
-        </h3>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
-          ${FORMACION_ACADEMICA.map((fa) => `
-          <div style="background-color: #FAFAFA; border: 1px solid #E5E5E5; padding: 16px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-              <span style="font-size: 10px; font-family: 'JetBrains Mono', monospace; font-weight: 700; color: #991B1B; text-transform: uppercase;">
-                ${fa.year || 'TITULACIÓN'}
-              </span>
-              ${fa.status ? `<span style="font-size: 9px; font-family: 'JetBrains Mono', monospace; font-weight: 700; padding: 1px 4px; border-radius: 2px; ${fa.status === 'En proceso' ? 'background: #FEF3C7; color: #92400E;' : 'background: #D1FAE5; color: #065F46;'}">${fa.status}</span>` : ''}
-            </div>
-            <strong style="font-size: 12px; color: #141414; display: block; margin-bottom: 4px;">
-              ${fa.title}
-            </strong>
-            <span style="font-size: 11px; color: #737373; display: block;">
-              ${fa.institution}
-            </span>
-            ${fa.credentialUrl ? `<a href="${fa.credentialUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 8px; font-size: 10px; font-family: 'JetBrains Mono', monospace; color: #E40714; font-weight: 700;">Verificar en Credly ↗</a>` : ''}
-          </div>
-          `).join('')}
-        </div>
-      </div>
-    </div>
+    <section class="about-faq">
+      <span class="about-kicker">CONOCE MI TRABAJO</span><h2>Preguntas sobre Patricia Loaiza consultora</h2>
+      <details><summary>¿Quién es Patricia Loaiza?</summary><p>Patricia Loaiza es consultora de marketing y negocios, administradora de empresas y creadora de la metodología CREA Y MONETIZA.</p></details>
+      <details><summary>¿Qué experiencia tiene Patricia Loaiza como consultora?</summary><p>Cuenta con 30 años de trayectoria profesional desde 1996, experiencia corporativa, consultoría para organizaciones como Red Adelco, CISP y FAO, y consultoría independiente en marketing digital y negocios desde junio de 2017.</p></details>
+      <details><summary>¿A quién ayuda Patricia Loaiza?</summary><p>A profesionales y negocios de servicios que desean estructurar su oferta, fortalecer su posicionamiento y construir un sistema de negocio coherente.</p></details>
+      <details><summary>¿Dónde presta sus servicios Patricia Loaiza?</summary><p>Su base profesional está en Medellín, Colombia, y ofrece consultoría online para Iberoamérica y España.</p></details>
+      <details><summary>¿Qué es la metodología CREA Y MONETIZA?</summary><p>Es la metodología propia de Patricia Loaiza para orientar el diagnóstico, la estrategia y el desarrollo de activos de negocio de acuerdo con las prioridades de cada cliente.</p></details>
+      <details><summary>¿Cómo empieza una consultoría con Patricia Loaiza?</summary><p>El primer paso es completar el prediagnóstico oficial. Sus respuestas permiten identificar prioridades antes de conversar sobre el acompañamiento adecuado.</p></details>
+    </section>
+
+    <section class="about-final-cta"><h2>¿Tu experiencia necesita estructura?</h2><p>Patricia Loaiza · Consultora de marketing y negocios · Medellín, Colombia.</p><a class="about-cta" href="${PREDIAGNOSTICO_BASE}?utm_source=about&utm_medium=footer&utm_campaign=sobre-patricia" target="_blank" rel="noopener noreferrer">INICIAR EL PREDIAGNÓSTICO ↗</a></section>
   </main>
-
+  <style>
+    .about-page{padding:36px 0 0;background:#f7f7f7}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{max-width:1180px;margin:0 auto 54px;padding-left:28px;padding-right:28px}
+    .about-hero{background:#fff;padding-top:28px;padding-bottom:30px}.about-hero-image{height:clamp(230px,34vw,440px);overflow:hidden;border:1px solid #bdb5b1;border-right:5px solid #E40714;border-bottom:5px solid #E40714;background:#f2e9e6}.about-hero-image img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 42%}
+    .about-hero-copy{max-width:920px;margin:22px auto 26px}.about-kicker,.about-card-kicker{display:block;font:800 10px 'JetBrains Mono',monospace;letter-spacing:.09em;color:#B2030A;text-transform:uppercase;margin-bottom:10px}
+    .about-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.about-tags span{font:700 9px 'JetBrains Mono',monospace;color:#555;border:1px solid #ddd;padding:5px 8px}
+    .about-hero h1{font-size:clamp(28px,4vw,43px);line-height:1.12;letter-spacing:-.035em;color:#141414;margin:0 0 14px;font-weight:900}.about-lead{font-size:17px!important;line-height:1.65!important;font-weight:500;color:#383838!important}.about-hero-copy h2{font-size:19px;margin:18px 0 5px}.about-hero-copy p{font-size:14px;line-height:1.75;color:#525252;margin:0 0 10px}
+    .about-cta{display:inline-flex;margin-top:12px;background:#E40714;color:#fff;text-decoration:none;padding:12px 18px;font:800 10px 'JetBrains Mono',monospace;letter-spacing:.04em}.about-quick{background:#141414;color:#fff;border:2px solid #141414;border-right:5px solid #E40714;border-bottom:5px solid #E40714;padding:24px;display:grid;grid-template-columns:.85fr 2fr .8fr;gap:24px}.about-quick span{display:block;font:700 9px 'JetBrains Mono',monospace;color:#f18b91;letter-spacing:.06em;margin-bottom:7px}.about-quick strong{font-size:14px}.about-quick p,.about-quick li{font-size:11px;line-height:1.65;color:#ddd}.about-quick ul{padding-left:16px;margin:5px 0}.about-quick a{color:#ff9298}.about-years{border-left:1px solid #444;padding-left:20px}.about-years strong{display:block;font-size:23px;color:#fff;margin-top:3px}.about-years span{font-size:9px!important;color:#bbb!important}
+    .about-section{padding-top:10px}.about-section h2,.about-faq h2{font-size:clamp(23px,3vw,31px);line-height:1.2;margin:0 0 12px;color:#141414;font-weight:900}.about-section-intro{font-size:14px;line-height:1.7;color:#555;max-width:900px;margin:0 0 22px}.about-milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.about-milestone{background:#fff;border:1px solid #e3e3e3;padding:20px;min-height:190px}.about-milestone h3{font-size:14px;line-height:1.4;margin:0 0 9px}.about-milestone p{font-size:11px;line-height:1.65;color:#555;margin:0;white-space:pre-line}
+    .about-values-band{background:#f0f0f0;padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:stretch}.about-quote{background:#fff;border:1px solid #ccc;padding:24px;box-shadow:4px 4px 0 #141414}.about-quote blockquote{font-size:clamp(17px,2vw,22px);font-weight:800;line-height:1.45;color:#141414;margin:12px 0 22px}.about-sign{border-top:1px solid #eee;padding-top:14px;display:flex;gap:10px;align-items:center}.about-sign img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #E40714}.about-sign strong,.about-sign span{display:block;font:800 9px 'JetBrains Mono',monospace}.about-sign span{font-size:8px;color:#666;margin-top:4px}.about-principles{background:#fff;padding:22px;border:1px solid #ddd}.about-principle-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.about-principle-grid article{background:#fafafa;border:1px solid #e7e7e7;padding:14px}.about-principle-grid article>span{font:800 9px 'JetBrains Mono',monospace;color:#B2030A}.about-principle-grid h3{font-size:13px;margin:7px 0}.about-principle-grid p{font-size:10px;line-height:1.55;color:#555;margin:0 0 7px}.about-principle-grid em{font-size:9px;color:#777}
+    .about-service-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.about-service{display:flex;flex-direction:column;min-height:210px;background:#fff;border:1px solid #ddd;padding:15px;text-decoration:none;color:#141414}.about-service>span{font:800 8px 'JetBrains Mono',monospace;color:#B2030A}.about-service h3{font-size:14px;line-height:1.35;margin:12px 0 8px}.about-service p{font-size:10px;line-height:1.55;color:#555;margin:0 0 14px}.about-service b{font:800 9px 'JetBrains Mono',monospace;color:#E40714;margin-top:auto}.about-service:hover{border-color:#E40714;transform:translateY(-2px)}
+    .about-education{background:#fff;padding-top:26px;padding-bottom:28px;border:1px solid #e5e5e5}.about-education-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.about-education-grid article{background:#fafafa;border:1px solid #eee;padding:15px;min-height:135px}.about-education-grid article>span{font:800 9px 'JetBrains Mono',monospace;color:#B2030A}.about-education-grid h3{font-size:12px;line-height:1.4;margin:8px 0 5px}.about-education-grid p{font-size:10px;line-height:1.5;color:#666;margin:0}.about-education-grid small{display:inline-block;margin-top:8px;color:#8a5a00;font-size:9px}.about-education-grid a{display:block;margin-top:8px;font:700 9px 'JetBrains Mono',monospace;color:#E40714}.about-note{font-size:10px;color:#777;margin-top:16px}
+    .about-faq{background:#f0f0f0;padding-top:28px;padding-bottom:30px}.about-faq details{background:#fff;border:1px solid #ddd;margin:7px 0;padding:13px 16px}.about-faq summary{font-size:12px;font-weight:700;color:#222}.about-faq details p{font-size:11px;line-height:1.6;color:#555;margin:10px 0 0}.about-final-cta{background:#141414;color:#fff;padding-top:25px;padding-bottom:30px;margin-bottom:0!important}.about-final-cta h2{font-size:24px;margin:0 0 5px}.about-final-cta p{font-size:11px;color:#ccc;margin:0}
+    @media(max-width:900px){.about-quick{grid-template-columns:1fr 1.6fr}.about-years{grid-column:1/-1;border-left:0;border-top:1px solid #444;padding:12px 0 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.about-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}.about-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-education-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.about-page{padding-top:18px}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{padding-left:16px;padding-right:16px;margin-bottom:28px}.about-hero{padding-top:16px}.about-hero-image{height:230px}.about-quick{grid-template-columns:1fr;padding:18px;gap:15px}.about-years{grid-column:auto}.about-values-band{grid-template-columns:1fr}.about-principle-grid,.about-milestones,.about-service-grid,.about-education-grid{grid-template-columns:1fr}.about-service{min-height:0}.about-milestone{min-height:0}.about-hero-copy{margin:18px auto}.about-lead{font-size:15px!important}}
+  </style>
   ${renderFooter()}
 </body>
 </html>`;
