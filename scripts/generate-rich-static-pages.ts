@@ -538,14 +538,14 @@ PILARES_FULL_DETAIL.forEach((pilar, index) => {
   <meta property="og:url" content="${BASE_URL}/pages/${fileName}" />
   <meta property="og:title" content="${pilar.commercialName} | Patricia Loaiza" />
   <meta property="og:description" content="${pilar.subname.replace(/[.!?\\s]+$/, '')} ${pilar.tagline}" />
-  <meta property="og:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp" />
+  <meta property="og:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-banner-horizontal.webp" />
   <meta property="og:site_name" content="Patricia Loaiza · Consultora de Marketing y Negocios" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${pilar.commercialName} | Patricia Loaiza" />
   <meta name="twitter:description" content="${pilar.subname.replace(/[.!?\\s]+$/, '')} ${pilar.tagline}" />
-  <meta name="twitter:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp" />
+  <meta name="twitter:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-banner-horizontal.webp" />
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -1110,14 +1110,14 @@ const sobrePatriciaHtml = `<!doctype html>
   <meta property="og:url" content="${BASE_URL}/pages/sobre-patricia.html" />
   <meta property="og:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
   <meta property="og:description" content="30 años de trayectoria profesional; consultoría en desarrollo territorial y negocios para Red Adelco, CISP y FAO; 9 años de consultoría independiente en marketing digital y negocios." />
-  <meta property="og:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp" />
+  <meta property="og:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-banner-horizontal.webp" />
   <meta property="og:site_name" content="Patricia Loaiza · Consultora de Marketing y Negocios" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sobre Patricia Loaiza · Trayectoria, Postura y Credenciales" />
   <meta name="twitter:description" content="30 años de trayectoria profesional desde 1996; consultoría en desarrollo territorial y negocios para Red Adelco, CISP y FAO; 9 años en marketing digital y consultoría independiente desde junio de 2017." />
-  <meta name="twitter:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp" />
+  <meta name="twitter:image" content="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-banner-horizontal.webp" />
   <style>${COMMON_CSS}</style>
 </head>
 <body>
@@ -1127,7 +1127,7 @@ const sobrePatriciaHtml = `<!doctype html>
   <main class="about-page">
     <section class="about-hero">
       <div class="about-hero-image">
-        <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp" alt="Patricia Loaiza, consultora de marketing y negocios, junto a piezas de ajedrez" fetchpriority="high" />
+        <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-banner-horizontal.webp" alt="Patricia Loaiza, consultora de marketing y negocios, junto a piezas de ajedrez" fetchpriority="high" />
       </div>
       <div class="about-hero-copy">
         <span class="about-kicker">CONSULTORA DE NEGOCIOS · MEDELLÍN, COLOMBIA</span>
@@ -1215,7 +1215,7 @@ const sobrePatriciaHtml = `<!doctype html>
   </main>
   <style>
     .about-page{padding:36px 0 0;background:#f7f7f7}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{max-width:1180px;margin:0 auto 54px;padding-left:28px;padding-right:28px}
-    .about-hero{background:#fff;padding-top:24px;padding-bottom:30px}.about-hero-image{height:clamp(210px,23vw,300px);max-width:100%;overflow:hidden;border:1px solid #bdb5b1;border-right:4px solid #E40714;border-bottom:4px solid #E40714;background:#f2e9e6;display:flex;align-items:center;justify-content:center}.about-hero-image img{width:100%;height:100%;max-width:100%;display:block;object-fit:contain;object-position:center;background:#f2e9e6}
+    .about-hero{background:#fff;padding-top:24px;padding-bottom:30px}.about-hero-image{width:100%;aspect-ratio:3/1;height:auto;max-height:390px;max-width:100%;overflow:hidden;border:1px solid #bdb5b1;border-right:4px solid #E40714;border-bottom:4px solid #E40714;background:#f2e9e6;display:block}.about-hero-image img{width:100%;height:100%;max-width:100%;display:block;object-fit:cover;object-position:center 48%;background:#f2e9e6}
     .about-hero-copy{max-width:920px;margin:22px auto 26px}.about-kicker,.about-card-kicker{display:flex;align-items:center;gap:8px;font:800 10px 'JetBrains Mono',monospace;letter-spacing:.09em;color:#B2030A;text-transform:uppercase;margin-bottom:10px}.about-kicker:before{content:'✦';display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px;border-radius:50%;background:#E40714;color:#fff;font:700 11px Arial;letter-spacing:0}.about-card-kicker:before{content:'◆';color:#E40714;font-size:9px}
     .about-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.about-tags span{font:700 9px 'JetBrains Mono',monospace;color:#555;border:1px solid #ddd;padding:5px 8px}
     .about-hero h1{font-size:clamp(28px,4vw,43px);line-height:1.12;letter-spacing:-.035em;color:#141414;margin:0 0 14px;font-weight:900}.about-lead{font-size:17px!important;line-height:1.65!important;font-weight:500;color:#383838!important}.about-hero-copy h2{font-size:19px;margin:18px 0 5px}.about-hero-copy p{font-size:14px;line-height:1.75;color:#525252;margin:0 0 10px}
@@ -1226,7 +1226,7 @@ const sobrePatriciaHtml = `<!doctype html>
     .about-education{background:#fff;padding-top:26px;padding-bottom:28px;border:1px solid #e5e5e5}.about-education-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.about-education-grid article{position:relative;background:#fafafa;border:1px solid #eee;border-top:3px solid #E40714;padding:42px 15px 15px;min-height:135px}.about-education-grid article:before{content:'▣';position:absolute;left:15px;top:12px;color:#E40714;font-size:19px}.about-education-grid article>span{font:800 9px 'JetBrains Mono',monospace;color:#B2030A}.about-education-grid h3{font-size:12px;line-height:1.4;margin:8px 0 5px}.about-education-grid p{font-size:10px;line-height:1.5;color:#666;margin:0}.about-education-grid small{display:inline-block;margin-top:8px;color:#8a5a00;font-size:9px}.about-education-grid a{display:block;margin-top:8px;font:700 9px 'JetBrains Mono',monospace;color:#E40714}.about-note{font-size:10px;color:#777;margin-top:16px}
     .about-faq{background:#f0f0f0;padding-top:28px;padding-bottom:30px}.about-faq details{background:#fff;border:1px solid #ddd;margin:7px 0;padding:13px 16px}.about-faq summary{font-size:12px;font-weight:700;color:#222}.about-faq details p{font-size:11px;line-height:1.6;color:#555;margin:10px 0 0}.about-final-cta{background:#141414;color:#fff;padding-top:25px;padding-bottom:30px;margin-bottom:0!important}.about-final-cta h2{font-size:24px;margin:0 0 5px}.about-final-cta p{font-size:11px;color:#ccc;margin:0}
     @media(max-width:900px){.about-quick{grid-template-columns:1fr 1.6fr}.about-years{grid-column:1/-1;border-left:0;border-top:1px solid #444;padding:12px 0 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.about-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}.about-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-education-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:640px){.about-page{padding-top:18px}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{padding-left:16px;padding-right:16px;margin-bottom:28px}.about-hero{padding-top:16px}.about-hero-image{height:230px}.about-quick{grid-template-columns:1fr;padding:18px;gap:15px}.about-years{grid-column:auto}.about-values-band{grid-template-columns:1fr}.about-principle-grid,.about-milestones,.about-service-grid,.about-education-grid{grid-template-columns:1fr}.about-service{min-height:0}.about-milestone{min-height:0}.about-hero-copy{margin:18px auto}.about-lead{font-size:15px!important}}
+    @media(max-width:640px){.about-hero-image{aspect-ratio:16/9;max-height:260px}.about-page{padding-top:18px}.about-page .about-hero,.about-page .about-section,.about-page .about-values-band,.about-page .about-faq,.about-page .about-final-cta{padding-left:16px;padding-right:16px;margin-bottom:28px}.about-hero{padding-top:16px}.about-hero-image{height:230px}.about-quick{grid-template-columns:1fr;padding:18px;gap:15px}.about-years{grid-column:auto}.about-values-band{grid-template-columns:1fr}.about-principle-grid,.about-milestones,.about-service-grid,.about-education-grid{grid-template-columns:1fr}.about-service{min-height:0}.about-milestone{min-height:0}.about-hero-copy{margin:18px auto}.about-lead{font-size:15px!important}}
   </style>
   ${renderFooter()}
 </body>
