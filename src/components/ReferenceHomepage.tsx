@@ -27,7 +27,7 @@ const ART = {
   product: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/Pilar-4-Jornada-de-Negocio-Digital-set-8.jpg',
   system: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/Pilar-5-Ecosistema-Digital-Llave-en-Mano-set-8.jpg',
   diagnosis: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-prediagnostico-consultoria-sin-logo.png',
-  method: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-metodologia-crea-y-monetiza.webp',
+  method: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/metodologia-crea-y-monetiza-patricia-loaiza.png',
   methodInfographic: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/crea-y-monetiza-metologia-patricia-loaiza.png',
   compass: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png',
   handshake: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/lo-hacemos-juntos.png',
