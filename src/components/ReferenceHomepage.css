@@ -1103,12 +1103,12 @@
 }
 .rh-method-infographic{
   margin:0;
-  background:#fff;
-  border:1px solid #eadbd4;
-  border-radius:13px;
-  padding:12px;
-  box-shadow:0 14px 35px #5f2c200e;
-  overflow:hidden;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:0;
+  box-shadow:none;
+  overflow:visible;
 }
 .rh-method-infographic img{
   display:block;
@@ -1117,7 +1117,8 @@
   aspect-ratio:3 / 2;
   object-fit:contain;
   object-position:center;
-  background:#fff;
+  background:transparent;
+  mix-blend-mode:multiply;
 }
 .rh-method-infographic figcaption{
   margin:3px 4px 1px;
