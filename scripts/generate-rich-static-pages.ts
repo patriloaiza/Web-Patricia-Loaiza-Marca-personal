@@ -1139,6 +1139,40 @@ const sobrePatriciaHtml = `<!doctype html>
         30 años de trayectoria profesional desde 1996, incluyendo consultoría en desarrollo territorial y negocios para Red Adelco (2014–2016), CISP (2016–2017) y FAO (2017–2018), además de 9 años en marketing digital y consultoría independiente desde junio de 2017.
       </p>
 
+      <!-- BLOQUE VISUAL: EXPERIENCIA Y CRITERIO TECNOLÓGICO -->
+      <section aria-label="Experiencia y enfoque de consultoría" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; align-items:stretch; margin:0 0 52px;">
+        <article style="position:relative; min-height:330px; background:#FFFFFF; border:1px solid #D4D4D4; padding:22px 24px 24px; box-shadow:6px 6px 0 #141414; overflow:hidden;">
+          <div style="position:absolute; left:0; top:0; bottom:0; width:6px; background:#E40714;"></div>
+          <div style="display:flex; align-items:center; gap:10px; margin:0 0 10px 4px;">
+            <span style="font:800 10px 'JetBrains Mono',monospace; letter-spacing:.08em; color:#E40714;">01 / EXPERIENCIA</span>
+            <span style="height:1px; background:#E5E5E5; flex:1;"></span>
+          </div>
+          <h2 style="font-size:21px; line-height:1.25; font-weight:900; color:#141414; margin:0 0 8px 4px;">Experiencia y liderazgo profesional</h2>
+          <p style="font-size:13px; line-height:1.55; color:#525252; margin:0 0 12px 4px;">Una trayectoria que integra gestión corporativa, coordinación de proyectos y trabajo con organizaciones y territorios.</p>
+          <div style="height:190px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#F7F7F7 0%,#FFFFFF 70%); overflow:hidden;">
+            <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/16-persona.png" alt="Ilustración 3D que representa experiencia y liderazgo profesional" loading="lazy" style="display:block; width:100%; height:100%; object-fit:contain; object-position:center; padding:5px;" />
+          </div>
+        </article>
+        <article style="position:relative; min-height:330px; background:#141414; border:1px solid #141414; padding:22px 24px 24px; box-shadow:6px 6px 0 #E40714; overflow:hidden; color:#FFFFFF;">
+          <div style="display:flex; align-items:center; gap:10px; margin:0 0 10px 4px;">
+            <span style="font:800 10px 'JetBrains Mono',monospace; letter-spacing:.08em; color:#F87171;">02 / ESTRATEGIA</span>
+            <span style="height:1px; background:#404040; flex:1;"></span>
+          </div>
+          <h2 style="font-size:21px; line-height:1.25; font-weight:900; color:#FFFFFF; margin:0 0 8px 4px;">Estrategia aplicada y criterio tecnológico</h2>
+          <p style="font-size:13px; line-height:1.55; color:#D4D4D4; margin:0 0 12px 4px;">La tecnología y la inteligencia artificial se incorporan como herramientas al servicio de decisiones de negocio bien fundamentadas.</p>
+          <div style="height:190px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#202020 0%,#303030 100%); overflow:hidden;">
+            <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/17-portatil-grafico.png" alt="Ilustración 3D de portátil con gráfico, representando estrategia y tecnología" loading="lazy" style="display:block; width:100%; height:100%; object-fit:contain; object-position:center; padding:5px;" />
+          </div>
+        </article>
+      </section>
+      <style>
+        @media (max-width:760px) {
+          main section[aria-label="Experiencia y enfoque de consultoría"] { grid-template-columns:1fr !important; gap:22px !important; }
+          main section[aria-label="Experiencia y enfoque de consultoría"] article { min-height:0 !important; }
+          main section[aria-label="Experiencia y enfoque de consultoría"] article > div:last-child { height:205px !important; }
+        }
+      </style>
+
       <!-- Cuadro de Datos Rápidos -->
       <div style="background-color: #141414; color: #F5F5F5; border: 2px solid #000; padding: 28px; box-shadow: 6px 6px 0px 0px #E40714; margin-bottom: 48px;">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #262626; padding-bottom: 12px; margin-bottom: 16px;">
