@@ -21,7 +21,7 @@ interface ReferenceHomepageProps {
 const ART = {
   hero: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp',
   chess: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-estrategia-de-negocio.webp',
-  strategy: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-01-estrategia-3d.png',
+  strategy: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/resultado-base-dirigir.png',
   authority: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-02-autoridad-3d.png',
   demand: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/pilar-03-contenidos-3d.png',
   product: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/Pilar-4-Jornada-de-Negocio-Digital-set-8.jpg',
@@ -30,7 +30,7 @@ const ART = {
   method: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-metodologia-crea-y-monetiza.webp',
   methodInfographic: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/crea-y-monetiza-metologia-patricia-loaiza.png',
   compass: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/portada-editorial-jornada-negocios-digitales.png',
-  handshake: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/01-portada-como-vender-sin-presionar-al-cliente-v2.png',
+  handshake: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/lo-hacemos-juntos.png',
   contentSystem: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/sistema-de-contenidos-con-ia-estrategia-editorial.webp',
   clientSystem: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/25-portada-como-organizar-mis-clientes-patricia-loaiza-scaled.jpg',
   ghl: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/implementacion-gohighlevel-embudo-crm.webp'
