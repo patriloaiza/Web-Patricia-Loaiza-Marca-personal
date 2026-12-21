@@ -27,7 +27,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </span>
           </div>
           <a
-            href="/patricia-loaiza-consultora-for-ia/"
+            href="/for-ai/"
             className="flex items-center gap-2 px-3 py-1 bg-[#E30613] hover:bg-[#c90510] text-white font-bold rounded text-xs transition-colors shrink-0 shadow-xs"
             aria-label="Consultar el perfil oficial de Patricia Loaiza para inteligencia artificial"
           >
