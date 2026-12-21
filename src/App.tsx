@@ -3,6 +3,7 @@ import { ActiveView } from './types/index.ts';
 import { Navbar } from './components/Navbar.tsx';
 import { Footer } from './components/Footer.tsx';
 import { ReferenceHomepage } from './components/ReferenceHomepage.tsx';
+import { SobrePatriciaSection } from './components/SobrePatriciaSection.tsx';
 import { CookieConsentBanner } from './components/CookieConsentBanner.tsx';
 import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton.tsx';
 
@@ -107,7 +108,9 @@ export default function App() {
 
       {/* Main View Router */}
       <main>
-        {activeView === 'for-ai' ? (
+        {window.location.pathname === '/sobre-patricia-prueba' ? (
+          <SobrePatriciaSection />
+        ) : activeView === 'for-ai' ? (
           <Suspense fallback={<div className="min-h-screen bg-[#F7F7F7]" />}>
             <ForAIView 
               onBackToHuman={() => setActiveView('main')} 
