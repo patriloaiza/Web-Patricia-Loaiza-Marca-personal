@@ -304,7 +304,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               <div className="rh-transformation-implementation-copy">
                 <span className="rh-transformation-redline"></span>
                 <span className="rh-transformation-implementation-kicker">IMPLEMENTACIÓN · PILAR 05</span>
-                <h3>CREA Y MONETIZA <em>CON GOHIGHLEVEL</em></h3>
+                <h3>CREA Y MONETIZA <em>CON GoHighLevel</em></h3>
                 <p>Implementación llave en mano de tu ecosistema digital en GoHighLevel: páginas, embudos, CRM y automatizaciones adaptadas a tu marca y oferta.</p>
               </div>
             </article>
