@@ -40,13 +40,13 @@
 - Problema que resuelve: Bloqueo creativo, publicaciones sin retorno comercial o falta de tiempo.
 - Entregables tangibles: Auditoría de contenidos, Estrategia Dual, Documento maestro de voz de marca (brand-voice.md), Brand Design System, Base de conocimiento y Viral Content Engine (8 semanas) en Notion.
 
-### Pilar 04: CREA Y LANZA TU PRODUCTO DIGITAL
+### Pilar 04: JORNADA DE NEGOCIO DIGITAL
 - URL Canónica: https://soypatricialoaiza.com/pages/dia-de-negocios-digitales.html
 - Modalidad: Jornada intensiva de coproducción de ocho horas totales, incluyendo pausas, con preparación previa y alcance delimitado. «Lo hacemos juntos».
 - Problema que resuelve: Conocimiento valioso que todavía no se ha convertido en un producto digital de pago con oferta y recorrido comercial definidos.
 - Entregables tangibles: Ficha estratégica, producto digital mínimo viable de pago desarrollado con apoyo de IA, oferta comercial, página de venta, checkout, confirmación, producto montado en plataforma de entrega, seguimiento comercial básico y recorrido probado. Un producto, una oferta y una plataforma acordada; no incluye una academia extensa.
 
-### Pilar 05: CREA Y MONETIZA CON GOHIGHLEVEL — Implementación de GoHighLevel
+### Pilar 05: ECOSISTEMA DIGITAL LLAVE EN MANO — Implementación de GoHighLevel
 - URL Canónica: https://soypatricialoaiza.com/pages/ecosistema-digital.html
 - Modalidad: Implementación técnica «Lo hago por ti».
 - Problema que resuelve: Barrera técnica, herramientas desintegradas y procesos comerciales manuales que dificultan captar, organizar y dar seguimiento a oportunidades.
