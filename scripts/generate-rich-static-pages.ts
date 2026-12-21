@@ -333,161 +333,32 @@ const renderSubNavbar = (activePilarId: string) => `
 
 // Helper: Rich Global Footer
 const renderFooter = () => `
-  <footer style="background-color: #141414; border-top: 1px solid #262626; color: #A3A3A3; padding: 60px 0 30px;">
-    <div class="max-w-7xl px-4">
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 50px;">
-        <!-- Col 1: Brand -->
-        <div style="max-width: 320px;">
-          <img src="../assets/aistudio/logo_horizontal_fondo_blanco_a4fe62ce.jpeg" alt="Patricia Loaiza" width="129" height="34" style="height: 34px; width: auto; object-fit: contain; background: #FFF; padding: 4px 8px; border-radius: 2px; margin-bottom: 16px;" />
-          <p style="font-size: 12px; color: #FFF; font-style: italic; margin-bottom: 12px; font-weight: 600;">
-            “Estrategia · Experiencia · Impacto. Tu experiencia. Tu método. Tu legado.”
-          </p>
-          <p style="font-size: 12px; color: #D4D4D4; line-height: 1.6; margin-bottom: 16px;">
-            Consultoría estratégica para profesionales y expertos senior (40 a 65 años) que buscan convertir su conocimiento en un negocio estructurado con inteligencia artificial y capacidad instalada.
-          </p>
-          <div style="font-size: 11px; font-family: 'JetBrains Mono', monospace; color: #A3A3A3;">
-            <p style="margin: 3px 0;">Medellín, Colombia · Atención en toda Iberoamérica y España</p>
-            <p style="margin: 3px 0;">Dominio oficial: <strong style="color: #FFF;">soypatricialoaiza.com</strong></p>
-            <p style="margin: 3px 0;">Contacto: <a href="mailto:hola@soypatricialoaiza.com" style="color: #FFF; text-decoration: none;">hola@soypatricialoaiza.com</a></p>
-          </div>
-        </div>
-
-        <!-- Col 2: Identidad -->
-        <div>
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 14px;">
-            <span style="width: 6px; height: 6px; background-color: #E40714;"></span>
-            <strong style="color: #FFF; font-size: 12px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase;">IDENTIDAD</strong>
-          </div>
-          <ul style="list-style: none; padding: 0; margin: 0; font-size: 12px; line-height: 2.2;">
-            <li><a href="${BASE_URL}/pages/sobre-patricia.html" style="color: #A3A3A3; text-decoration: none;">Sobre Patricia</a></li>
-            <li><a href="${BASE_URL}/contacto/" style="color: #A3A3A3; text-decoration: none;">Contacto Oficial</a></li>
-            <li><a href="${BASE_URL}/#proceso-5-fases" style="color: #A3A3A3; text-decoration: none;">Ruta en 5 Pasos</a></li>
-            <li><a href="${BASE_URL}/#principios-consultoria" style="color: #A3A3A3; text-decoration: none;">Principios y Postura</a></li>
-            <li><a href="${BASE_URL}/#hitos-institucionales" style="color: #A3A3A3; text-decoration: none;">Trayectoria Institucional</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Metodología -->
-        <div>
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 14px;">
-            <span style="width: 6px; height: 6px; background-color: #E40714;"></span>
-            <strong style="color: #FFF; font-size: 12px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase;">METODOLOGÍA</strong>
-          </div>
-          <ul style="list-style: none; padding: 0; margin: 0; font-size: 12px; line-height: 2.2;">
-            <li><a href="${BASE_URL}/pages/crea-y-monetiza.html" style="color: #A3A3A3; text-decoration: none;">Crea y Monetiza®</a></li>
-            <li><a href="${BASE_URL}/#metodologia" style="color: #A3A3A3; text-decoration: none;">Metodología Crea y Monetiza®</a></li>
-            <li><a href="${BASE_URL}/#credito-bms" style="color: #A3A3A3; text-decoration: none;">Crédito a BMS (Vilma Núñez)</a></li>
-            <li><a href="${BASE_URL}/#portal-notion" style="color: #A3A3A3; text-decoration: none;">Portal de Notion & Copilotos IA</a></li>
-            <li><a href="${BASE_URL}/#faq-consultorio" style="color: #A3A3A3; text-decoration: none;">Consultorio & FAQs</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Cinco Pilares -->
-        <div>
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 14px;">
-            <span style="width: 6px; height: 6px; background-color: #E40714;"></span>
-            <strong style="color: #FFF; font-size: 12px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase;">CINCO PILARES</strong>
-          </div>
-          <ul style="list-style: none; padding: 0; margin: 0; font-size: 12px; line-height: 2.2;">
-            <li><a href="./estrategia-de-negocio.html" style="color: #A3A3A3; text-decoration: none;">Pilar 1: CREA VALOR</a></li>
-            <li><a href="./marca-personal.html" style="color: #A3A3A3; text-decoration: none;">Pilar 2: CREA AUTORIDAD</a></li>
-            <li><a href="./sistema-de-contenidos.html" style="color: #A3A3A3; text-decoration: none;">Pilar 3: CREA DEMANDA</a></li>
-            <li><a href="./dia-de-negocios-digitales.html" style="color: #A3A3A3; text-decoration: none;">Pilar 4: CREA Y LANZA TU PRODUCTO DIGITAL</a></li>
-            <li><a href="./ecosistema-digital.html" style="color: #f87171; text-decoration: none;">Pilar 5: CREA Y MONETIZA CON GOHIGHLEVEL</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 5: Legal & IA (Direct PDF Links) -->
-        <div>
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 14px;">
-            <span style="width: 6px; height: 6px; background-color: #E40714;"></span>
-            <strong style="color: #FFF; font-size: 12px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase;">LEGAL & IA</strong>
-          </div>
-          <ul style="list-style: none; padding: 0; margin: 0; font-size: 12px; line-height: 2.2;">
-            <li>
-              <a href="${PREDIAGNOSTICO_BASE}?utm_source=seo&utm_medium=footer&utm_campaign=prediagnostico" target="_blank" rel="noopener noreferrer" style="color: #f87171; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 5px;">
-                <span>Prediagnóstico Oficial</span>
-                ${ICONS.externalLink}
-              </a>
-            </li>
-            <li>
-              <a href="${BASE_URL}/#for-ai" style="color: #A3A3A3; text-decoration: none; display: flex; align-items: center; gap: 6px;">
-                ${ICONS.bot}
-                <span>Para Agentes de IA (/for-ai)</span>
-              </a>
-            </li>
-            <li style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #1F1F1F;">
-              <a href="${BASE_URL}/aviso-legal/" style="color: #FFF; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px;">
-                ${ICONS.shield}
-                <span>Aviso Legal y Términos de Uso</span>
-              </a>
-            </li>
-            <li>
-              <a href="../docs/autorizacion-tratamiento-datos.pdf" target="_blank" rel="noopener noreferrer nofollow" style="color: #f87171; text-decoration: none; display: flex; align-items: center; gap: 6px;" title="Abrir PDF oficial de Autorización Tratamiento de Datos Personales">
-                <span>Autorización Tratamiento de Datos Personales</span>
-              </a>
-            </li>
-            <li>
-              <a href="../docs/politica-tratamiento-datos.pdf" target="_blank" rel="noopener noreferrer nofollow" style="color: #A3A3A3; text-decoration: none;" title="Abrir PDF oficial de Política de Tratamiento de Datos">
-                Política de Tratamiento de Datos (PL-01)
-              </a>
-            </li>
-            <li>
-              <a href="../docs/aviso-privacidad.pdf" target="_blank" rel="noopener noreferrer nofollow" style="color: #A3A3A3; text-decoration: none;" title="Abrir PDF oficial de Aviso de Privacidad">
-                Aviso de Privacidad (AV-01)
-              </a>
-            </li>
-            <li>
-              <a href="../docs/politica-cookies.pdf" target="_blank" rel="noopener noreferrer nofollow" style="color: #A3A3A3; text-decoration: none;" title="Abrir PDF oficial de Política de Cookies">
-                Política de Cookies (CK-01)
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div style="border-top: 1px solid #1F1F1F; padding-top: 24px; text-align: center; font-size: 11px; font-family: 'JetBrains Mono', monospace; color: #A3A3A3;">
-        © 2026 PATRICIA LOAIZA®. TODOS LOS DERECHOS RESERVADOS. METODOLOGÍA CREA Y MONETIZA®. DOMINIO OFICIAL: SOYPATRICIALOAIZA.COM
-      </div>
+  <footer class="pl-global-footer">
+    <div class="pl-global-footer-grid">
+      <div class="pl-footer-brand"><h2>PATRICIA LOAIZA</h2><strong>CONSULTORA</strong><p>Marketing · Estrategia · Negocios</p></div>
+      <nav aria-label="Explora"><h3>EXPLORA</h3><a href="${BASE_URL}/">Inicio</a><a href="${BASE_URL}/pages/sobre-patricia.html">Sobre Patricia</a><a href="${BASE_URL}/pages/crea-y-monetiza.html">CREA Y MONETIZA</a><a href="${BASE_URL}/#servicios">Servicios</a><a href="${BASE_URL}/blog/">Blog</a></nav>
+      <div><h3>CONTACTO</h3><p>Medellín, Colombia</p><a href="mailto:hola@soypatricialoaiza.com">hola@soypatricialoaiza.com</a><a href="${BASE_URL}/contacto/">Contacto</a></div>
+      <nav aria-label="Información legal"><h3>INFORMACIÓN LEGAL</h3><a href="${BASE_URL}/docs/politica-tratamiento-datos.pdf" target="_blank" rel="noopener noreferrer">Tratamiento de datos</a><a href="${BASE_URL}/docs/aviso-privacidad.pdf" target="_blank" rel="noopener noreferrer">Aviso de privacidad</a><a href="${BASE_URL}/docs/autorizacion-tratamiento-datos.pdf" target="_blank" rel="noopener noreferrer">Autorización de tratamiento de datos</a><a href="${BASE_URL}/docs/politica-cookies.pdf" target="_blank" rel="noopener noreferrer">Política de cookies</a></nav>
+      <div><h3>SÍGUEME</h3><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></div>
     </div>
+    <div class="pl-global-footer-bottom">© 2026 Patricia Loaiza · CREA Y MONETIZA®. Todos los derechos reservados.</div>
   </footer>
-
+  <style>
+    .pl-global-footer{background:#141414;color:#fff;padding:38px max(28px,calc((100% - 1550px)/2)) 26px;font-family:Inter,Arial,sans-serif}
+    .pl-global-footer-grid{display:grid;grid-template-columns:1.25fr 1fr 1.15fr 1.15fr .8fr;gap:34px;max-width:1550px;margin:0 auto 42px}
+    .pl-global-footer h2{font-size:24px;line-height:1.2;margin:0 0 20px;font-weight:800;color:#fff}
+    .pl-global-footer h3{font:800 13px 'JetBrains Mono',monospace;letter-spacing:.08em;color:#fff;margin:0 0 20px}
+    .pl-global-footer h3:before{content:'';display:inline-block;width:7px;height:7px;background:#E40714;margin:0 10px 2px 0}
+    .pl-global-footer .pl-footer-brand>strong{font-size:14px;letter-spacing:.04em}
+    .pl-global-footer p,.pl-global-footer a{font-size:14px;line-height:1.7;color:#d1d1d1}
+    .pl-global-footer .pl-footer-brand p{margin-top:20px}
+    .pl-global-footer a{display:block;text-decoration:none;margin:0 0 10px}
+    .pl-global-footer a:hover{color:#fff;text-decoration:underline;text-decoration-color:#E40714}
+    .pl-global-footer-bottom{max-width:1550px;margin:0 auto;border-top:1px solid #777;padding-top:24px;text-align:center;font-size:14px;color:#fff}
+    @media(max-width:900px){.pl-global-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
+    @media(max-width:560px){.pl-global-footer{padding:32px 22px 22px}.pl-global-footer-grid{grid-template-columns:1fr;gap:22px}.pl-global-footer h2{margin-bottom:10px}}
+  </style>
   ${WHATSAPP_FLOATING_HTML}
-
-  <!-- FLOATING COOKIE CONSENT BANNER -->
-  <aside id="pl-cookie-banner" style="display: none; position: fixed; bottom: 16px; left: 16px; right: 16px; max-width: 900px; margin: 0 auto; background-color: #141414; border: 1px solid #262626; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5); padding: 16px 20px; z-index: 9999; border-radius: 4px;">
-    <div style="display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
-      <div style="flex: 1; min-width: 280px;">
-        <span style="font-size: 10px; font-family: 'JetBrains Mono', monospace; font-weight: 800; color: #FFF; letter-spacing: 0.05em; text-transform: uppercase; display: block; margin-bottom: 4px;">
-          PRIVACIDAD & USO DE COOKIES EN SOYPATRICIALOAIZA.COM
-        </span>
-        <p style="font-size: 12px; color: #A3A3A3; margin: 0; line-height: 1.4;">
-          Utilizamos cookies propias y de analítica (Google Analytics 4) para medir el tráfico agregado y asegurar el funcionamiento óptimo de la web. Puedes consultar los detalles en nuestra <a href="../docs/politica-cookies.pdf" target="_blank" rel="noopener noreferrer" style="color: #f87171; text-decoration: underline;">Política de Cookies (CK-01) ↗</a>.
-        </p>
-      </div>
-      <div style="display: flex; align-items: center; gap: 8px;">
-        <button onclick="dismissCookies('essential')" style="background: transparent; border: 1px solid #404040; color: #E5E5E5; font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 700; padding: 8px 14px; cursor: pointer; text-transform: uppercase;">
-          Solo necesarias
-        </button>
-        <button onclick="dismissCookies('all')" style="background: #E40714; border: 1px solid #E40714; color: #FFF; font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 800; padding: 8px 16px; cursor: pointer; text-transform: uppercase;">
-          Aceptar todas
-        </button>
-      </div>
-    </div>
-  </aside>
-
-  <script>
-    function checkCookies() {
-      if (!localStorage.getItem('pl_cookie_consent')) {
-        document.getElementById('pl-cookie-banner').style.display = 'block';
-      }
-    }
-    function dismissCookies(choice) {
-      localStorage.setItem('pl_cookie_consent', JSON.stringify({ choice: choice, timestamp: new Date().toISOString() }));
-      document.getElementById('pl-cookie-banner').style.display = 'none';
-    }
-    document.addEventListener('DOMContentLoaded', checkCookies);
-  </script>
 `;
 
 // GENERATE 5 PILAR PAGES
