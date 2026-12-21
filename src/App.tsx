@@ -108,7 +108,7 @@ export default function App() {
 
       {/* Main View Router */}
       <main>
-        {window.location.pathname === '/sobre-patricia-prueba' ? (
+        {(window.location.pathname === '/sobre-patricia-prueba' || new URLSearchParams(window.location.search).get('preview') === 'sobre-patricia') ? (
           <SobrePatriciaSection />
         ) : activeView === 'for-ai' ? (
           <Suspense fallback={<div className="min-h-screen bg-[#F7F7F7]" />}>
