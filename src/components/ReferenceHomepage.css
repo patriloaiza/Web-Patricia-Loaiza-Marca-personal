@@ -1445,3 +1445,16 @@
 .rh-phase-crystal-art-4 .rh-phase-crystal-sprite{background-position:100% 50%}
 @media(max-width:980px){.rh-phase-crystal-art{height:150px}}
 @media(max-width:700px){.rh-phase-crystal-art{height:128px}}
+
+/* Ajustes de las cinco fases: ilustraciones individuales y detalle siempre visible */
+.rh-method-process-card .rh-phase-art{height:174px;margin:0 auto 8px;background:radial-gradient(ellipse at 50% 76%,#f4ddd5 0%,#fff9f6 48%,transparent 76%);overflow:hidden}
+.rh-phase-crystal-art{width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rh-phase-crystal-art img{display:block;width:100%;height:100%;max-width:220px;object-fit:contain;filter:drop-shadow(0 9px 9px rgba(120,35,35,.13))}
+.rh-method-process-card>p{display:none}
+.rh-phase-details{border-top:1px solid #eadbd4;padding-top:10px;margin-top:8px}
+.rh-phase-details-label{display:block;color:#a9000b;font-size:12px;font-weight:900;line-height:1.3;margin-bottom:8px}
+.rh-phase-details>div{padding:0}
+.rh-phase-details p{font-size:11px;line-height:1.5;color:#655b56;margin:0 0 7px}
+.rh-phase-details strong{color:#211b18}
+@media(max-width:980px){.rh-method-process-card .rh-phase-art{height:145px}}
+@media(max-width:700px){.rh-method-process-card .rh-phase-art{height:115px}.rh-phase-details-label{font-size:10px}.rh-phase-details p{font-size:9px}}
