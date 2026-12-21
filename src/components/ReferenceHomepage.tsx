@@ -253,11 +253,6 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
               ))}
             </div>
           </div>
-          <div className="rh-method-credit">
-            <span>Metodología propia de Patricia Loaiza</span>
-            <i aria-hidden="true"></i>
-            <span>Marcos BMS de {METHODOLOGY_CREDITS.bmsFramework.authors}, adaptados con atribución explícita</span>
-          </div>
         </div>
       </section>
 
