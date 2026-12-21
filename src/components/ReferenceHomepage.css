@@ -1574,3 +1574,30 @@
 .rh-phase-details strong{color:#211b18}
 @media(max-width:980px){.rh-method-process-card .rh-phase-art{height:145px}}
 @media(max-width:700px){.rh-method-process-card .rh-phase-art{height:115px}.rh-phase-details-label{font-size:10px}.rh-phase-details p{font-size:9px}}
+
+
+/* Navegación global: misma jerarquía y rótulos del menú principal de WordPress */
+.rh-navbar-global .rh-nav-links{gap:clamp(10px,1.35vw,20px)}
+.rh-navbar-global .rh-nav-links>a,.rh-navbar-global .rh-nav-dropdown-trigger{display:inline-flex;align-items:center;gap:5px;border:0;background:transparent;padding:10px 0;color:#252525;font-size:10px;font-weight:750;text-decoration:none;white-space:nowrap;cursor:pointer}
+.rh-navbar-global .rh-nav-links>a:hover,.rh-navbar-global .rh-nav-dropdown-trigger:hover,.rh-navbar-global .rh-nav-links>a.is-current{color:#E40714}
+.rh-navbar-global .rh-nav-dropdown{position:relative;display:flex;align-items:center}
+.rh-navbar-global .rh-nav-chevron{width:12px;height:12px;transition:transform .2s ease}
+.rh-navbar-global .rh-nav-dropdown.is-open .rh-nav-chevron{transform:rotate(180deg)}
+.rh-navbar-global .rh-nav-dropdown-panel{display:none;position:absolute;top:100%;left:-15px;min-width:260px;padding:9px;background:#fff;border:1px solid #eadfda;border-radius:8px;box-shadow:0 14px 32px rgba(20,20,20,.14);z-index:80}
+.rh-navbar-global .rh-nav-dropdown:hover .rh-nav-dropdown-panel,.rh-navbar-global .rh-nav-dropdown:focus-within .rh-nav-dropdown-panel,.rh-navbar-global .rh-nav-dropdown.is-open .rh-nav-dropdown-panel{display:grid;gap:2px}
+.rh-navbar-global .rh-nav-dropdown-panel a{display:block;padding:10px 12px;color:#292929;font-size:12px;line-height:1.35;text-decoration:none;border-radius:5px}
+.rh-navbar-global .rh-nav-dropdown-panel a:hover{background:#fff2f1;color:#B2030A}
+.rh-navbar-global .rh-nav-links .rh-nav-cta{font-size:10px;padding:11px 15px}
+@media(max-width:980px){
+ .rh-navbar-global .rh-nav-links{gap:9px}
+ .rh-navbar-global .rh-nav-links>a,.rh-navbar-global .rh-nav-dropdown-trigger{font-size:8px}
+ .rh-navbar-global .rh-nav-links .rh-nav-cta{font-size:8px;padding:9px 10px}
+}
+@media(max-width:700px){
+ .rh-navbar-global .rh-nav-links{gap:3px;max-height:calc(100vh - 70px);overflow:auto}
+ .rh-navbar-global .rh-nav-links>a,.rh-navbar-global .rh-nav-dropdown-trigger{width:100%;justify-content:space-between;text-align:left;padding:11px 4px;font-size:13px}
+ .rh-navbar-global .rh-nav-dropdown{display:block;width:100%}
+ .rh-navbar-global .rh-nav-dropdown-panel{position:static;min-width:0;margin:0 0 6px 8px;padding:4px 7px;border:0;border-left:2px solid #E40714;border-radius:0;box-shadow:none}
+ .rh-navbar-global .rh-nav-dropdown-panel a{font-size:12px;padding:9px}
+ .rh-navbar-global .rh-nav-links .rh-nav-cta{font-size:12px;justify-content:center;padding:12px 16px}
+}
