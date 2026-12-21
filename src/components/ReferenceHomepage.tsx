@@ -340,14 +340,11 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
       </section>
 
       <section className="rh-final-cta" id="prediagnostico">
-        <div className="rh-wrap rh-final-grid">
-          <div className="rh-final-compass"><img src={ART.compass} alt="Brújula de cristal rojo: tu punto de partida estratégico" loading="lazy" /></div>
-          <div className="rh-final-copy">
-            <span className="rh-kicker">El siguiente paso</span>
-            <h2>¿Cuál es tu punto de partida?</h2>
-            <p>Descúbrelo con mi prediagnóstico estratégico y define qué necesitas resolver primero en tu negocio.</p>
-            <a className="rh-button" href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer">Haz tu prediagnóstico ahora <span>→</span></a>
-          </div>
+        <div className="rh-wrap rh-final-content">
+          <img className="rh-final-visual" src={ART.diagnosis} alt="Ilustración 3D de un diagnóstico estratégico: análisis, crecimiento y planificación" loading="lazy" />
+          <h2>¿Tu experiencia necesita estructura?</h2>
+          <p>Patricia Loaiza · Consultora de marketing y negocios · Medellín, Colombia.</p>
+          <a className="rh-button" href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer">INICIAR EL PREDIAGNÓSTICO <span>↗</span></a>
         </div>
       </section>
     </div>
