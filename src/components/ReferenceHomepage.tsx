@@ -112,7 +112,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         <div className="rh-wrap rh-hero-grid">
           <div className="rh-hero-copy">
             <span className="rh-kicker">Estrategia · Marketing · Negocios</span>
-            <h1>Convierte tu experiencia en un <em>negocio digital</em> con estructura.</h1>
+            <h1>Convierte tu experiencia en un <em>negocio digital</em> con estructura</h1>
             <p>Consultoría estratégica para profesionales con trayectoria que buscan una oferta clara, marca de autoridad y procesos que puedan dirigir.</p>
             <div className="rh-actions">
               <a className="rh-button" href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer">Descubre tu punto de partida <span>→</span></a>
