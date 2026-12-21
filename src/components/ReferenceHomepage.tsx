@@ -66,8 +66,8 @@ const PILLAR_CARD_COPY: Record<string, { title: string; description: string }> =
     description: 'Crea contenido con tu voz y una estrategia alineada con tus objetivos comerciales'
   },
   'pilar-4': {
-    title: 'Un producto digital listo para lanzar',
-    description: 'En una jornada intensiva de 8 horas, convierte tu conocimiento en un producto de pago y prepara su recorrido de venta y entrega'
+    title: 'Jornada de negocio digital',
+    description: 'En una jornada intensiva de 8 horas, estructura un producto digital de pago y prepara su recorrido de venta y entrega'
   },
   'pilar-5': {
     title: 'Un ecosistema digital conectado',
@@ -111,9 +111,9 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
       <section className="rh-hero" id="inicio">
         <div className="rh-wrap rh-hero-grid">
           <div className="rh-hero-copy">
-            <span className="rh-kicker">Estrategia · Marketing · Negocios</span>
-            <h1>Convierte tu experiencia en un <em>negocio digital</em> con estructura</h1>
-            <p>Consultoría estratégica para profesionales con trayectoria que buscan una oferta clara, marca de autoridad y procesos que puedan dirigir.</p>
+            <span className="rh-kicker">Consultoría · Marketing estratégico · Negocios</span>
+            <h1>Consultora de marketing y negocios para profesionales con trayectoria</h1>
+            <p>Ayudo a terapeutas, psicólogos, coaches y consultores a convertir su experiencia en una oferta clara, una marca de autoridad y un sistema comercial estructurado.</p>
             <div className="rh-actions">
               <a className="rh-button" href={BRAND_INFO.prediagnosticoUrl} target="_blank" rel="noopener noreferrer">Descubre tu punto de partida <span>→</span></a>
               <a className="rh-text-link" href="#metodologia-frameworks">Conocer CREA Y MONETIZA®</a>
@@ -173,7 +173,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
         <div className="rh-wrap">
           <div className="rh-services-heading">
             <span className="rh-services-kicker">Servicios de consultoría</span>
-            <h2>Cinco servicios para estructurar, posicionar y hacer crecer tu negocio</h2>
+            <h2>Consultoría de marketing y negocios para profesionales del conocimiento</h2>
             <p>Descubre con el prediagnóstico qué atender primero y qué servicio te conviene</p>
           </div>
           <div className="rh-services-grid">
@@ -203,7 +203,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             })}
           </div>
           <div className="rh-services-footnote">
-            En los servicios estratégicos trabajamos juntos: analizamos, decidimos y construimos los entregables; la ejecución acordada corresponde al cliente. La implementación técnica llave en mano se aborda en CREA Y MONETIZA CON GOHIGHLEVEL.
+            En los servicios estratégicos trabajamos juntos: analizamos, decidimos y construimos los entregables; la ejecución acordada corresponde al cliente. La implementación técnica llave en mano se aborda en el Ecosistema Digital Llave en Mano con GoHighLevel.
           </div>
         </div>
       </section>
@@ -272,7 +272,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
             <article className="rh-transformation-consulting">
               <div className="rh-transformation-consulting-heading">
                 <span className="rh-transformation-redline"></span>
-                <span>CONSULTORÍA · 4 SERVICIOS PARA CONSTRUIR TU NEGOCIO DIGITAL</span>
+                <span>CONSULTORÍA · ESTRATEGIA, AUTORIDAD, DEMANDA Y CONVERSIÓN</span>
               </div>
               <div className="rh-transformation-products">
                 <article>
