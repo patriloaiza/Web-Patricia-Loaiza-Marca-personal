@@ -1437,7 +1437,7 @@
 
 /* Sprite recortado directamente de la referencia 3D aprobada */
 .rh-phase-crystal-art{width:100%;height:174px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;overflow:hidden}
-.rh-phase-crystal-sprite{display:block;width:100%;height:100%;background-image:url('/assets/approved-phase-icons.webp');background-repeat:no-repeat;background-size:500% 100%;background-position:0 50%;filter:drop-shadow(0 9px 9px rgba(120,35,35,.10))}
+.rh-phase-crystal-sprite{display:block;width:100%;height:100%;background-image:url('/assets/approved-phase-icons.svg');background-repeat:no-repeat;background-size:500% 100%;background-position:0 50%;filter:drop-shadow(0 9px 9px rgba(120,35,35,.10))}
 .rh-phase-crystal-art-0 .rh-phase-crystal-sprite{background-position:0% 50%}
 .rh-phase-crystal-art-1 .rh-phase-crystal-sprite{background-position:25% 50%}
 .rh-phase-crystal-art-2 .rh-phase-crystal-sprite{background-position:50% 50%}
