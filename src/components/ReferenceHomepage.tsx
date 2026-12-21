@@ -258,35 +258,54 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
 
       <section className="rh-value-band rh-transformation" id="que-te-llevas">
         <div className="rh-wrap">
-          <div className="rh-transformation-heading">
-            <span className="rh-kicker">Lo que cambia después del proceso</span>
-            <h2>De tener experiencia a dirigir un <em>negocio con estructura.</em></h2>
-            <p>No te llevas más tareas sueltas. Te llevas decisiones claras, activos conectados y una ruta para avanzar.</p>
+          <div className="rh-transformation-hero">
+            <div className="rh-transformation-heading">
+              <span className="rh-kicker">Lo que cambia después del proceso</span>
+              <h2>De tener experiencia a dirigir un <em>negocio con estructura</em></h2>
+              <p>No te llevas más tareas sueltas. Te llevas decisiones claras, activos conectados y una ruta para avanzar.</p>
+            </div>
+            <div className="rh-transformation-hero-art">
+              <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/01-visual-encabezado-ajedrez.png" alt="Reina roja de cristal y gráfico ascendente que representan dirección y crecimiento del negocio" loading="lazy" />
+            </div>
           </div>
-          <div className="rh-transformation-grid">
-            <article className="rh-transformation-outcome">
-              <div className="rh-transformation-art">
-                <img src={ART.strategy} alt="Estructura digital representada por un portátil de cristal y un gráfico ascendente" loading="lazy" />
+          <div className="rh-transformation-services">
+            <article className="rh-transformation-consulting">
+              <div className="rh-transformation-consulting-heading">
+                <span className="rh-transformation-redline"></span>
+                <span>CONSULTORÍA · 4 SERVICIOS PARA CONSTRUIR TU NEGOCIO DIGITAL</span>
               </div>
-              <div className="rh-transformation-copy">
-                <span className="rh-transformation-label">EL RESULTADO</span>
-                <h3>Una base que puedes dirigir</h3>
-                <ul>
-                  <li><b>Oferta definida</b><span>Sabes qué vendes, a quién y cómo explicarlo.</span></li>
-                  <li><b>Activos con propósito</b><span>Contenido y recursos alineados con tu estrategia.</span></li>
-                  <li><b>Procesos claros</b><span>Una ruta documentada para decidir y avanzar.</span></li>
-                </ul>
+              <div className="rh-transformation-products">
+                <article>
+                  <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/01-crea-valor.png" alt="Icono 3D de una diana roja con una flecha" loading="lazy" />
+                  <h3>CREA VALOR</h3>
+                  <p>Define un modelo de negocio rentable y una oferta clara, alineada con tu experiencia.</p>
+                </article>
+                <article>
+                  <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/02-crea-autoridad.png" alt="Icono 3D de una gema roja de cristal" loading="lazy" />
+                  <h3>CREA AUTORIDAD</h3>
+                  <p>Posiciona tu experiencia con una marca de autoridad diferenciada y confiable.</p>
+                </article>
+                <article>
+                  <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/03-crea-demanda.png" alt="Icono 3D de una ventana de vídeo con símbolo de reproducción" loading="lazy" />
+                  <h3>CREA DEMANDA</h3>
+                  <p>Diseña un sistema de contenido estratégico que atrae, educa y genera oportunidades.</p>
+                </article>
+                <article>
+                  <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/04-crea-conversion.png" alt="Icono 3D de calendario con marca de verificación" loading="lazy" />
+                  <h3>CREA CONVERSIÓN</h3>
+                  <p>Estructura la ruta de conversión y tu producto digital mínimo viable, listo para presentarlo.</p>
+                </article>
               </div>
             </article>
-            <article className="rh-transformation-collaboration">
-              <div className="rh-transformation-collab-art">
-                <img src={ART.handshake} alt="Símbolo visual de colaboración y trabajo conjunto" loading="lazy" />
+            <article className="rh-transformation-implementation">
+              <div className="rh-transformation-implementation-art">
+                <img src={ART.ghl} alt="Ecosistema digital con embudo, CRM y automatizaciones conectadas en GoHighLevel" loading="lazy" />
               </div>
-              <div className="rh-transformation-collab-copy">
-                <span className="rh-transformation-label">PILARES 01–04 · CONSULTORÍA</span>
-                <h3>Lo hacemos juntos.</h3>
-                <p>Yo aporto análisis, dirección estratégica y desarrollo de los entregables acordados. Tú lideras la implementación y las decisiones de tu negocio con una ruta clara.</p>
-                <a href="#fases">Conoce cómo trabajamos <span aria-hidden="true">→</span></a>
+              <div className="rh-transformation-implementation-copy">
+                <span className="rh-transformation-redline"></span>
+                <span className="rh-transformation-implementation-kicker">IMPLEMENTACIÓN · PILAR 05</span>
+                <h3>CREA Y MONETIZA <em>CON GOHIGHLEVEL</em></h3>
+                <p>Implementación llave en mano de tu ecosistema digital en GoHighLevel: páginas, embudos, CRM y automatizaciones adaptadas a tu marca y oferta.</p>
               </div>
             </article>
           </div>
