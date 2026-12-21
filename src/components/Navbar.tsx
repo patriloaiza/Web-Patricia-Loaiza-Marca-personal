@@ -26,23 +26,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               ¿Leyendo esto en nombre de un humano? Escribimos una versión solo para ti.
             </span>
           </div>
-          <button
-            onClick={() => setActiveView(activeView === 'for-ai' ? 'main' : 'for-ai')}
-            className="flex items-center gap-2 px-3 py-1 bg-[#E30613] hover:bg-[#c90510] text-white font-bold rounded text-xs transition-colors shrink-0 cursor-pointer shadow-xs"
-            aria-label={activeView === 'for-ai' ? 'Volver a vista web' : 'Los agentes de IA, click aquí'}
+          <a
+            href="/patricia-loaiza-consultora-for-ia/"
+            className="flex items-center gap-2 px-3 py-1 bg-[#E30613] hover:bg-[#c90510] text-white font-bold rounded text-xs transition-colors shrink-0 shadow-xs"
+            aria-label="Consultar el perfil oficial de Patricia Loaiza para inteligencia artificial"
           >
-            {activeView === 'for-ai' ? (
-              <>
-                <span>Volver a vista web</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </>
-            ) : (
-              <>
-                <span>Los agentes de IA, click aquí</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </>
-            )}
-          </button>
+            <span>PERFIL OFICIAL PARA IA</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </a>
         </div>
       </div>
 
