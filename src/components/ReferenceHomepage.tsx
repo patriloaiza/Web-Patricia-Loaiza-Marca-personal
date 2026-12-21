@@ -84,8 +84,8 @@ const METHOD_STAGES = [
 ];
 
 const PhaseCrystalIcon: React.FC<{ index: number }> = ({ index }) => (
-  <div className={`rh-phase-crystal-art rh-phase-crystal-art-${index}`} aria-hidden="true">
-    <span className="rh-phase-crystal-sprite" />
+  <div className="rh-phase-crystal-art" aria-hidden="true">
+    <img src={`/assets/phase-crystal-${index}.svg`} alt="" width="220" height="260" />
   </div>
 );
 
@@ -234,15 +234,13 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                     <span className="rh-phase-number">FASE {step.step}</span>
                     <b>{METHOD_STAGES[index].title}</b>
                   </div>
-                  <p>{METHOD_STAGES[index].short}</p>
-                  <details>
-                    <summary>Ver qué ocurre <b>＋</b></summary>
+                  <div className="rh-phase-details">
+                    <b className="rh-phase-details-label">Ver qué ocurre</b>
                     <div>
                       <p><strong>Trabajo:</strong> {step.action}</p>
                       <p><strong>Resultado:</strong> {step.output}</p>
                     </div>
-                  </details>
-                </article>
+                  </div>
               ))}
             </div>
           </div>
