@@ -9,11 +9,11 @@ interface NavbarProps {
 
 const HOME = 'https://soypatricialoaiza.com';
 const SERVICE_LINKS = [
-  { label: 'Estrategia de Negocio', href: HOME + '/estrategia-de-negocio-para-profesionales/' },
-  { label: 'Marca personal de autoridad', href: HOME + '/marca-personal-consultoria/' },
-  { label: 'Sistema de Contenidos con IA', href: HOME + '/sistema-de-contenidos-con-ia/' },
-  { label: 'Jornada de Negocios Digitales', href: HOME + '/consultoria-de-negocios-digitales/' },
-  { label: 'Implementación de GoHighLevel', href: HOME + '/implementacion-de-gohighlevel/' }
+  { label: 'CREA VALOR', href: HOME + '/estrategia-de-negocio-para-profesionales/' },
+  { label: 'CREA AUTORIDAD', href: HOME + '/marca-personal-consultoria/' },
+  { label: 'CREA DEMANDA', href: HOME + '/sistema-de-contenidos-con-ia/' },
+  { label: 'CREA Y LANZA TU PRODUCTO DIGITAL', href: HOME + '/consultoria-de-negocios-digitales/' },
+  { label: 'CREA Y MONETIZA CON GOHIGHLEVEL', href: HOME + '/implementacion-de-gohighlevel/' }
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => {
