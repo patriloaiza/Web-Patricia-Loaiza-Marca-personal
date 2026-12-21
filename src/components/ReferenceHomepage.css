@@ -892,7 +892,7 @@
   flex-direction:column;
   min-width:0;
   border:1px solid #514849;
-  border-radius:10px;
+  border-radius:16px;
   overflow:hidden;
   background:linear-gradient(155deg,#171515,#101010 70%);
   color:#f8f5f3;
@@ -908,6 +908,7 @@
 }
 .rh-service-image{
   width:100%;
+  border-radius:15px 15px 0 0;
   aspect-ratio:16 / 9;
   min-height:0;
   display:flex;
