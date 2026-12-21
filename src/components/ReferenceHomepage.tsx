@@ -52,6 +52,14 @@ const PILLAR_ART_ALT: Record<string, string> = {
   'pilar-5': 'Cubo rojo de cristal y paneles conectados de web, embudo, contactos y canales: ecosistema GoHighLevel'
 };
 
+const PILLAR_CARD_URLS: Record<string, string> = {
+  'pilar-1': 'https://soypatricialoaiza.com/estrategia-de-negocio-para-profesionales/',
+  'pilar-2': 'https://soypatricialoaiza.com/marca-personal-consultoria/',
+  'pilar-3': 'https://soypatricialoaiza.com/sistema-de-contenidos-con-ia/',
+  'pilar-4': 'https://soypatricialoaiza.com/consultoria-de-negocios-digitales/',
+  'pilar-5': 'https://soypatricialoaiza.com/implementacion-de-gohighlevel/'
+};
+
 const PILLAR_CARD_COPY: Record<string, { title: string; description: string }> = {
   'pilar-1': {
     title: 'Estrategia de negocio para profesionales',
@@ -194,9 +202,9 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                     <span className="rh-service-tag">{service.number} · {service.name}</span>
                     <h3>{copy.title}</h3>
                     <p>{copy.description}</p>
-                    <button type="button" onClick={() => onSelectPilar(service.id)}>
+                    <a href={PILLAR_CARD_URLS[service.id]}>
                       Conocer el servicio <span aria-hidden="true">→</span>
-                    </button>
+                    </a>
                   </div>
                 </article>
               );
