@@ -278,21 +278,25 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                 <article>
                   <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/01-crea-valor.png" alt="Icono 3D de una diana roja con una flecha" loading="lazy" />
                   <h3>CREA VALOR</h3>
+                  <span className="rh-transformation-pillar">PILAR 01 · ESTRATEGIA DE NEGOCIO</span>
                   <p>Define un modelo de negocio rentable y una oferta clara, alineada con tu experiencia.</p>
                 </article>
                 <article>
                   <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/02-crea-autoridad.png" alt="Icono 3D de una gema roja de cristal" loading="lazy" />
                   <h3>CREA AUTORIDAD</h3>
+                  <span className="rh-transformation-pillar">PILAR 02 · MARCA DE AUTORIDAD</span>
                   <p>Posiciona tu experiencia con una marca de autoridad diferenciada y confiable.</p>
                 </article>
                 <article>
                   <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/03-crea-demanda.png" alt="Icono 3D de una ventana de vídeo con símbolo de reproducción" loading="lazy" />
                   <h3>CREA DEMANDA</h3>
+                  <span className="rh-transformation-pillar">PILAR 03 · SISTEMA DE CONTENIDOS</span>
                   <p>Diseña un sistema de contenido estratégico que atrae, educa y genera oportunidades.</p>
                 </article>
                 <article>
                   <img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/04-crea-conversion.png" alt="Icono 3D de calendario con marca de verificación" loading="lazy" />
                   <h3>CREA CONVERSIÓN</h3>
+                  <span className="rh-transformation-pillar">PILAR 04 · JORNADA DE NEGOCIO DIGITAL</span>
                   <p>Estructura la ruta de conversión y tu producto digital mínimo viable, listo para presentarlo.</p>
                 </article>
               </div>
