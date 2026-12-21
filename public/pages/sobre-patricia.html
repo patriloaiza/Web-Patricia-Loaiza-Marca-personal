@@ -173,6 +173,17 @@
   @media (min-width: 768px) {
     .grid-2-col { grid-template-columns: repeat(2, 1fr); }
   }
+
+  @media (max-width: 760px) {
+    #trayectoria-heading { max-width: 100%; }
+    section[aria-labelledby="trayectoria-heading"] > div:nth-of-type(2) { grid-template-columns: 1fr !important; }
+    section[aria-labelledby="trayectoria-heading"] > div:nth-of-type(2) > div { padding: 14px 0 !important; border-right: 0 !important; border-bottom: 1px solid #404040; }
+    section[aria-labelledby="trayectoria-heading"] > div:nth-of-type(3) { grid-template-columns: 1fr !important; }
+    section[aria-labelledby="trayectoria-heading"] > div:nth-of-type(3) > div { min-width: 0; }
+    section[aria-labelledby="trayectoria-heading"] > div:nth-of-type(4) { grid-template-columns: 1fr !important; }
+    section[aria-labelledby="trayectoria-heading"] { padding: 24px 18px !important; }
+  }
+
 </style>
 </head>
 <body>
@@ -357,58 +368,110 @@
         </div>
       </div>
 
-      <!-- Experiencia que construyó mi criterio como consultora -->
-      <section style="background-color:#0A0A0A;color:#F5F5F5;padding:40px;margin-bottom:50px;box-shadow:6px 6px 0 #E30613;">
-        <span style="font-size:11px;font-family:'JetBrains Mono',monospace;font-weight:800;color:#F87171;text-transform:uppercase;display:block;margin-bottom:8px;">EXPERIENCIA QUE CONSTRUYÓ MI CRITERIO</span>
-        <h2 style="font-size:clamp(24px,3vw,34px);font-weight:900;line-height:1.2;color:#FFF;margin:0 0 14px;">Una mirada de negocio formada desde distintos escenarios.</h2>
-        <p style="font-size:15px;line-height:1.7;color:#D4D4D4;max-width:850px;margin:0 0 30px;">Mi trayectoria no es una sucesión de cargos. Es la integración de experiencias que me enseñaron a comprender cómo funcionan las organizaciones, cómo se desarrollan los negocios y cómo convertir una estrategia en acciones concretas.</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;">
-          <article style="background:#171717;border:1px solid #404040;padding:22px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">01 · Gestión empresarial</span>
-            <h3 style="font-size:18px;line-height:1.3;color:#FFF;margin:10px 0;">La empresa desde adentro</h3>
-            <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0 0 12px;"><strong style="color:#FFF;">Nestlé de Colombia</strong>, multinacional de alimentos, y <strong style="color:#FFF;">DRUM Colombia</strong>, distribuidor nacional de Castrol, me dieron experiencia en administración, finanzas, tesorería, cartera, crédito, recaudo, control y coordinación de equipos. También conocí la operación de un centro comercial a través de Pasaje Comercial del Palacio.</p>
-            <p style="font-size:12px;line-height:1.6;color:#A3A3A3;margin:0;">Esta etapa formó mi criterio sobre estructura, procesos, disciplina financiera y operación cotidiana de un negocio.</p>
-          </article>
-          <article style="background:#171717;border:1px solid #404040;padding:22px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">02 · Formación y emprendimiento</span>
-            <h3 style="font-size:18px;line-height:1.3;color:#FFF;margin:10px 0;">Convertir conocimiento en capacidad</h3>
-            <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0 0 12px;"><strong style="color:#FFF;">Fundación Internacional María Luisa de Moreno</strong>: coordiné Familias Productivas Antioquia y participé en procesos de formación para el emprendimiento, diseño de guías y materiales didácticos, herramientas de aprendizaje y evaluación. También tuve experiencia en comunicación y divulgación.</p>
-            <p style="font-size:12px;line-height:1.6;color:#A3A3A3;margin:0;">Aprendí a traducir ideas y conocimientos en metodologías, experiencias de aprendizaje y procesos que las personas pueden aplicar.</p>
-          </article>
-          <article style="background:#171717;border:1px solid #404040;padding:22px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">03 · Consultoría organizacional</span>
-            <h3 style="font-size:18px;line-height:1.3;color:#FFF;margin:10px 0;">Diagnosticar, fortalecer y estructurar</h3>
-            <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0 0 12px;"><strong style="color:#FFF;">Red Adelco</strong> me permitió trabajar en proyectos de desarrollo territorial y fortalecimiento de organizaciones productivas. En el Bajo Magdalena, junto con la ONG italiana <strong style="color:#FFF;">CISP (Comitato Internazionale per lo Sviluppo dei Popoli)</strong>, participé en el programa Nuevos Territorios de Paz, con financiación de la Unión Europea. Allí trabajé en diagnósticos, fortalecimiento gerencial, modelos de negocio, planes de acción, formulación de proyectos, comercialización y acuerdos de abastecimiento.</p>
-            <p style="font-size:12px;line-height:1.6;color:#A3A3A3;margin:0;">Esta experiencia consolidó mi práctica de consultoría: comprender cada organización, identificar brechas y diseñar respuestas ajustadas a su contexto.</p>
-          </article>
-          <article style="background:#171717;border:1px solid #404040;padding:22px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">04 · Desarrollo territorial y proyectos</span>
-            <h3 style="font-size:18px;line-height:1.3;color:#FFF;margin:10px 0;">Pensamiento sistémico y articulación</h3>
-            <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0 0 12px;">Mi experiencia con <strong style="color:#FFF;">FAO</strong>, en el marco del convenio con la Agencia de Desarrollo Rural (ADR), amplió mi perspectiva sobre capital social, diagnóstico territorial y asociatividad productiva. En conjunto, estos proyectos me acercaron a la planificación, la concertación entre actores y la gestión de iniciativas complejas.</p>
-            <p style="font-size:12px;line-height:1.6;color:#A3A3A3;margin:0;">La formación en gestión de proyectos bajo lineamientos PMI, con el Instituto Europeo de Posgrado y la Corporación Universitaria Asturias, complementó esta visión.</p>
-          </article>
-          <article style="background:#171717;border:1px solid #404040;padding:22px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">05 · Marketing y negocios digitales</span>
-            <h3 style="font-size:18px;line-height:1.3;color:#FFF;margin:10px 0;">La experiencia aplicada al entorno digital</h3>
-            <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0 0 12px;">Desde junio de 2017 desarrollo mi práctica independiente en marketing y consultoría de negocios. Integro estrategia, marca, contenidos, oferta de servicios, sistemas comerciales, automatización e inteligencia artificial.</p>
-            <p style="font-size:12px;line-height:1.6;color:#A3A3A3;margin:0;">De esa integración nace <strong style="color:#FFF;">CREA Y MONETIZA®</strong>, mi metodología para acompañar a profesionales independientes en la estructuración de sus negocios digitales.</p>
-          </article>
-          <article style="background:#171717;border:1px solid #404040;padding:22px;">
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">Experiencia comercial complementaria</span>
-            <h3 style="font-size:18px;line-height:1.3;color:#FFF;margin:10px 0;">Comprender la venta desde la práctica</h3>
-            <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0 0 12px;"><strong style="color:#FFF;">Herbalife International</strong>, en distribución independiente, me acercó a la venta directa, la relación con clientes y la dinámica comercial desde la experiencia de quien desarrolla una actividad de negocio.</p>
-            <p style="font-size:12px;line-height:1.6;color:#A3A3A3;margin:0;">Esta perspectiva complementa mi comprensión de la oferta, la comercialización y el vínculo entre una propuesta y las personas a quienes sirve.</p>
-          </article>
+      <!-- Trayectoria profesional: tres grandes etapas -->
+      <section aria-labelledby="trayectoria-heading" style="background:#0A0A0A;color:#F5F5F5;padding:clamp(24px,4vw,48px);margin-bottom:50px;box-shadow:6px 6px 0 #E30613;">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+          <span style="width:9px;height:9px;background:#E30613;display:inline-block;"></span>
+          <span style="font:800 11px 'JetBrains Mono',monospace;color:#F87171;letter-spacing:.08em;text-transform:uppercase;">TRAYECTORIA PROFESIONAL · DESDE 1996</span>
         </div>
-        <div style="border-top:1px solid #404040;margin-top:28px;padding-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
-          <div>
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">Producción metodológica</span>
-            <p style="font-size:12px;line-height:1.6;color:#E5E5E5;margin:8px 0 0;">Coautora de <em>Cultivar – Cosechas para la Paz</em> y <em>Alimentar – Modelo de Abastecimiento y Distribución de Alimentos para la Región del Bajo Magdalena</em>, publicaciones desarrolladas durante el proyecto con CISP.</p>
+        <h2 id="trayectoria-heading" style="font-size:clamp(26px,3.4vw,38px);font-weight:900;line-height:1.15;color:#FFF;margin:0 0 14px;max-width:850px;">Una carrera construida alrededor de una misma vocación: comprender y fortalecer organizaciones.</h2>
+        <p style="font-size:15px;line-height:1.75;color:#D4D4D4;max-width:850px;margin:0 0 34px;">Mi recorrido conecta la gestión empresarial, la formación, la consultoría organizacional y el desarrollo de negocios. No son profesiones separadas: son perspectivas que hoy reúno en mi trabajo como consultora de marketing y negocios.</p>
+
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid #404040;border-bottom:1px solid #404040;margin-bottom:34px;">
+          <div style="padding:18px 16px 18px 0;border-right:1px solid #404040;">
+            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">ETAPA 01</span>
+            <strong style="display:block;font-size:15px;color:#FFF;margin:7px 0 4px;">Empresa y formación</strong>
+            <span style="font-size:12px;color:#A3A3A3;">Gestión, procesos y aprendizaje.</span>
           </div>
-          <div>
-            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">Formación y actualización</span>
-            <p style="font-size:12px;line-height:1.6;color:#E5E5E5;margin:8px 0 0;">Administradora de Empresas. Formación complementaria en gestión de proyectos (IEP y Asturias). Actualmente en preparación para la certificación BMS de American Business College.</p>
+          <div style="padding:18px 16px;border-right:1px solid #404040;">
+            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">ETAPA 02</span>
+            <strong style="display:block;font-size:15px;color:#FFF;margin:7px 0 4px;">Consultoría y territorio</strong>
+            <span style="font-size:12px;color:#A3A3A3;">Diagnóstico, fortalecimiento y proyectos.</span>
           </div>
+          <div style="padding:18px 0 18px 16px;">
+            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">ETAPA 03</span>
+            <strong style="display:block;font-size:15px;color:#FFF;margin:7px 0 4px;">Marketing y negocios digitales</strong>
+            <span style="font-size:12px;color:#A3A3A3;">Estrategia, posicionamiento y sistemas.</span>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;">
+          <div>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;">
+              <span style="font:900 12px 'JetBrains Mono',monospace;color:#E30613;">01</span>
+              <div>
+                <h3 style="font-size:19px;font-weight:900;color:#FFF;margin:0;">Empresa y formación</h3>
+                <span style="font-size:11px;color:#A3A3A3;">La base administrativa y humana de mi trabajo</span>
+              </div>
+            </div>
+            <div style="border-left:2px solid #E30613;margin-left:5px;padding-left:22px;display:flex;flex-direction:column;gap:22px;">
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">1996 — 2006</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">Nestlé de Colombia</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Experiencia administrativa y financiera en facturación, cartera y tesorería. Una etapa que consolidó mi comprensión de los procesos, el control y la disciplina operativa de una compañía multinacional.</p>
+              </article>
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">2001</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">Administración de Empresas</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Me gradué en la Universidad Cooperativa de Colombia, formalizando una formación que ya venía aplicando en el entorno empresarial.</p>
+              </article>
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">ETAPA POSTERIOR A NESTLÉ · FECHAS POR PRECISAR</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">Fundación Internacional María Luisa de Moreno</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Participé en una etapa voluntaria y otra profesional. Fui formadora y capacitadora, coordiné procesos de formación para el emprendimiento y desarrollé guías y materiales didácticos. Esta experiencia fortaleció mi capacidad para convertir conocimientos en metodologías de aprendizaje.</p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;">
+              <span style="font:900 12px 'JetBrains Mono',monospace;color:#E30613;">02</span>
+              <div>
+                <h3 style="font-size:19px;font-weight:900;color:#FFF;margin:0;">Consultoría y desarrollo territorial</h3>
+                <span style="font-size:11px;color:#A3A3A3;">La consultoría como hilo conductor</span>
+              </div>
+            </div>
+            <div style="border-left:2px solid #E30613;margin-left:5px;padding-left:22px;display:flex;flex-direction:column;gap:22px;">
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">01 AGO 2014 — 20 OCT 2015</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">Red Adelco · Bajo Magdalena, Magangué</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Consultoría de negocios, emprendimiento y marco lógico. Acompañamiento a organizaciones productivas y grupos de ahorro en fortalecimiento gerencial, formulación de proyectos y desarrollo organizacional, en el programa Nuevos Territorios de Paz, financiado por la Unión Europea.</p>
+              </article>
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">01 DIC 2015 — 29 FEB 2016</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">Red Adelco · Florencia, Caquetá</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Consultoría en desarrollo territorial y concertación estratégica: agendas de desarrollo, visión compartida y articulación entre actores del territorio.</p>
+              </article>
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">07 MAR 2016 — 28 FEB 2017</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">CISP · ONG italiana</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Coordinación de emprendimiento y plan de abastecimiento regional, como continuación del programa Nuevos Territorios de Paz. Trabajo con organizaciones productivas, emprendimientos asociativos y acuerdos comerciales, con financiación de la Unión Europea. Coautora de dos publicaciones técnicas sobre cosechas para la paz y abastecimiento regional.</p>
+              </article>
+              <article>
+                <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">02 OCT 2017 — 05 ABR 2018</span>
+                <h4 style="font-size:15px;color:#FFF;margin:5px 0;">FAO · Convenio ADR–FAO</h4>
+                <p style="font-size:13px;line-height:1.65;color:#D4D4D4;margin:0;">Trabajo especializado en capital social, diagnóstico territorial y asociatividad productiva, en el marco del convenio con la Agencia de Desarrollo Rural. Esta experiencia coincidió parcialmente con el inicio de mi práctica independiente.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:36px;background:#171717;border:1px solid #404040;padding:26px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(220px,.8fr);gap:24px;align-items:center;">
+          <div>
+            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;letter-spacing:.08em;">03 · DESDE JUNIO DE 2017</span>
+            <h3 style="font-size:22px;line-height:1.25;color:#FFF;margin:8px 0 10px;">Marketing y consultoría de negocios digitales</h3>
+            <p style="font-size:13px;line-height:1.7;color:#D4D4D4;margin:0;">Desde junio de 2017 desarrollo mi práctica independiente en marketing y negocios. Es el regreso a mis raíces como consultora, ahora aplicadas al entorno digital: estrategia, posicionamiento, diseño de ofertas, contenidos, sistemas comerciales, automatización e inteligencia artificial.</p>
+          </div>
+          <div style="border-left:2px solid #E30613;padding-left:20px;">
+            <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;">HOY</span>
+            <h4 style="font-size:17px;color:#FFF;margin:7px 0;">CREA Y MONETIZA®</h4>
+            <p style="font-size:12px;line-height:1.65;color:#D4D4D4;margin:0;">Una metodología propia que integra mi experiencia en gestión, formación y consultoría con estrategia de marketing y herramientas digitales.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:24px;padding-top:20px;border-top:1px solid #404040;">
+          <span style="font:800 10px 'JetBrains Mono',monospace;color:#F87171;text-transform:uppercase;">Otras experiencias que ampliaron mi perspectiva comercial</span>
+          <p style="font-size:12px;line-height:1.7;color:#A3A3A3;margin:8px 0 0;">DRUM Colombia, Pasaje Comercial del Palacio y la distribución independiente con Herbalife complementaron mi recorrido con experiencias en administración, crédito y recaudo, operación comercial, relación con clientes y venta directa.</p>
         </div>
       </section>
 
