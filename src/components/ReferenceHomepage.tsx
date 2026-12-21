@@ -83,9 +83,17 @@ const METHOD_STAGES = [
   { number: '04', title: 'Offboarding', short: 'Transferencia y autonomía para continuar', image: ART.system }
 ];
 
+const PHASE_ICON_URLS = [
+  'https://soypatricialoaiza.com/wp-content/uploads/2026/12/fase-00-onboarding.webp',
+  'https://soypatricialoaiza.com/wp-content/uploads/2026/12/fase-01-diagnostico.webp',
+  'https://soypatricialoaiza.com/wp-content/uploads/2026/12/fase-02-estrategia.webp',
+  'https://soypatricialoaiza.com/wp-content/uploads/2026/12/fase-03-activos-ia.webp',
+  'https://soypatricialoaiza.com/wp-content/uploads/2026/12/fase-04-offboarding.webp'
+];
+
 const PhaseCrystalIcon: React.FC<{ index: number }> = ({ index }) => (
   <div className="rh-phase-crystal-art" aria-hidden="true">
-    <img src={`/assets/phase-crystal-${index}.svg`} alt="" width="220" height="260" />
+    <img src={PHASE_ICON_URLS[index]} alt="" width="220" height="260" loading="lazy" />
   </div>
 );
 
@@ -241,6 +249,7 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
                       <p><strong>Resultado:</strong> {step.output}</p>
                     </div>
                   </div>
+                </article>
               ))}
             </div>
           </div>
