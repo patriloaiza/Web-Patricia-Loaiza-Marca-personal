@@ -213,10 +213,10 @@ export const ReferenceHomepage: React.FC<ReferenceHomepageProps> = ({ onSelectPi
           <div className="rh-method-intro">
             <div className="rh-method-copy">
               <span className="rh-kicker">Metodología propia</span>
-              <h2>CREA Y MONETIZA®: comprende, decide, construye y transfiere</h2>
+              <h2>CREA Y MONETIZA: comprende, decide, construye y transfiere</h2>
               <p>Una metodología de consultoría que conecta el diagnóstico de tu negocio con una estrategia, cinco pilares de intervención y activos que te permiten continuar con autonomía</p>
               <a href="./pages/crea-y-monetiza.html">Explorar la metodología completa <span>→</span></a>
-              <small>CREA Y MONETIZA® es una metodología propia de Patricia Loaiza. Integra herramientas y marcos de referencia con atribución explícita</small>
+              <small>CREA Y MONETIZA® es una metodología propia de Patricia Loaiza que integra herramientas y enfoques de referentes del marketing y las ventas de Hispanoamérica.</small>
             </div>
             <figure className="rh-method-infographic">
               <img
