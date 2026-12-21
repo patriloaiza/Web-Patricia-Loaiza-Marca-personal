@@ -37,3 +37,30 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #E30613;
 }
+
+
+/* Identidad tipográfica global: títulos Montserrat Bold y textos Inter */
+@layer base {
+  body,
+  p,
+  li,
+  blockquote,
+  figcaption,
+  label,
+  input,
+  textarea,
+  select,
+  button {
+    font-family: 'Inter', Arial, sans-serif !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+    font-weight: 700 !important;
+  }
+}
