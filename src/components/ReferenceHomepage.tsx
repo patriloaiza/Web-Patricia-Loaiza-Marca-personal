@@ -33,7 +33,7 @@ const ART = {
   handshake: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/lo-hacemos-juntos.png',
   contentSystem: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/sistema-de-contenidos-con-ia-estrategia-editorial.webp',
   clientSystem: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/25-portada-como-organizar-mis-clientes-patricia-loaiza-scaled.jpg',
-  ghl: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/implementa-ghl-patricia-loaiza.png'
+  ghl: 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/Pilar-5-%E2%80%93-Ecosistema-GoHighLevel-en-cristal-rojo.jpg'
 };
 
 const PILLAR_ART: Record<string, string> = {
