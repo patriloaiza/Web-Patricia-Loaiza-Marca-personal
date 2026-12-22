@@ -16,17 +16,19 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: soypatricialoaiza-dist
+          path: ./artifact
           run-id: ${{ github.event.workflow_run.id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
         if: github.event_name == 'workflow_run'
       - uses: actions/download-artifact@v4
         with:
           name: soypatricialoaiza-dist
+          path: ./artifact
         if: github.event_name == 'workflow_dispatch'
       - name: Publish dist to staging branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: hostinger-stage
-          publish_dir: ./dist
+          publish_dir: ./artifact
           force_orphan: true
