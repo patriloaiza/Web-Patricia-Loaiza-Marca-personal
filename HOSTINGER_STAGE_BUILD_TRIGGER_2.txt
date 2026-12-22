@@ -1,0 +1,1 @@
+Run the production build and publish its dist artifact to hostinger-stage.
