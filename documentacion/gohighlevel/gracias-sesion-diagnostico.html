@@ -17,6 +17,20 @@
     .ty-section h2,.ty-contact h2 {font-family:'Montserrat',sans-serif;font-weight:800;line-height:1.2;font-size:clamp(24px,3vw,32px);margin:0 0 18px}
     .ty-section p {font-size:16px;line-height:1.8;color:#444}
     .ty-video {width:100%;aspect-ratio:16/9;background:#141414;border:2px solid #292929;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:20px;margin-top:28px}
+    .ty-confirmation {max-width:860px;margin:0 auto 46px;padding:0 22px}
+    .ty-confirmation-card {border:1px solid #e5e5e5;border-radius:14px;padding:30px;background:#fff;box-shadow:0 8px 28px rgba(20,20,20,.06)}
+    .ty-eyebrow {color:#E40714;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+    .ty-confirmation h1 {font-family:'Montserrat',sans-serif;font-size:clamp(25px,4vw,36px);line-height:1.2;margin:0 0 12px;color:#141414}
+    .ty-confirmation-intro {color:#555;line-height:1.7;margin:0 0 24px}
+    .ty-details {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+    .ty-detail {background:#f7f7f7;border-radius:9px;padding:15px}
+    .ty-detail-label {display:block;color:#777;font-size:12px;margin-bottom:6px}
+    .ty-detail-value {display:block;color:#141414;font-size:15px;font-weight:600;overflow-wrap:anywhere}
+    .ty-meet {display:inline-flex;margin-top:8px;color:#E40714;font-weight:700;text-decoration:underline;overflow-wrap:anywhere}
+    .ty-calendar-actions {display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .ty-calendar-btn {display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 17px;border:1px solid #141414;border-radius:7px;color:#141414!important;text-decoration:none!important;font-size:14px;font-weight:600}
+    .ty-calendar-btn-primary {background:#E40714;border-color:#E40714;color:#fff!important}
+    .ty-calendar-note {font-size:12px;color:#777;margin:12px 0 0}
     .ty-video strong {display:block;font-family:'Montserrat',sans-serif;font-size:18px}
     .ty-video small {display:block;color:#bbb;margin-top:10px}
     .ty-light {background:#f7f7f7}
@@ -28,7 +42,7 @@
     .ty-contact p {color:#ddd;line-height:1.7;max-width:620px;margin:0 auto 26px}
     .ty-whatsapp {display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#fff!important;text-decoration:none!important;font-weight:700;padding:16px 25px;border-radius:8px;font-size:16px}
     .ty-footer {background:#141414;color:#aaa;text-align:center;padding:22px;font-size:12px;border-top:1px solid #333}
-    @media(max-width:600px) {.ty-section{padding:42px 20px}.ty-whatsapp{width:100%;max-width:340px}}
+    @media(max-width:600px) {.ty-section{padding:42px 20px}.ty-whatsapp{width:100%;max-width:340px}.ty-confirmation{padding:0 16px;margin-bottom:28px}.ty-confirmation-card{padding:22px 18px}.ty-details{grid-template-columns:1fr}.ty-calendar-actions{flex-direction:column}.ty-calendar-btn{width:100%}}
   </style>
 </head>
 <body>
@@ -36,6 +50,41 @@
   <div class="ty-banner">
     <img src="https://files.leadconnectorhq.com/file/6b2ae4b78c3f858b5cd20ddf/banner-patricia-loaiza-sesion-confirmada.jpg" alt="Patricia Loaiza. Sesión de diagnóstico confirmada. Tu cita está agendada." fetchpriority="high">
   </div>
+  <section class="ty-confirmation" aria-labelledby="ty-confirmation-title">
+    <div class="ty-confirmation-card">
+      <p class="ty-eyebrow">Reserva confirmada</p>
+      <h1 id="ty-confirmation-title">¡Hola, {{contact.first_name}}!</h1>
+      <p class="ty-confirmation-intro">Tu sesión de diagnóstico de CREA Y MONETIZA ha quedado agendada. Estos son los datos de tu cita:</p>
+      <div class="ty-details">
+        <div class="ty-detail">
+          <span class="ty-detail-label">Fecha</span>
+          <span class="ty-detail-value">{{appointment.only_start_date}}</span>
+        </div>
+        <div class="ty-detail">
+          <span class="ty-detail-label">Hora</span>
+          <span class="ty-detail-value">{{appointment.only_start_time}} · {{appointment.timezone}}</span>
+        </div>
+        <div class="ty-detail">
+          <span class="ty-detail-label">Duración</span>
+          <span class="ty-detail-value">60 minutos</span>
+        </div>
+        <div class="ty-detail">
+          <span class="ty-detail-label">Modalidad</span>
+          <span class="ty-detail-value">Reunión por Google Meet</span>
+        </div>
+      </div>
+      <div class="ty-detail">
+        <span class="ty-detail-label">Enlace individual de tu reunión</span>
+        <a class="ty-meet" href="{{appointment.meeting_location}}" target="_blank" rel="noopener noreferrer">{{appointment.meeting_location}}</a>
+      </div>
+      <div class="ty-calendar-actions">
+        <a class="ty-calendar-btn ty-calendar-btn-primary" href="{{appointment.add_to_google_calendar}}" target="_blank" rel="noopener noreferrer">Google Calendar</a>
+        <a class="ty-calendar-btn" href="{{appointment.add_to_calendar}}" target="_blank" rel="noopener noreferrer">Añadir a mi calendario</a>
+        <a class="ty-calendar-btn" href="{{appointment.add_to_ical}}" target="_blank" rel="noopener noreferrer">Descargar iCal / Outlook</a>
+      </div>
+      <p class="ty-calendar-note">Si algún botón no se abre, revisa también la invitación que recibirás por correo electrónico.</p>
+    </div>
+  </section>
   <section class="ty-section">
     <h2>¿Qué sigue ahora?</h2>
     <p>Tu cita ha sido programada. Revisa tu correo electrónico: allí recibirás la confirmación y los detalles para conectarte a la sesión por Google Meet.</p>
