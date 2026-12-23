@@ -53,16 +53,16 @@
   <section class="ty-confirmation" aria-labelledby="ty-confirmation-title">
     <div class="ty-confirmation-card">
       <p class="ty-eyebrow">Reserva confirmada</p>
-      <h1 id="ty-confirmation-title">¡Hola, {{contact.first_name}}!</h1>
+      <h1 id="ty-confirmation-title">¡Hola<span id="ty-first-name"></span>!</h1>
       <p class="ty-confirmation-intro">Tu sesión de diagnóstico de CREA Y MONETIZA ha quedado agendada. Estos son los datos de tu cita:</p>
       <div class="ty-details">
         <div class="ty-detail">
           <span class="ty-detail-label">Fecha</span>
-          <span class="ty-detail-value">{{appointment.only_start_date}}</span>
+          <span class="ty-detail-value" id="ty-date">Revisa la invitación de tu calendario</span>
         </div>
         <div class="ty-detail">
           <span class="ty-detail-label">Hora</span>
-          <span class="ty-detail-value">{{appointment.only_start_time}} · {{appointment.timezone}}</span>
+          <span class="ty-detail-value" id="ty-time">Revisa la invitación de tu calendario</span>
         </div>
         <div class="ty-detail">
           <span class="ty-detail-label">Duración</span>
@@ -75,9 +75,9 @@
       </div>
       <div class="ty-detail">
         <span class="ty-detail-label">Enlace individual de tu reunión</span>
-        <a class="ty-meet" href="{{appointment.meeting_location}}" target="_blank" rel="noopener noreferrer">{{appointment.meeting_location}}</a>
+        <a class="ty-meet" id="ty-meet" href="#" target="_blank" rel="noopener noreferrer" hidden></a><span id="ty-meet-fallback" class="ty-detail-value">El enlace de Google Meet llegará en la invitación de tu calendario.</span>
       </div>
-      <div class="ty-calendar-actions">
+      <div class="ty-calendar-actions" id="ty-calendar-actions" hidden>
         <a class="ty-calendar-btn ty-calendar-btn-primary" href="{{appointment.add_to_google_calendar}}" target="_blank" rel="noopener noreferrer">Google Calendar</a>
         <a class="ty-calendar-btn" href="{{appointment.add_to_calendar}}" target="_blank" rel="noopener noreferrer">Añadir a mi calendario</a>
         <a class="ty-calendar-btn" href="{{appointment.add_to_ical}}" target="_blank" rel="noopener noreferrer">Descargar iCal / Outlook</a>
@@ -116,6 +116,32 @@
     <a class="ty-whatsapp" href="https://wa.me/573003043250?text=Hola%2C%20Patricia.%20He%20agendado%20una%20sesi%C3%B3n%20de%20diagn%C3%B3stico%20contigo%20y%20quisiera%20hacerte%20una%20consulta.%20%C2%BFMe%20puedes%20ayudar%2C%20por%20favor%3F" target="_blank" rel="noopener noreferrer"><span>☏</span> Consultar por WhatsApp</a>
   </section>
   <footer class="ty-footer">© Patricia Loaiza Consultora · CREA Y MONETIZA®</footer>
+</div>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var firstName = (params.get('first_name') || '').trim();
+  var date = (params.get('appointment_date') || '').trim();
+  var time = (params.get('appointment_time') || '').trim();
+  var timezone = (params.get('timezone') || 'America/Bogota').trim();
+  var meetUrl = (params.get('meeting_url') || '').trim();
+
+  if (firstName) {
+    document.getElementById('ty-first-name').textContent = ', ' + firstName;
+  }
+
+  if (date) document.getElementById('ty-date').textContent = date;
+  if (time) document.getElementById('ty-time').textContent = time + ' · ' + timezone;
+
+  if (meetUrl && /^https:\/\//i.test(meetUrl)) {
+    var meet = document.getElementById('ty-meet');
+    meet.href = meetUrl;
+    meet.textContent = 'Abrir reunión de Google Meet';
+    meet.hidden = false;
+    document.getElementById('ty-meet-fallback').hidden = true;
+  }
+})();
+</script>
 </div>
 </body>
 </html>
