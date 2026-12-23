@@ -120,28 +120,46 @@
 <script>
 (function () {
   var params = new URLSearchParams(window.location.search);
-  var firstName = (params.get('first_name') || '').trim();
-  var date = (params.get('appointment_date') || '').trim();
-  var time = (params.get('appointment_time') || '').trim();
-  var timezone = (params.get('timezone') || 'America/Bogota').trim();
-  var meetUrl = (params.get('meeting_url') || '').trim();
+  var assessmentId = (params.get('assessmentId') || '').trim();
+  var firstNameEl = document.getElementById('ty-first-name');
+  var dateEl = document.getElementById('ty-date');
+  var timeEl = document.getElementById('ty-time');
+  var meetEl = document.getElementById('ty-meet');
+  var meetFallbackEl = document.getElementById('ty-meet-fallback');
 
-  if (firstName) {
-    document.getElementById('ty-first-name').textContent = ', ' + firstName;
-  }
+  if (!assessmentId) return;
 
-  if (date) document.getElementById('ty-date').textContent = date;
-  if (time) document.getElementById('ty-time').textContent = time + ' · ' + timezone;
-
-  if (meetUrl && /^https:\/\//i.test(meetUrl)) {
-    var meet = document.getElementById('ty-meet');
-    meet.href = meetUrl;
-    meet.textContent = 'Abrir reunión de Google Meet';
-    meet.hidden = false;
-    document.getElementById('ty-meet-fallback').hidden = true;
-  }
+  fetch('https://app.soypatricialoaiza.com/api/appointment-confirmation?assessmentId=' + encodeURIComponent(assessmentId), {
+    method: 'GET',
+    headers: { 'Accept': 'application/json' },
+    credentials: 'omit',
+    cache: 'no-store'
+  })
+    .then(function (response) {
+      if (!response.ok) throw new Error('Appointment details unavailable');
+      return response.json();
+    })
+    .then(function (data) {
+      if (data.firstName) firstNameEl.textContent = ', ' + data.firstName;
+      if (data.date) dateEl.textContent = data.date;
+      if (data.time) timeEl.textContent = data.time + ' · ' + (data.timezone || 'Hora local');
+      if (data.durationMinutes) {
+        var duration = document.querySelector('.ty-detail:nth-child(3) .ty-detail-value');
+        if (duration) duration.textContent = data.durationMinutes + ' minutos';
+      }
+      if (data.meetingUrl && /^https:\/\//i.test(data.meetingUrl)) {
+        meetEl.href = data.meetingUrl;
+        meetEl.textContent = 'Abrir reunión de Google Meet';
+        meetEl.hidden = false;
+        meetFallbackEl.hidden = true;
+      }
+    })
+    .catch(function () {
+      dateEl.textContent = 'Consulta la invitación enviada a tu correo';
+      timeEl.textContent = 'Consulta la invitación enviada a tu correo';
+    });
 })();
-</script>
+</script>>
 </div>
 </body>
 </html>
