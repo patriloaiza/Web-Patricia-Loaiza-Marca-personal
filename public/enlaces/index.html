@@ -10,103 +10,83 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--red:#E40714;--deep:#B2030A;--black:#141414;--white:#fff;--muted:#bdbdbd;--line:rgba(255,255,255,.11)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(228,7,20,.22),transparent 34rem),linear-gradient(180deg,#141414 0%,#101010 55%,#171717 100%);color:var(--white);font-family:Inter,Arial,sans-serif;padding:28px 18px 34px;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.page{width:min(100%,470px);margin:0 auto;position:relative}
-.ambient{position:absolute;z-index:-1;top:-90px;left:50%;transform:translateX(-50%);width:360px;height:330px;background:radial-gradient(ellipse,rgba(228,7,20,.2),transparent 68%);filter:blur(16px);pointer-events:none}
-.brand-mark{display:flex;justify-content:center;align-items:center;margin:0 auto 22px;opacity:.98}
-.brand-logo{display:block;width:min(76%,270px);height:auto;max-height:64px;object-fit:contain;filter:drop-shadow(0 3px 12px rgba(0,0,0,.28))}
-.profile{text-align:center;padding:8px 10px 24px}
-.photo-wrap{width:116px;height:116px;padding:4px;margin:0 auto 17px;border-radius:50%;background:linear-gradient(145deg,#fff 0%,var(--red) 46%,#650006 100%);box-shadow:0 0 0 1px rgba(255,255,255,.18),0 0 36px rgba(228,7,20,.24),0 14px 38px rgba(0,0,0,.45)}
-.photo-wrap img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 28%;border-radius:50%;border:3px solid #171717}
-.eyebrow{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:#f17a80;font-weight:700;margin:0 0 9px}
-h1{font:800 clamp(27px,7vw,34px)/1.12 Montserrat, sans-serif;letter-spacing:-.045em;margin:0}
-h1 span{color:var(--red)}
-.role{font:600 12px/1.5 Inter,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#f0f0f0;margin:10px 0 12px}
-.bio{max-width:355px;margin:0 auto;color:#bdbdbd;font-size:13px;line-height:1.7}
-.rule{width:42px;height:2px;background:linear-gradient(90deg,transparent,var(--red),transparent);margin:20px auto 0}
-.section-label{display:flex;align-items:center;gap:10px;margin:3px 3px 12px;color:#8f8f8f;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
-.section-label:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(228,7,20,.6),transparent)}
-.featured{position:relative;display:grid;grid-template-columns:1fr 112px;gap:8px;align-items:center;min-height:170px;padding:23px 19px;border:1px solid rgba(228,7,20,.72);border-radius:22px;overflow:hidden;background:linear-gradient(125deg,rgba(255,255,255,.085),rgba(255,255,255,.025) 48%,rgba(178,3,10,.12)),#1b1b1b;box-shadow:0 15px 45px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.11),0 0 24px rgba(228,7,20,.11);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
-.featured:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 15%,rgba(228,7,20,.09),transparent 72%);pointer-events:none}
-.featured:hover,.featured:focus-visible{transform:translateY(-5px);border-color:#ff3944;box-shadow:0 22px 52px rgba(0,0,0,.5),0 0 30px rgba(228,7,20,.27)}
-.featured-copy{position:relative;z-index:1}
-.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border:1px solid rgba(228,7,20,.4);border-radius:99px;color:#ff858b;font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;background:rgba(228,7,20,.09);margin-bottom:12px}
-.pill:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
-.featured h2{font:800 19px/1.18 Montserrat,sans-serif;letter-spacing:-.035em;margin:0 0 8px}
-.featured p{font-size:11px;line-height:1.55;color:#c9c9c9;margin:0 0 16px;max-width:235px}
-.cta{display:inline-flex;align-items:center;gap:10px;background:var(--red);padding:11px 13px;border-radius:10px;font-size:10px;font-weight:800;letter-spacing:.07em;box-shadow:0 7px 20px rgba(228,7,20,.25);transition:background .2s,transform .2s}
-.cta:hover{background:#f11a26;transform:translateY(-2px)}
-.art{width:150px;height:145px;object-fit:contain;justify-self:end;filter:drop-shadow(0 12px 16px rgba(0,0,0,.35))}
-.links{display:grid;gap:10px;margin-top:10px}
-.link-card{display:grid;grid-template-columns:48px 1fr 20px;align-items:center;gap:13px;padding:14px 15px;min-height:76px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(115deg,rgba(255,255,255,.055),rgba(255,255,255,.018));transition:transform .24s ease,border-color .24s ease,background .24s ease,box-shadow .24s ease}
-.link-card:hover,.link-card:focus-visible{transform:translateY(-3px);border-color:rgba(228,7,20,.58);background:linear-gradient(115deg,rgba(228,7,20,.1),rgba(255,255,255,.035));box-shadow:0 12px 25px rgba(0,0,0,.28),0 0 18px rgba(228,7,20,.08);outline:none}
-.icon-box{width:46px;height:46px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.09);color:#f2f2f2}
-.icon-box svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.link-card strong{display:block;font:700 12px/1.35 Montserrat,sans-serif;margin-bottom:4px}
-.link-card small{display:block;font-size:10px;line-height:1.45;color:#aaa}
-.arrow{color:#d6d6d6;font-size:20px;transition:transform .2s,color .2s}
-.link-card:hover .arrow{transform:translateX(3px);color:#ff6971}
-.footer{text-align:center;padding:27px 8px 0;color:#777;font-size:10px;line-height:1.8}
-.footer strong{display:block;color:#ddd;font:700 10px Montserrat,sans-serif;letter-spacing:.1em;margin-bottom:4px}
-.socials{display:flex;justify-content:center;gap:16px;margin:15px 0 12px}
-.socials a{color:#aaa;font-size:10px;border-bottom:1px solid transparent}
-.socials a:hover{color:#fff;border-color:var(--red)}
-.footer-note{color:#555;font-size:9px}
-@media(min-width:600px){body{padding-top:42px}.page{padding-bottom:10px}.profile{padding-bottom:28px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+:root{--red:#E40714;--deep:#B2030A;--black:#080808;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;padding:24px 14px 34px;background:radial-gradient(ellipse at 50% 12%,rgba(228,7,20,.22),transparent 36%),radial-gradient(ellipse at 50% 100%,rgba(228,7,20,.12),transparent 45%),#080808;color:#fff;font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.page{width:min(100%,520px);margin:auto;position:relative}
+.page:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(120deg,transparent 68%,rgba(228,7,20,.10)),radial-gradient(ellipse at 50% 50%,transparent 40%,rgba(0,0,0,.65))}
+.brand-mark{display:flex;justify-content:center;margin:0 auto 13px}.brand-logo{width:min(84%,340px);height:auto;max-height:82px;object-fit:contain}
+.profile{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;padding:4px 6px 20px}
+.photo-wrap{width:112px;height:112px;padding:3px;border-radius:50%;background:linear-gradient(140deg,#fff,var(--red) 48%,#700008);box-shadow:0 0 22px rgba(228,7,20,.45)}
+.photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:50%;border:2px solid #171717;display:block}
+.profile-copy{border-left:3px solid var(--red);padding-left:13px}
+h1{font:800 clamp(23px,6vw,30px)/1.08 Montserrat,sans-serif;margin:0 0 5px;letter-spacing:-.04em}
+.role{font:600 13px/1.35 Inter,sans-serif;margin:0 0 8px}
+.bio{font-size:12px;line-height:1.42;color:#e7e7e7;margin:0}.bio strong{color:#ff3440}
+.featured{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 42%;gap:2px;align-items:center;padding:22px 17px 15px;border:1px solid #ff3843;border-radius:27px;background:radial-gradient(ellipse at 75% 55%,rgba(228,7,20,.18),transparent 45%),linear-gradient(135deg,rgba(255,255,255,.06),rgba(255,255,255,.015) 55%,rgba(228,7,20,.10)),#100b0c;box-shadow:0 0 10px #e40714,0 0 32px rgba(228,7,20,.28),inset 0 1px 0 rgba(255,255,255,.25);overflow:hidden}
+.featured:before{content:"";position:absolute;inset:0;border-radius:27px;box-shadow:inset 0 0 22px rgba(228,7,20,.14);pointer-events:none}
+.feature-copy{position:relative;z-index:1}.eyebrow{font:700 13px/1 Montserrat,sans-serif;margin:0 0 7px;color:#fff}
+.brand-pill{display:inline-block;background:linear-gradient(90deg,#b2030a,#f01825);border-radius:7px;padding:5px 9px;font:800 11px/1 Montserrat,sans-serif;margin-bottom:10px;letter-spacing:.02em}
+.featured h2{font:800 clamp(22px,6vw,30px)/1.04 Montserrat,sans-serif;letter-spacing:-.04em;margin:0 0 9px}
+.featured h2 em{font-style:normal;color:#ff2633}
+.featured p{font-size:11px;line-height:1.45;color:#eee;margin:0 0 10px}
+.free{display:inline-block;border:1px solid #ff5360;border-radius:99px;padding:4px 15px;font:800 12px/1 Montserrat,sans-serif;letter-spacing:.08em;box-shadow:0 0 10px rgba(228,7,20,.7)}
+.feature-art{width:100%;height:190px;object-fit:contain;filter:drop-shadow(0 0 13px rgba(228,7,20,.28));position:relative;z-index:1}
+.feature-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;margin-top:13px;padding:14px 12px;border-radius:99px;background:linear-gradient(180deg,#ff2734,#b2030a);border:1px solid rgba(255,255,255,.35);box-shadow:0 0 18px rgba(228,7,20,.55),inset 0 1px 1px rgba(255,255,255,.35);font:800 13px/1.15 Montserrat,sans-serif;text-align:center}
+.feature-cta span{font-size:20px}
+.links{display:grid;gap:10px;margin-top:13px}
+.link-card{display:grid;grid-template-columns:82px 1fr 18px;gap:12px;align-items:center;min-height:90px;padding:9px 11px;border:1px solid rgba(255,255,255,.35);border-radius:21px;background:linear-gradient(115deg,rgba(255,255,255,.10),rgba(255,255,255,.025) 55%,rgba(228,7,20,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 7px 20px rgba(0,0,0,.25);transition:transform .2s,border-color .2s,box-shadow .2s}
+.link-card:active{transform:scale(.985);border-color:#ff3440}
+.link-art{width:82px;height:70px;object-fit:contain;filter:drop-shadow(0 0 9px rgba(228,7,20,.22))}
+.link-copy{border-left:3px solid var(--red);padding-left:12px}
+.link-card strong{display:block;font:800 13px/1.2 Montserrat,sans-serif;margin-bottom:5px}
+.link-card small{display:block;font-size:10px;line-height:1.35;color:#ddd}
+.arrow{color:#ff3540;font:700 27px/1 Montserrat,sans-serif}
+.footer{text-align:center;padding:21px 8px 0;color:#aaa;font-size:9px;line-height:1.7}.footer strong{display:block;color:#fff;font:700 10px Montserrat,sans-serif;letter-spacing:.1em}
+@media(min-width:600px){body{padding-top:34px}.page{width:min(100%,560px)}.profile{grid-template-columns:132px 1fr}.photo-wrap{width:132px;height:132px}.featured{padding:26px 23px 18px}.feature-art{height:220px}.link-card{min-height:102px}.link-art{width:90px;height:82px}}
+@media(max-width:360px){.profile{grid-template-columns:92px 1fr;gap:11px}.photo-wrap{width:92px;height:92px}.featured{grid-template-columns:minmax(0,1fr) 38%;padding:18px 13px 13px}.feature-art{height:155px}.link-card{grid-template-columns:67px 1fr 14px;gap:8px}.link-art{width:67px;height:62px}.link-card strong{font-size:11px}}
 </style>
 </head>
 <body>
 <div class="page">
 <div class="ambient"></div>
-<div class="brand-mark"><img class="brand-logo" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/logo-horizontal-patricia-loaiza-oficial-drive.jpg" alt="Patricia Loaiza Consultora"></div>
+<div class="brand-mark"><img class="brand-logo" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/logo-horizontal-patricia-loaiza-oficial-drive.jpg" alt="Logotipo original Patricia Loaiza Consultora"></div>
 <header class="profile">
 <div class="photo-wrap"><img src="/patricia-loaiza.png" alt="Patricia Loaiza"></div>
-<p class="eyebrow">Estrategia · Marketing · Negocios</p>
-<h1>PATRICIA <span>LOAIZA</span></h1>
-<p class="role">Consultora de Marketing y Negocios</p>
-<p class="bio">Ayudo a profesionales, terapeutas, coaches y expertos a transformar su conocimiento en un negocio digital con estrategia.</p>
-<div class="rule"></div>
+<div class="profile-copy">
+<h1>Patricia Loaiza</h1>
+<p class="role">Consultora de Marketing y Negocios Digitales</p>
+<p class="bio"><strong>+9 años</strong> acompañando a terapeutas, coaches y profesionales a monetizar su conocimiento.</p>
+</div>
 </header>
 
 <section aria-labelledby="start-title">
-<div class="section-label">Empieza aquí</div>
 <a class="featured" href="https://app.soypatricialoaiza.com/" target="_blank" rel="noopener" aria-label="Iniciar prediagnóstico CREA Y MONETIZA">
-<div class="featured-copy">
-<span class="pill">Recurso gratuito · Paso 1</span>
-<h2 id="start-title">Descubre qué necesita tu negocio digital</h2>
-<p>Realiza tu prediagnóstico estratégico y descubre cuál es el siguiente paso para avanzar.</p>
-<span class="cta">INICIAR PREDIAGNÓSTICO <span aria-hidden="true">→</span></span>
+<div class="feature-copy">
+<p class="eyebrow">Prediagnóstico</p>
+<span class="brand-pill">CREA Y MONETIZA®</span>
+<h2 id="start-title">¿Tu negocio digital tiene lo necesario <em>para crecer?</em></h2>
+<p>En pocos minutos descubre qué está frenando tu avance y cuál de los 5 pilares necesitas fortalecer para atraer clientes y monetizar tu conocimiento.</p>
+<span class="free">GRATUITO</span>
 </div>
-<img class="art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/prediagnostico-crea-y-monetiza-3d-transparente.png" alt="Ilustración 3D de cristal: checklist y lupa para el prediagnóstico estratégico" loading="eager">
-</a>
-</section>
+<img class="feature-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/prediagnostico-crea-y-monetiza-3d-transparente-1.png" alt="Portapapeles de cristal con lupa y verificaciones rojas" loading="eager">
+<span class="feature-cta">DESCUBRE QUÉ NECESITA TU NEGOCIO <span>»</span></span>
+</a></section>
 
-<section style="margin-top:25px" aria-label="Otros enlaces">
-<div class="section-label">Explora y conecta</div>
-<div class="links">
-<a class="link-card" href="https://soypatricialoaiza.com/">
-<span class="icon-box"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4.5 7.8 7.5 4.4 7.5-4.4M12 12.2V21"/></svg></span>
-<span><strong>ENCUENTRA LA ESTRATEGIA QUE TU NEGOCIO NECESITA</strong><small>Descubre cómo puedo ayudarte a ordenar, posicionar y hacer crecer tu negocio digital.</small></span><span class="arrow">›</span>
-</a>
+<section aria-label="Explora y conecta"><div class="links">
+<a class="link-card" href="https://soypatricialoaiza.com/" target="_blank" rel="noopener">
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<span class="link-copy"><strong>IMPULSA TU NEGOCIO CON ESTRATEGIA</strong><small>Conoce mis servicios y elige el acompañamiento que tu negocio necesita.</small></span><span class="arrow">›</span></a>
 <a class="link-card" href="https://soypatricialoaiza.com/blog/" target="_blank" rel="noopener">
-<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"/><path d="M4 6h12M8 9h8M8 12h7"/></svg></span>
-<span><strong>APRENDE A ATRAER CLIENTES Y MONETIZAR TU CONOCIMIENTO</strong><small>Encuentra ideas prácticas de marketing, contenido, ventas y negocio digital para avanzar con claridad.</small></span><span class="arrow">›</span>
-</a>
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<span class="link-copy"><strong>APRENDE A ATRAER CLIENTES Y VENDER</strong><small>Ideas, herramientas y estrategias para posicionar tu experiencia y monetizar tu conocimiento.</small></span><span class="arrow">›</span></a>
 <a class="link-card" href="https://soypatricialoaiza.com/sobre-patricia-loaiza-consultora/" target="_blank" rel="noopener">
-<span class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
-<span><strong>CONOCE QUIÉN PUEDE ACOMPAÑARTE</strong><small>Descubre mi trayectoria, mi enfoque y la metodología CREA Y MONETIZA.</small></span><span class="arrow">›</span>
-</a>
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<span class="link-copy"><strong>CONOCE MI HISTORIA Y MI MÉTODO</strong><small>Descubre mi propósito, experiencia y cómo nació CREA Y MONETIZA®.</small></span><span class="arrow">›</span></a>
 <a class="link-card" href="https://wa.me/573003043250?text=Patricia%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tu%20servicio%20de%20consultor%C3%ADa." target="_blank" rel="noopener">
-<span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20l.9-4.7a8.5 8.5 0 1 1 16.6-3.6Z"/><path d="M8.2 7.8c.3-.6.6-.6 1-.6h.5c.2 0 .4.1.5.4l.8 1.9c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.6 1 1.5 1.9 2.6 2.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .4-.2 1.2-.7 1.6-.5.5-1.2.7-2 .6-1.1-.1-2.4-.7-3.8-1.9-1.6-1.4-2.6-3.1-2.9-4.2-.3-.9 0-1.8.5-2.5Z"/></svg></span>
-<span><strong>CONVERSEMOS SOBRE EL SIGUIENTE PASO DE TU NEGOCIO</strong><small>Cuéntame qué quieres lograr y hablemos por WhatsApp.</small></span><span class="arrow">›</span>
-</a>
-</div>
-</section>
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<span class="link-copy"><strong>HABLEMOS DE TU PRÓXIMO PASO</strong><small>Cuéntame qué quieres lograr y conversemos por WhatsApp.</small></span><span class="arrow">›</span></a>
+</div></section>
 
 <footer class="footer">
 <strong>PATRICIA LOAIZA CONSULTORA</strong>
