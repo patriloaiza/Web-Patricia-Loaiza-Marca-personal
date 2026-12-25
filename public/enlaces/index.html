@@ -15,7 +15,7 @@
 body{margin:0;padding:24px 14px 34px;background:radial-gradient(ellipse at 50% 12%,rgba(228,7,20,.22),transparent 36%),radial-gradient(ellipse at 50% 100%,rgba(228,7,20,.12),transparent 45%),#080808;color:#fff;font-family:Inter,Arial,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}.page{width:min(100%,520px);margin:auto;position:relative}
 .page:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(120deg,transparent 68%,rgba(228,7,20,.10)),radial-gradient(ellipse at 50% 50%,transparent 40%,rgba(0,0,0,.65))}
-.brand-mark{display:flex;justify-content:center;margin:0 auto 13px;padding:8px 14px;background:#fff;border-radius:12px;width:max-content;max-width:92%;box-shadow:0 5px 20px rgba(0,0,0,.25)}.brand-logo{display:block;width:min(84vw,320px);height:auto;max-height:74px;object-fit:contain}
+.brand-mark{display:flex;justify-content:center;margin:0 auto 13px;padding:0;background:transparent;border-radius:0;width:min(92%,420px);max-width:92%;box-shadow:none;overflow:hidden}.brand-logo{display:block;width:100%;height:auto;max-height:100px;object-fit:contain}
 .profile{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;padding:4px 6px 20px}
 .photo-wrap{width:112px;height:112px;padding:3px;border-radius:50%;background:linear-gradient(140deg,#fff,var(--red) 48%,#700008);box-shadow:0 0 22px rgba(228,7,20,.45)}
 .photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:50%;border:2px solid #171717;display:block}
@@ -38,9 +38,9 @@ h1{font:800 clamp(23px,6vw,30px)/1.08 Montserrat,sans-serif;margin:0 0 5px;lette
 .link-card{display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:flex-start;min-height:174px;padding:10px 9px;text-align:center;border:1px solid rgba(255,255,255,.35);border-radius:21px;background:linear-gradient(115deg,rgba(255,255,255,.10),rgba(255,255,255,.025) 55%,rgba(228,7,20,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 7px 20px rgba(0,0,0,.25);transition:transform .2s,border-color .2s,box-shadow .2s}
 .link-card:active{transform:scale(.985);border-color:#ff3440}
 .link-art{width:82px;height:82px;object-fit:contain;filter:drop-shadow(0 0 9px rgba(228,7,20,.22))}
-.link-copy{border-top:2px solid var(--red);padding:8px 2px 0;width:100%}
+.link-copy{border-top:2px solid var(--red);padding:8px 2px 0;width:100%;flex:1;display:flex;flex-direction:column;align-items:center}
 .link-card strong{display:block;font:800 13px/1.2 Montserrat,sans-serif;margin-bottom:5px}
-.link-card small{display:block;font-size:10px;line-height:1.35;color:#ddd}.link-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:9px;padding:8px 13px;min-height:32px;border-radius:999px;background:linear-gradient(180deg,#f21b29,#b2030a);border:1px solid rgba(255,255,255,.45);box-shadow:0 0 12px rgba(228,7,20,.28);font:800 9px/1 Montserrat,sans-serif;letter-spacing:.035em;color:#fff}.link-button span{font-size:13px;line-height:.7}
+.link-card small{display:block;font-size:10px;line-height:1.35;color:#ddd}.link-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:auto;padding-top:9px;padding:8px 13px;min-height:32px;border-radius:999px;background:linear-gradient(180deg,#f21b29,#b2030a);border:1px solid rgba(255,255,255,.45);box-shadow:0 0 12px rgba(228,7,20,.28);font:800 9px/1 Montserrat,sans-serif;letter-spacing:.035em;color:#fff}.link-button span{font-size:13px;line-height:.7}
 .arrow{display:none}
 .footer{text-align:center;padding:21px 8px 0;color:#aaa;font-size:9px;line-height:1.7}.footer strong{display:block;color:#fff;font:700 10px Montserrat,sans-serif;letter-spacing:.1em}
 @media(min-width:600px){body{padding-top:34px}.page{width:min(100%,560px)}.profile{grid-template-columns:132px 1fr}.photo-wrap{width:132px;height:132px}.featured{padding:26px 23px 18px}.feature-art{height:220px}.link-card{min-height:190px}.link-art{width:96px;height:96px}}
@@ -50,7 +50,7 @@ h1{font:800 clamp(23px,6vw,30px)/1.08 Montserrat,sans-serif;margin:0 0 5px;lette
 <body>
 <div class="page">
 <div class="ambient"></div>
-<div class="brand-mark"><img class="brand-logo" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/logo-patricia-loaiza-original.jpeg" alt="Logotipo original Patricia Loaiza Consultora"></div>
+<div class="brand-mark"><img class="brand-logo" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/logo-horizontal-fondo-negro-drive.jpeg" alt="Logotipo original Patricia Loaiza Consultora"></div>
 <header class="profile">
 <div class="photo-wrap"><img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-consultora-portada.webp" alt="Patricia Loaiza"></div>
 <div class="profile-copy">
@@ -85,7 +85,7 @@ h1{font:800 clamp(23px,6vw,30px)/1.08 Montserrat,sans-serif;margin:0 0 5px;lette
 <span class="link-copy"><strong>CONOCE MI HISTORIA Y MI MÉTODO</strong><small>Descubre mi propósito, experiencia y cómo nació CREA Y MONETIZA®.</small></span><span class="link-button">CONOCER MI HISTORIA <span>›</span></span></a>
 <a class="link-card" href="https://wa.me/573003043250?text=Patricia%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tu%20servicio%20de%20consultor%C3%ADa." target="_blank" rel="noopener">
 <img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/links-whatsapp-contacto-3d-v2.png" alt="" loading="lazy">
-<span class="link-copy"><strong>HABLEMOS DE TU PRÓXIMO PASO</strong><small>Cuéntame qué quieres lograr y conversemos por WhatsApp.</small></span><span class="link-button">ESCRIBIR POR WHATSAPP <span>›</span></span></a>
+<span class="link-copy"><strong>HABLEMOS DE TU PRÓXIMO PASO</strong><small>Cuéntame qué quieres lograr y conversemos por WhatsApp. Estoy aquí para orientarte.</small></span><span class="link-button">ESCRIBIR POR WHATSAPP <span>›</span></span></a>
 </div></section>
 
 <footer class="footer">
