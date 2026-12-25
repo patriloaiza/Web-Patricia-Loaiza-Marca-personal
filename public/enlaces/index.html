@@ -34,25 +34,25 @@ h1{font:800 clamp(23px,6vw,30px)/1.08 Montserrat,sans-serif;margin:0 0 5px;lette
 .feature-art{width:100%;height:190px;object-fit:contain;filter:drop-shadow(0 0 13px rgba(228,7,20,.28));position:relative;z-index:1}
 .feature-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;margin-top:13px;padding:14px 12px;border-radius:99px;background:linear-gradient(180deg,#ff2734,#b2030a);border:1px solid rgba(255,255,255,.35);box-shadow:0 0 18px rgba(228,7,20,.55),inset 0 1px 1px rgba(255,255,255,.35);font:800 13px/1.15 Montserrat,sans-serif;text-align:center}
 .feature-cta span{font-size:20px}
-.links{display:grid;gap:10px;margin-top:13px}
-.link-card{display:grid;grid-template-columns:82px 1fr 18px;gap:12px;align-items:center;min-height:90px;padding:9px 11px;border:1px solid rgba(255,255,255,.35);border-radius:21px;background:linear-gradient(115deg,rgba(255,255,255,.10),rgba(255,255,255,.025) 55%,rgba(228,7,20,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 7px 20px rgba(0,0,0,.25);transition:transform .2s,border-color .2s,box-shadow .2s}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:13px}
+.link-card{display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:flex-start;min-height:174px;padding:10px 9px;text-align:center;border:1px solid rgba(255,255,255,.35);border-radius:21px;background:linear-gradient(115deg,rgba(255,255,255,.10),rgba(255,255,255,.025) 55%,rgba(228,7,20,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 7px 20px rgba(0,0,0,.25);transition:transform .2s,border-color .2s,box-shadow .2s}
 .link-card:active{transform:scale(.985);border-color:#ff3440}
-.link-art{width:82px;height:70px;object-fit:contain;filter:drop-shadow(0 0 9px rgba(228,7,20,.22))}
-.link-copy{border-left:3px solid var(--red);padding-left:12px}
+.link-art{width:82px;height:82px;object-fit:contain;filter:drop-shadow(0 0 9px rgba(228,7,20,.22))}
+.link-copy{border-top:2px solid var(--red);padding:8px 2px 0;width:100%}
 .link-card strong{display:block;font:800 13px/1.2 Montserrat,sans-serif;margin-bottom:5px}
 .link-card small{display:block;font-size:10px;line-height:1.35;color:#ddd}
-.arrow{color:#ff3540;font:700 27px/1 Montserrat,sans-serif}
+.arrow{display:none}
 .footer{text-align:center;padding:21px 8px 0;color:#aaa;font-size:9px;line-height:1.7}.footer strong{display:block;color:#fff;font:700 10px Montserrat,sans-serif;letter-spacing:.1em}
-@media(min-width:600px){body{padding-top:34px}.page{width:min(100%,560px)}.profile{grid-template-columns:132px 1fr}.photo-wrap{width:132px;height:132px}.featured{padding:26px 23px 18px}.feature-art{height:220px}.link-card{min-height:102px}.link-art{width:90px;height:82px}}
-@media(max-width:360px){.profile{grid-template-columns:92px 1fr;gap:11px}.photo-wrap{width:92px;height:92px}.featured{grid-template-columns:minmax(0,1fr) 38%;padding:18px 13px 13px}.feature-art{height:155px}.link-card{grid-template-columns:67px 1fr 14px;gap:8px}.link-art{width:67px;height:62px}.link-card strong{font-size:11px}}
+@media(min-width:600px){body{padding-top:34px}.page{width:min(100%,560px)}.profile{grid-template-columns:132px 1fr}.photo-wrap{width:132px;height:132px}.featured{padding:26px 23px 18px}.feature-art{height:220px}.link-card{min-height:190px}.link-art{width:96px;height:96px}}
+@media(max-width:360px){.profile{grid-template-columns:92px 1fr;gap:11px}.photo-wrap{width:92px;height:92px}.featured{grid-template-columns:minmax(0,1fr) 38%;padding:18px 13px 13px}.feature-art{height:155px}.link-card{min-height:166px;padding:8px 6px}.link-art{width:68px;height:68px}.link-card strong{font-size:10px}.link-card small{font-size:9px}}
 </style>
 </head>
 <body>
 <div class="page">
 <div class="ambient"></div>
-<div class="brand-mark"><img class="brand-logo" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/logo-horizontal-patricia-loaiza-oficial-drive.jpg" alt="Logotipo original Patricia Loaiza Consultora"></div>
+<div class="brand-mark"><img class="brand-logo" src="https://soypatricialoaiza.com/wp-content/uploads/2026/11/logo-horizontal-patricia-loaiza.png" alt="Logotipo original Patricia Loaiza Consultora"></div>
 <header class="profile">
-<div class="photo-wrap"><img src="/patricia-loaiza.png" alt="Patricia Loaiza"></div>
+<div class="photo-wrap"><img src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/patricia-loaiza-retrato-institucional.webp" alt="Patricia Loaiza"></div>
 <div class="profile-copy">
 <h1>Patricia Loaiza</h1>
 <p class="role">Consultora de Marketing y Negocios Digitales</p>
@@ -75,16 +75,16 @@ h1{font:800 clamp(23px,6vw,30px)/1.08 Montserrat,sans-serif;margin:0 0 5px;lette
 
 <section aria-label="Explora y conecta"><div class="links">
 <a class="link-card" href="https://soypatricialoaiza.com/" target="_blank" rel="noopener">
-<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/links-blog-conocimiento-3d.png" alt="" loading="lazy">
 <span class="link-copy"><strong>IMPULSA TU NEGOCIO CON ESTRATEGIA</strong><small>Conoce mis servicios y elige el acompañamiento que tu negocio necesita.</small></span><span class="arrow">›</span></a>
 <a class="link-card" href="https://soypatricialoaiza.com/blog/" target="_blank" rel="noopener">
-<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/links-historia-ajedrez-3d.png" alt="" loading="lazy">
 <span class="link-copy"><strong>APRENDE A ATRAER CLIENTES Y VENDER</strong><small>Ideas, herramientas y estrategias para posicionar tu experiencia y monetizar tu conocimiento.</small></span><span class="arrow">›</span></a>
 <a class="link-card" href="https://soypatricialoaiza.com/sobre-patricia-loaiza-consultora/" target="_blank" rel="noopener">
-<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/links-whatsapp-contacto-3d.png" alt="" loading="lazy">
 <span class="link-copy"><strong>CONOCE MI HISTORIA Y MI MÉTODO</strong><small>Descubre mi propósito, experiencia y cómo nació CREA Y MONETIZA®.</small></span><span class="arrow">›</span></a>
 <a class="link-card" href="https://wa.me/573003043250?text=Patricia%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tu%20servicio%20de%20consultor%C3%ADa." target="_blank" rel="noopener">
-<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/icono-3d-estrategia-crecimiento.png" alt="" loading="lazy">
+<img class="link-art" src="https://soypatricialoaiza.com/wp-content/uploads/2026/12/links-servicios-estrategia-3d.png" alt="" loading="lazy">
 <span class="link-copy"><strong>HABLEMOS DE TU PRÓXIMO PASO</strong><small>Cuéntame qué quieres lograr y conversemos por WhatsApp.</small></span><span class="arrow">›</span></a>
 </div></section>
 
